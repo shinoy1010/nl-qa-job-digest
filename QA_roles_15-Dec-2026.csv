@@ -1,0 +1,582 @@
+Match Score,Target Role,Tailored Summary,Tailored Bullets,Company,Job Description,Apply Link,Easy Apply,Cover Letter,CV File,CL File
+92,Quality Assurance Engineer,"QA Automation Engineer with over 8 years of experience building scalable test frameworks using Playwright, Selenium, and Java. I focus on quality from refinement to production, working closely with Scrum teams to ensure reliable CI/CD pipelines. I also use tools like Gemini Code Assist to speed up test generation while keeping full ownership of the results.","• Migrated a Selenium framework to Playwright TypeScript for credit analysis end-to-end workflows, boosting execution efficiency by 20%.
+• Orchestrated scheduled automation regression test builds using Jenkins and maintained test environments with AWS and Terraform.
+• Collaborated with SRE teams prior to deployment to identify bottlenecks and reduce defect leakage across microservices architectures.
+• Streamlined complex test generation and deployment scripts utilizing Gemini Code Assist while reviewing and owning the final output.",Funda,"A Funda QA Engineer doesn't simply slam buttons hoping that something will break. You are a quality engineer: you think about quality from the first refinement session to the moment a feature is running, monitored and used by millions of house hunters. That means the quality of every line of code, every sprint, every release and every minute in production. That makes a Funda QA Engineer the A in Team Awesome.
+
+Your job in a nutshell
+As a QA Engineer, you have a choice: you can either slow processes down or speed them up. Your preference speaks for itself. You enable the team to excel. One release per day or per week won't suffice; you go for continuous deployment whereby 10 releases a day become the norm. At that pace, testing before release is only half the story: you also make sure we find out fast when something goes wrong after it, through good monitoring, observability and alerting.
+
+You don't limit yourself to one kind of testing. Functional, end-to-end, API, component, performance, accessibility and exploratory testing are all part of your toolbox, and you know which one gives the most confidence for the least effort.
+
+Your responsibilities
+Quality engineering: contributing to the development of your team's test strategy, choosing the right mix of unit, component, API, end-to-end, performance and exploratory testing, and spotting risks before code is written.
+Test automation: using your knowledge of the code and domain to build fast, reliable and maintainable automated tests (Playwright, .NET component tests) that follow clean code principles, with page objects and reusable helpers rather than locators and logic copied into every test.
+Flaky and resilient tests: finding the root cause of flaky tests, choosing robust locators, and having a view on approaches such as auto-waiting, retries and self-healing tests, including their trade-offs.
+Quality in production: working with your team on monitoring, logging, tracing and alerting, so we learn about issues from our dashboards before our users tell us. You help define what ""healthy"" means for a feature and use production data to decide what to test next.
+Use AI, own the result: using AI tools to work faster, while reviewing, understanding and improving everything they produce. If it's in your test suite, you can explain why it's there and how it works.
+Collaboration: working closely with developers, product managers and stakeholders, promoting a whole-team approach to quality and sharing your knowledge within the QA practice.
+
+Read more in our Engineering blog post about why we ditched Selenium for Playwright (and how we nailed it)
+
+The team
+As a QA Engineer, you'll work closely with two multidisciplinary Scrum teams: Team Platform Apps and Team Partnerships. You'll collaborate with Product Owners, UX Designers, Frontend and Backend Engineers, helping both teams make quality an integral part of their development process. You'll also be part of the QA practice within Funda.
+
+Our platform is made up of many services, owned by several teams, so you'll regularly look beyond your own teams' code to understand how a change ripples through the system. Both teams own their features all the way to production: they release, monitor and improve them themselves. You help them do so with confidence.
+
+Why being a QA Engineer at Funda is awesome
+We understand better than anyone that QA Engineers are a hot commodity. So why would you want to work at Funda? Apart from the fact that we are a top brand with large volume and traffic, and a riverfront office in Amsterdam (located on the IJ), your future colleague Jome (who broke her personal employment record here at Funda) captures it aptly: ""You'd be working with some of the sharpest minds in the industry. It's both challenging and exciting.""
+
+This is you
+You have a wealth of experience in the field of Agile Testing within a Scrum environment. You have experience with test automation and programming (C#, Nuxt, Flutter), perhaps a result of your background as a developer. Additionally, you have experience with a Unit Testing framework (hopefully xunit), with designing, creating and maintaining automated tests (Playwright and component tests in .NET Core) and with the use of version control systems (like Git and Github). You also have working knowledge of Azure DevOps and Kubernetes.
+
+What makes you the quality engineer we are looking for:
+A broad quality-engineering mindset. You have hands-on experience with several types of testing (functional, API, end-to-end, performance, exploratory) and have worked on complex products with multiple teams and services, not just a single application.
+Quality in production. You have worked with monitoring, observability and alerting tools (for example Datadog, Grafana or Application Insights) and can explain how logs, metrics and traces help you find and prevent issues. You're used to teams that release to production themselves.
+Front-end automation in depth. You're at home in the browser's DevTools: inspecting the DOM, finding and writing robust locators yourself, and debugging failing tests. You know a tool like Playwright well beyond the basics, for example storage state for authentication, fixtures, the page object pattern, and strategies against flaky tests.
+Solid engineering fundamentals. You treat test code as production code. You're comfortable with design patterns and clean code, and you can read and write application code.
+Responsible use of AI. You use AI tools to speed up your work, and you critically check what they produce. You can explain every line you ship, and you remove what doesn't belong.
+A structured problem solver. You break down an unfamiliar problem on your own, reason out loud, and get to a working answer without needing many hints.
+A clear, concise communicator. You answer the question that was asked, lead with the main point, and adjust the level of detail to your audience, from developers to product owners.
+Curious and ownership-driven. You don't stop at ""done"": you look for scenarios nobody asked for, challenge your own solution, explore alternatives and are genuinely interested in how Funda works.
+
+Next to that:
+A bachelor's or other university degree in science
+At least 3 years of relevant work experience
+Knowledge of a Continuous Delivery software strategy
+Experience working with an issue tracking system (e.g. Jira – check out our tech stack here)
+A good command of the English language, both written and spoken
+You're currently living in the Netherlands
+
+Read more in our Engineering blog post: Running Playwright tests in Azure DevOps: a step-by-step guide
+
+Love being spoiled? Well, we love spoiling you!
+A salary between €5.323.26 - €6.295,58 per month, based on a 40 hours per week contract
+Annual bonus of up to 1.5 times your monthly salary
+Hybrid working
+25 paid days off a year and the possibility to buy more
+Working hours (32/36/40 per week) are negotiable
+60% pension coverage
+A learning budget of up to €2.000 per year
+A net monthly reimbursement of up to €85 for your phone and internet costs
+A net work-from-home allowance of €2,45 per day
+Full coverage of your travel costs for office days (if you live over 5 km away)
+Unlimited access to mental support via OpenUp, including phone consultations with psychologists so you can blow off steam, get practical tips or just have someone to listen to you
+The opportunity to take a 3-month (unpaid) sabbatical every 3 years
+Contribution to your membership at selected gyms and regular massages at the office
+Office lunch freshly prepared by our in-house chefs for a small, legally required contribution deducted from your salary
+Regular parties, outings and a gift for your birthday – or just because, because why not?
+
+Interested? Let's go!
+Apply with your CV and motivation letter via the button below.
+Meet one of our recruiters in a short video call.
+Positive? Then you can expect a maximum of two interview rounds.
+Before the first interview we will ask you to do an assignment.
+
+Read more about our hiring process or check our FAQ.
+
+We do not wish to be contacted by recruitment agencies about this vacancy. No rights can be derived from CVs that are supplied unsolicited.
+Show more Show less",https://nl.linkedin.com/jobs/view/quality-assurance-engineer-at-funda-4501933900?trk=public_jobs_topcard-title,False,"Hi Funda Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I have spent over eight years working as a QA engineer in financial and banking environments, building test frameworks and working closely with developers to ship code with confidence. Your focus on continuous deployment and catching issues early resonates with how I like to work. I have extensive experience with Playwright and building clean test suites that scale.
+
+I also use AI tools like Gemini Code Assist to speed up test generation, always reviewing and understanding the code before it hits the repository. I enjoy collaborating with product owners and developers in Scrum teams to look beyond the immediate feature and understand how changes affect the whole platform.
+
+Best regards,
+Shinoy",Shinoy_Funda_Quality_Assurance_Engineer.docx,Shinoy_Funda_Quality_Assurance_Engineer_Cover_Letter.docx
+78,Stagiair AI & Procesoptimalisatie,"I am a QA automation engineer based in Amstelveen with over eight years of experience building scalable testing frameworks and optimizing technical workflows. Holding a valid EU residence permit with full work authorization, I am ready to start immediately. I have practical experience applying tools like Gemini Code Assist to streamline generation and deployment processes, aligning well with your focus on AI and workflow optimization.","• Analyzed existing development workflows and identified efficiency bottlenecks during large-scale financial software migration projects.
+• Researched and integrated modern technologies such as Playwright TypeScript and automated CI/CD pipelines to accelerate delivery cycles.
+• Streamlined test generation and deployment scripts by utilizing AI tooling like Gemini Code Assist to improve team output.
+• Documented over 15 standard operating procedures and collaborated with stakeholders to translate business requirements into structured technical solutions.",Innovam | Grootste opleider in de mobiliteit,"HBO-stage AI & Procesoptimalisatie – Automotive
+
+Help jij ons de volgende stap te zetten in Artificial Intelligence?
+
+Hoe kunnen we AI-agents inzetten om slimmer en efficiënter trainingsmaterialen te ontwikkelen voor de internationale automotive branche?
+
+Binnen Team International ontwikkelen we trainingsprogramma’s voor bekende internationale automerken, waarmee verkopers, monteurs en technisch specialisten wereldwijd worden opgeleid. AI maakt al onderdeel uit van onze werkprocessen, maar we willen een volgende stap zetten: het ontwikkelen en implementeren van AI-agents. Een uitdagende stage waarin technologie, innovatie en leren samenkomen!
+
+Dit ga je doen
+
+Tijdens jouw stage onderzoek je hoe AI-agents onze ontwikkelprocessen kunnen ondersteunen, versnellen en optimaliseren. Je krijgt alle ruimte om te experimenteren en jouw ideeën in de praktijk te brengen.
+
+Analyseren van bestaande ontwikkelprocessen en signaleren van verbetermogelijkheden.
+Onderzoeken van geschikte AI-technologieën en toepassingen.
+Ontwikkelen, testen en implementeren van AI-agents.
+Inzichtelijk maken van de impact op kwaliteit, efficiëntie en tijdsbesparing.
+Adviseren over de inzet en borging van AI binnen onze werkprocessen.
+
+
+Hier gebeurt het
+
+Innovam is hét opleidings- en trainingsinstituut binnen de mobiliteitsbranche. We ondersteunen vakmensen in een leven lang leren, ontwikkelen en meebewegen in een veranderende wereld. Daarbij combineren we vakkennis met innovatieve technologieën en leermethoden.
+
+Je komt terecht binnen Team International, een team van tien specialisten dat trainingsmaterialen ontwikkelt voor de internationale auto-industrie. We werken in kleine projectgroepen, deels vanuit huis en deels vanuit ons hoofdkantoor in Nieuwegein. We zijn ambitieus, creatief, innovatief en kwaliteitsgericht.
+
+Wat breng je mee?
+
+Je volgt een hbo-opleiding in de richting van AI, ICT, Software Engineering, Technische Bedrijfskunde of een vergelijkbare studierichting.
+Je hebt affiniteit met AI, automatisering en procesoptimalisatie.
+Je bent analytisch, nieuwsgierig, ondernemend en leergierig.
+Je beschikt over goede communicatieve vaardigheden en beheerst de Engelse taal goed.
+Affiniteit met automotive en/of leren en ontwikkelen is een pré.
+
+
+Wat bieden wij jou?
+
+Een uitdagende stage tot 40 uur per week.
+Een concreet innovatievraagstuk met impact op de dagelijkse praktijk.
+Ruimte voor eigen initiatief, onderzoek en experimenten.
+Begeleiding vanuit een enthousiast team van specialisten.
+Een marktconforme stagevergoeding.
+
+
+Solliciteren
+
+Wil jij met AI écht het verschil maken? Dan maken we graag kennis met jou!
+
+Solliciteer direct of mail voor vragen naar werken@innovam.nl. Vertel ons wie je bent, welke opleiding je volgt en waarom deze stage bij jou past. Vermeld ook je beschikbaarheid, stageduur en gewenste startdatum.
+
+Wij kijken uit naar je sollicitatie! 
+Show more Show less",https://nl.linkedin.com/jobs/view/stagiair-ai-procesoptimalisatie-automotive-at-innovam-grootste-opleider-in-de-mobiliteit-4501926766?trk=public_jobs_topcard-title,False,"Hi Innovam Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on exploring how AI agents can support and accelerate training material development within Team International caught my attention. In my recent work, I have used tools like Gemini Code Assist to streamline test generation and deployment scripts, which connects well with your goal of bringing AI into daily development processes. I also have experience documenting standard operating procedures and analyzing existing workflows to find efficiency gains.
+
+Best regards,
+Shinoy",Shinoy_Innovam___Grootste_opleider_in_de_mobiliteit_Stagiair_AI___Procesoptimalisatie.docx,Shinoy_Innovam___Grootste_opleider_in_de_mobiliteit_Stagiair_AI___Procesoptimalisatie_Cover_Letter.docx
+78,Junior Quality Analyst,"I am a QA engineer with over eight years of experience testing web applications and ensuring product quality for financial and enterprise clients. My background includes designing test cases, executing manual and automated tests, and tracking defects using JIRA. I also use Gemini Code Assist to streamline test generation, helping teams ship reliable builds faster.","• Analyzed business requirements to prepare comprehensive test cases, test plans, and test scenarios for web applications.
+• Conducted functional, regression, and exploratory testing to ensure product quality prior to deployments.
+• Identified, documented, and tracked bugs using JIRA while collaborating with development teams to resolve issues.
+• Streamlined test generation scripts and improved testing efficiency utilizing Gemini Code Assist.",UL CyberPark,"Job Description
+
+Experience 01 to 02 Years Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field. Please share the resume to info@equal.ae Contact number : 9074289496
+Analyse business requirements and prepare test cases, test plans, and test scenarios
+Perform manual and/or automated testing on web and mobile applications
+Identify, document, and track bugs using appropriate tools
+Collaborate with developers and product teams to resolve issues
+Conduct regression, functional, and performance testing
+Ensure product quality before deployment
+Maintain proper documentation of test results and reports
+
+Job Skills
+
+Knowledge of Software Testing Life Cycle (STLC) and QA methodologies
+Experience in manual testing (automation is an added advantage)
+Familiarity with bug tracking tools like JIRA, Bugzilla, etc.
+Basic understanding of SQL and databases
+Knowledge of API testing tools (like Postman) is a plus
+Good analytical and problem-solving skills
+Strong communication and teamwork abilities
+Experience in ERP Software will be an added advantage
+Show more Show less",https://nl.linkedin.com/jobs/view/junior-quality-analyst-at-ul-cyberpark-4501242029?trk=public_jobs_topcard-title,False,"Hi UL CyberPark Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I have spent over eight years working as a QA engineer, building test cases, running manual and automated checks, and tracking bugs with tools like JIRA. I also use Gemini Code Assist to speed up test script generation for web applications.
+
+Best regards,
+Shinoy",Shinoy_UL_CyberPark_Junior_Quality_Analyst.docx,Shinoy_UL_CyberPark_Junior_Quality_Analyst_Cover_Letter.docx
+78,AI Agent Engineering Intern,"I am a QA automation engineer currently based in Amstelveen with a valid EU residence permit, looking to apply my technical background to AI agent development. My experience includes building automated test frameworks, managing CI/CD pipelines, and using tools like Gemini Code Assist to streamline script generation. I am comfortable with hands-on experimentation and prototyping practical solutions for engineering teams.","• Prototyped and designed test automation frameworks using Java, Selenium, and TypeScript Playwright to support microservices workflows.
+• Streamlined test generation and deployment tasks by leveraging AI tools like Gemini Code Assist in a banking environment.
+• Evaluated system behavior and maintainability by setting up automated regression builds and provisioning infrastructure with AWS and Terraform.
+• Analyzed engineering needs and documented processes to improve team efficiency and ensure reliable software delivery.",Philips,"Job Title
+
+From Idea to AI Agent: Engineering Internship (Master)
+
+Job Description
+
+Start Date: February/March 2027
+
+Duration: minimum 6 months
+
+Type: Internship
+
+Weekly Presence: 40h (minimum 32h)
+
+Location: Eindhoven
+
+596226 From Idea to AI Agent: Engineering Internship (Master)
+
+The primary goal of this internship is to help the student learn how ideas can be effectively translated into working AI agents and to apply these insights by proposing and prototyping new or improved agents.
+
+Objectives
+
+During the internship, the student will work on the following objectives:
+
+Understanding agent realization Learn how ideas are translated into working agents, including design choices, implementation approaches, and deployment considerations.
+Assessing maintainability Evaluate how agents can be maintained over time, with attention to ownership, update mechanisms, dependencies, and technical debt.
+Exploring interaction and reuse Investigate how agents can interact, be reused, or orchestrated together to form more powerful solutions instead of isolated tools.
+Identifying improvement opportunities Identify concrete improvements to increase agent effectiveness, scalability, reliability, and adoption within an engineering organization.
+
+Activities and Approach
+
+The internship will be exploratory and hands-on. Typical activities include:
+
+Understand new engineering needs and how AI agents can support or assist the engineers
+Analyzing existing or conceptual AI agents and their underlying ideas
+Designing and implementing simple agents to test different approaches
+Evaluating agent behavior, maintainability, and integration aspects
+Experimenting with interaction or orchestration between multiple agents
+Documenting findings, patterns, and lessons learned
+
+Based on the insights gained, the student will propose and prototype new or improved agents, demonstrating how abstract ideas can be transformed into practical, usable solutions.
+
+Deliverables
+
+By the end of the internship, the student is expected to deliver:
+
+An overview of insights on AI needs, agent design, implementation, and maintainability
+One or more working prototypes of AI agents or agent improvements
+Recommendations for improving agent effectiveness, scalability, and reuse
+Clear documentation of design choices and lessons learned
+
+Profile
+
+Student in Computer Science, Software Engineering, AI, Data Science, or a related field
+Student at (applied) university level
+Interest in AI agents, automation, and applied software engineering
+Comfortable with experimenting, learning by doing, and working in an exploratory setting
+Experience and interest in the Electronics Design Automation (EDA) domain is a plus
+
+How We Work Together
+
+We believe that we are better together than apart. For our office-based teams, this means working in-person at least 3 days per week. Onsite roles require full-time presence in the company’s facilities. Field roles are most effectively done outside of the company’s main facilities, generally at the customers’ or suppliers’ locations.
+
+Monthly full-time allowance between €500 - €700 gross, depending on your education level. If you need to relocate to The Netherlands specifically for the internship there will be a different allowance. Part-time internships receive the allowance pro-rata.
+
+Housing compensation, in case of relocating to the vicinity of the office, €300,- net if location is in the vicinity of Amsterdam, €255,- net for all other Philips locations. To be eligible, your usual home-work travel distance needs to be more than 50 km or 1.5 hours of travel time (one way). Afterwards, you need to provide the rental contract from your (new) landlord.
+
+Travel compensation, if you are not eligible for a free public transport (OV chipkaart - student travel product); you can receive max. €192,- net depending on your location. Paid holidays per internship term.
+
+About Philips
+
+We are a health technology company. We built our entire company around the belief that every human matters, and we won't stop until everybody everywhere has access to the quality healthcare that we all deserve. Do the work of your life to help the lives of others.
+
+Learn more about our business.
+Discover our rich and exciting history.
+Learn more about our purpose.
+
+If you’re interested in this role and have many, but not all, of the experiences needed, we encourage you to apply. You may still be the right candidate for this or other opportunities at Philips. Learn more about our commitment to diversity and inclusion here.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/from-idea-to-ai-agent-engineering-internship-master-at-philips-4501254887?trk=public_jobs_topcard-title,False,"Hi Philips Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your internship focused on translating ideas into working AI agents fits well with my background in software automation and tooling. During my recent work, I used Gemini Code Assist to streamline script generation and deployment processes, which gave me practical exposure to applying AI tools in engineering tasks. I enjoy hands-on prototyping, exploring how tools interact, and figuring out how to keep systems maintainable over time.
+
+I am eager to bring my background in software testing, framework design, and AI-assisted workflows to the Eindhoven team to help prototype and evaluate new agent solutions.
+
+Best regards,
+Shinoy",Shinoy_Philips_AI_Agent_Engineering_Intern.docx,Shinoy_Philips_AI_Agent_Engineering_Intern_Cover_Letter.docx
+55,Senior Software Design Quality Engineer,"I am a QA automation engineer with over 8 years of experience building scalable test frameworks and managing continuous delivery pipelines for financial clients. I have hands-on experience using Selenium, Playwright, and Java to ensure software reliability across complex microservices architectures. Recently, I have also streamlined test generation workflows using Gemini Code Assist.","• Led test automation and quality processes using Java, Selenium, and Playwright across financial software projects to maintain release stability.
+• Managed CI/CD pipelines and provisioned test environments using Jenkins, Terraform, and AWS to support continuous software delivery.
+• Performed backend database validation and data integrity checks utilizing complex Oracle SQL queries.
+• Streamlined test script generation and deployment tasks by incorporating AI-assisted tooling like Gemini Code Assist into daily workflows.",Philips,"Job Title
+
+Senior Software Design Quality Engineer - AI
+
+Job Description
+
+In this role, you have the opportunity to
+
+As a highly experienced Senior Design Quality AI Engineer you will have opportunity to lead design assurance activities for complex software-driven and AI-enabled products. This role requires deep expertise in software development, design quality engineering, and applied artificial intelligence, ensuring products meet the highest standards of safety, performance, compliance, and reliability.
+
+The ideal candidate will act as a strategic technical SME within the organization, partnering cross functionally with Engineering, Product Management, Data Science, Cybersecurity, Clinical/Regulatory, and Manufacturing teams to embed quality and compliance throughout the product lifecycle. that Please note no relocation support will be provided.
+
+You are responsible for
+
+Design Quality Engineering Expertise
+
+Lead Design Quality Engineering activities for assigned projects across the full software product lifecycle—from concept to commercialization.
+Drive compliance with design control processes (e.g., ISO 13485, IEC 62304, ISO 14971, IEE1633, and AI regulation frameworks such as EU AI Act-ready practices).
+Act as key partner for defining and maintaining quality strategies, KPIs for complex, multi component systems integrating software, cloud, data, and AI/ML in compliance with applicable regulations and standards.
+
+Software & AI Quality Assurance
+
+Oversee quality planning, documentation, and reviews for software and AI-enabled solutions (foundation models, prompt engineering).
+Design quality assurance for deep neural networks”, as well as “Governance of training pipelines” (for reproducibility).
+Ensure robust validation strategies for artificial intelligence models, including dataset quality, model performance, bias detection, and continuous learning.
+Partner with R&D teams to ensure transparency, explainability, and traceability in AI model development.
+
+Risk Management & Compliance
+
+Oversee risk management activities per ISO 14971, including hazard analyses, FMEAs, fault tree analyses, cybersecurity risk assessments, and AI-specific risks.
+Evaluate design robustness and reliability using data-driven methods and statistical techniques.
+
+Technical Reviews & Design Assurance
+
+Collaborate with R&D team and conduct expert-level design reviews on architecture, algorithms, code, test strategy, and verification/validation evidence.
+Identify gaps early in the design and drive cross-functional remediation.
+Serve as a quality SME during regulatory submissions and audits.
+
+Process Excellence & Continuous Improvement
+
+Mentor teams in quality engineering best practices.
+Support in developing advanced processes for AI product lifecycle, dataset governance, software traceability, DevOps, and continuous quality monitoring.
+Champion culture of “Quality by Design” across R&D.
+
+You are a part of
+
+You will be part of the global Philips Q&R organization and will be reporting within the Design Quality team for IGT-Systems. As a member of this team, you contribute to our constant strive for shift left approach and further product quality improvements, so we continuously exceed both internal and external stakeholder expectations.
+
+To succeed in this role, you should have the following skills and experience
+
+We are looking for a self-motivated and skilled individual who continuously strives for excellence as a way of life, not just as a job. We’re looking for someone who can inspire others to adopt this mentality of prioritizing quality above all else in a relentless pursuit to improve the quality of life for the billions of people, that Philips improves every year.
+
+Specific Skill Requirements For This Role Include
+
+Bachelor's (Master’s preferred) degree in Software Engineering, computer science or related field with 15+ years of experience.
+Experience in New product development, and LCM projects as Design Quality Engineer.
+Technical skills in C++, C# Python or any programming language will be a plus.
+Sound understanding of regulatory landscape including ISO13485, ISO14971, IEEE1633, FDA Drugs and cosmetic act (CFRs), IEC62304 and AI.
+Sound understanding of AI foundation models, prompt engineering, and data processing techniques.
+Experience with automated testing tools and frameworks (e.g., Selenium, JUnit, PHPUnit).
+Excellent analytical and problem-solving abilities.
+Proven ability to lead and mentor teams in a collaborative environment.
+Strong communication skills, both written and verbal, with the ability to convey complex technical concepts to non-technical stakeholders.
+Experience with Agile methodologies and tools.
+Knowledge of regulatory standards and compliance related to software quality assurance and AI.
+
+Compensation & Benefits
+
+Doing meaningful work should come with fair, transparent rewards. The base salary range for this role is EUR 78,187.00 - EUR 130,312.00 gross per year. We determine pay within the range using objective factors, like the skills the role requires, your relevant experience and the responsibility you'll have in this role, alongside internal equity and local market considerations.
+
+This role is eligible for 3% short term incentive with your rewards linked to both individual performance and company results. We’ll share the full approach with you during the interview process, so you can make a clear, informed decision. Benefits include hybrid working, paid time-off, health and wellbeing benefits, learning and development opportunities.
+
+How We Work Together
+
+We believe that we are better together than apart. For this role, it means working in-person at least 3 days per week.
+
+About Philips
+
+We are a health technology company. We built our entire company around the belief that every human matters, and we won't stop until everybody everywhere has access to the quality healthcare that we all deserve. Do the work of your life to help the lives of others.
+
+Learn more about our business.
+Discover our rich and exciting history.
+Learn more about our purpose.
+
+If you’re interested in this role and have many, but not all, of the experiences needed, we encourage you to apply. You may still be the right candidate for this or other opportunities at Philips. Learn more about our culture of impact with care here.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-software-design-quality-engineer-ai-at-philips-4372067993?trk=public_jobs_topcard-title,False,"Hi Philips Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on software design quality and automated testing aligns well with my background in building test automation frameworks and managing release pipelines. In my recent work with financial clients, I have focused on setting up robust test coverage using Selenium and Playwright, while also using tools like Gemini Code Assist to streamline test generation. I am comfortable working alongside cross-functional teams to identify bottlenecks and keep quality standards high throughout development.
+
+Best regards,
+Shinoy",Shinoy_Philips_Senior_Software_Design_Quality_Engineer.docx,Shinoy_Philips_Senior_Software_Design_Quality_Engineer_Cover_Letter.docx
+55,Test Automation Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks using Python, Java, and CI/CD pipelines. My background includes translating technical requirements into structured test plans and working closely with development teams to ensure software reliability. I bring hands-on experience in test automation and backend validation across complex environments. I hold a valid EU residence permit and am based near Eindhoven.","• Set up and maintained automated test frameworks using Python and CI/CD tooling to ensure continuous software validation.
+• Translated system and software requirements into practical test plans and test strategies aligned with project goals.
+• Analyzed test results, debugged software issues, and collaborated with multidisciplinary teams to share knowledge.
+• Reviewed test approaches and code while helping maintain high quality standards across development lifecycles.",Looper Engineering,"Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests tot de validatie van embedded systemen, samen met ontwikkelaars, system engineers en testcollega's.
+
+De functie
+Locatie: regio Eindhoven.
+Dienstverband: fulltime.
+Opleidingsniveau: hbo of wo.
+Salaris: marktconform, afhankelijk van ervaring.
+
+Wat ga je doen
+Opzetten, onderhouden en verbeteren van geautomatiseerde testframeworks met Python, C++ en CI/CD-tooling.
+Systeem- en software-eisen omzetten naar testplannen en teststrategieën die echt iets opleveren.
+Testresultaten analyseren, software debuggen en structurele verbeteringen aandragen.
+Samenwerken in multidisciplinaire teams waar kennisdelen de norm is.
+Afhankelijk van je ervaring: collega's coachen en code en testaanpakken reviewen.
+
+Wat vragen wij
+Een afgeronde hbo- of wo-opleiding in (Technische) Informatica, Embedded Systems, Software Engineering of een vergelijkbare richting.
+Ervaring met testautomatisering in een software- of embedded omgeving.
+Programmeerervaring in Python, C++ of C#.
+Een analytische, gestructureerde werkwijze met oog voor detail en kwaliteit.
+
+Wat bieden wij
+Uitdagende hightech projecten waarin jouw werk direct zichtbaar is in de kwaliteit van het eindproduct.
+Ruimte om te groeien in testarchitectuur, embedded validatie of een coachende rol.
+Een marktconform salaris met goede secundaire arbeidsvoorwaarden.
+Een omgeving waar vooruitgang in technologie én in mensen centraal staat.
+
+Interesse? Solliciteer direct bij Looper Engineering!
+Show more Show less",https://nl.linkedin.com/jobs/view/test-automation-engineer-at-looper-engineering-4501939238?trk=public_jobs_topcard-title,True,,Shinoy_Looper_Engineering_Test_Automation_Engineer.docx,
+55,Prompt Engineer and AI Solutions Intern,I am a QA Automation Engineer with over eight years of experience translating technical workflows into structured scripts and documentation. I have practical exposure to AI-assisted tooling like Gemini Code Assist to streamline test generation and deployment. I am eager to apply my analytical background and prompt testing skills to support the Tech Team in building responsible AI solutions at Constanter.,"• Tested and reviewed workflows and documentation by translating business needs into structured instructions and scripts.
+• Ensured accuracy and consistency in technical outputs by following clear development policies and maintaining detailed documentation.
+• Collaborated with cross-functional teams to test emerging digital solutions and support smooth implementation.
+• Streamlined script generation and deployment workflows using AI tools like Gemini Code Assist to improve team efficiency.",Constanter,"Who We Are
+
+Constanter is one of Europe’s largest independent philanthropic organizations, established to promote respect for human dignity, sustainability and social justice. Founded and fully supported by the Brenninkmeijer family-business owners, it serves as an umbrella organization for the Porticus and Laudes foundations, among others.
+
+Constanter Philanthropy Services (CPS) professionally supports and enables all of the philanthropic organisations founded by the Brenninkmeijer family entrepreneurs to maximise their impact in service of the common good. CPS does this through providing high-quality, fit-for-purpose operational support in the areas of HR, IT, Finance, Risk, Legal, Tax, Insurances, Facilities, Travel, Procurement, Security, Project Management, and Reporting. CPS dedicates most of its work to the support of Porticus and Laudes Foundation. CPS is a global organization, built on the premise of strong collaboration and striving for professional excellence together. The work we do makes a real difference, so we dedicate the best of our skills and knowledge to it, striving to make a positive contribution every day.
+
+Job Description
+
+PURPOSE OF THE JOB
+
+As a Prompt Engineer and AI Solutions Intern, you will support the Tech Team in designing, testing, and improving AI prompts, AI agents, and AI-enabled workflows that help colleagues work more effectively. You will contribute to practical experimentation with tools such as Copilot Studio, GitHub Copilot or Claude Code helping translate defined business needs into innovative, responsible, and well-structured AI solutions.
+
+Working closely with the AI Implementation Lead and Tech Team colleagues, you will have the opportunity to experiment with emerging AI technologies and help turn ideas into working solutions. From AI agents and knowledge assistants to intelligent search and automation, you will contribute to projects that improve how colleagues access knowledge, collaborate, and work more effectively across the organisation.
+
+Key Responsibilities
+
+Builds, reviews, and tests AI agents using tools such as Copilot Studio, GitHub Copilot or Claude Code, based on user needs, workflows, and source materials. 
+Designs, tests, and improves prompts for everyday business and knowledge use cases. 
+Helps ensure agents comply with the organisation's policies for agent development, including accuracy, privacy, sensitivity, bias, and human review. 
+Keeps clear documentation of prompts, agents, and what works well. 
+
+Guidance & Coaching
+
+You will receive regular guidance and coaching from the AI Implementation Lead, who will be your primary day-to-day point of contact throughout the internship. Through regular check-ins, feedback sessions, and collaborative working sessions, you will receive support in developing your skills in prompt engineering, AI agent development, testing, and responsible AI practices.
+
+You will work closely alongside the wider Tech Team, gaining hands-on experience by contributing to real projects and learning from colleagues with different areas of expertise. In addition, you will have access to mandatory training provided by the team as well as a range of learning resources and courses available through our internal learning platform, helping you build both technical knowledge and professional skills in a structured and supportive environment.
+
+Qualifications
+
+KEY QUALIFICATIONS & SKILLS
+
+Currently pursuing or recently completed a university degree in a relevant field such as Artificial Intelligence, Computer Science, Data Science, Information Management, Human-Computer Interaction, or a related discipline. 
+Strong interest in generative AI, prompt engineering, agent building, responsible AI, and practical AI adoption in organisations. 
+Experience with tools such as Copilot Studio, Github Copilot or Claude Code. 
+Ability to structure information clearly and translate user needs into prompts, agent instructions, examples, workflows, and documentation. 
+Familiarity with basic testing, documentation, knowledge management, user research, or process mapping is an advantage. 
+Strong written and verbal communication skills in English. 
+Curious, analytical, and practical mindset, with willingness to learn through experimentation. 
+Comfortable working in a collaborative, international, and purpose-driven environment. 
+Availability to work part-time, preferably 3 days per week. 
+
+Additional Information
+
+Additional information:
+
+Internship stipend of 420 EUR/month, based on 3 days per week. 
+An (online) assessment can be part of the recruitment process. Reference checks are part of the final hiring procedure. 
+
+If you wish to apply, please submit your CV and motivation letter in English (in PDF format) by the application deadline.
+
+We stand for equal opportunities and are committed to recruiting and retaining a diverse team in an equitable and inclusive environment. We strongly encourage applications of people with lived experience, as well as from candidates coming from any underrepresented groups. If you need any adjustments to the application process, please let us know, we are happy to accommodate. 
+Show more Show less",https://nl.linkedin.com/jobs/view/prompt-engineer-and-ai-solutions-intern-at-constanter-4501201552?trk=public_jobs_topcard-title,True,,Shinoy_Constanter_Prompt_Engineer_and_AI_Solutions_Intern.docx,
+55,Senior software ontwikkelaar,"I am a software engineer with over 8 years of experience building scalable applications and automated testing frameworks in Java and TypeScript. Currently holding a valid EU residence permit in Amstelveen, I specialize in backend validation, test automation, and CI/CD pipelines. I have hands-on experience designing robust technical workflows and collaborating closely with cross-functional teams to deliver production-ready software.","• Designed and maintained automated test frameworks and software components using Java, Selenium, and TypeScript to ensure high system reliability and data integrity.
+• Built and validated complex backend workflows and database queries using Oracle SQL to support critical financial and enterprise data processing systems.
+• Orchestrated automated CI/CD pipelines and provisioned environments using AWS, Terraform, and Docker to support seamless continuous delivery.
+• Streamlined test generation and development scripts using Gemini Code Assist to improve efficiency in software delivery.",OverheidZZP,"Over de functie
+
+In het kort: Je gaat een DGN/IMX Delta Checker ontwerpen, ontwikkelen, testen en in productie brengen, inclusief rapportagefunctionaliteit, documentatie en kennisoverdracht, ter ondersteuning van de infragegevensketen binnen het Plan B- en ERTMS-programma.
+
+Inhuuropdracht
+
+Voor Loxia zoeken wij tijdelijk een senior software ontwikkelaar.
+
+Opdrachtomschrijving
+
+Het betreft hier een resultaatgerichte opdracht waarbij de inhuurprofessional zelfstandig werkt aan een duidelijk afgebakende opdracht met een meetbaar resultaat. Het komend jaar wordt er verder gewerkt aan het realiseren van een delta checker voor project IMX en DGN’s en de mogelijkheid om een rapportage hiervan te genereren. De delta checker gebruikt de IMX uitwisselscope van ProRail om de verplichte velden te identificeren. Ingenieur bureaus kunnen hiermee controleren of er fouten/afwijkingen zijn in de project IMX, voordat de project IMX gebruikt wordt in de IMX verrijker.
+
+De opdracht omvat het ontwerpen, doorontwikkelen, testen en in productie nemen van de DGN/IMX Delta Checker binnen het Plan B-applicatielandschap. De applicatie wordt voorzien van functionaliteit voor het vergelijken en valideren van IMX- en DGN-bestanden, inclusief rapportagemogelijkheden, ter ondersteuning van de huidige infragegevensketen en toekomstige ontwikkelingen binnen het ERTMS-programma. Daarnaast omvat de opdracht het opleveren van technische documentatie en het overdragen van specialistische kennis aan interne medewerkers, zodat zij de applicatie na afloop van de opdracht zelfstandig kunnen beheren, onderhouden en verder ontwikkelen.
+
+Resultaten
+
+De opdracht is klaar en naar tevredenheid afgerond als onderstaande is afgerond / opgeleverd:
+
+Technisch ontwerp en architectuur: Een uitgewerkt technisch ontwerp en modulaire architectuur voor de DGN/IMX Delta Checker, passend binnen het Plan B-applicatielandschap en de geldende standaarden van ProRail en Loxia.
+DGN/IMX Delta Checker: Een volledig functionerende applicatie voor het vergelijken en valideren van IMX- en DGN-bestanden, inclusief het signaleren van fouten, afwijkingen en inconsistenties op basis van onder andere de IMX-uitwisselscope van ProRail.
+Rapportagefunctionaliteit: Geïntegreerde rapportagefunctionaliteit waarmee ingenieursbureaus geconstateerde fouten, afwijkingen en ontbrekende gegevens inzichtelijk kunnen maken.
+Productieoplevering: Een uiterlijk eind 2027 geteste, productiewaardige en in productie genomen applicatie die de huidige infragegevensketen ondersteunt en geschikt is voor verdere doorontwikkeling binnen het Plan B- en ERTMS-programma.
+Technische documentatie: Volledige en actuele documentatie van de software, architectuur, ontwerpkeuzes en relevante domeinkennis ten behoeve van zelfstandig beheer, onderhoud en verdere ontwikkeling.
+Kennisoverdracht: Eind 2027 zijn de interne medewerkers opgeleid en in staat om de ontwikkelde software verder uit te beheren en verder vorm te geven. Hierbij is de specialistische kennis die zelfstandige bezit overgedragen aan de interne medewerker. Hierdoor is Prorail niet meer afhankelijk van de unieke en specialistische kennis die zelfstandige bezit.
+
+De inhuurprofessional werkt zelfstandig aan deze opdracht in samenwerking met collega’s binnen ProRail.
+
+Over de klant
+
+Als senior software ontwikkelaar is er plek op de afdeling Loxia. Deze afdeling houdt zich bezig met de ontwikkeling en het beheer van tools ten behoeve van de treinbeveiliging en -beheersing. De afdeling bestaat uit ongeveer 150 specialisten op het gebied van softwareontwikkeling, data-engineering en procesontwikkeling.
+
+Eisen
+
+Dienstverband: ZZP (of detachering)
+Hbo- werk en denkniveau.
+Ruime ervaring als software ontwikkelaar (Java).
+Kennis van softwaretoepassingen in het spoorse domein en specifiek de nieuwe spoorbeveiligingstechnologie (ERTMS).
+Beschikt over uitstekende communicatieve vaardigheden, zowel mondeling als schriftelijk.
+
+Wensen
+
+Geen wensen
+
+Overige informatie
+
+Optie tot verlenging: Ja, indien project uitloopt door omstandigheden buiten de invloedsfeer van de zzp'er
+
+Gespreksdatum: Onbekend
+
+Dienstverband: ZZP (of detachering)
+
+Over de opdrachtgever
+
+De sluitingsdatum van deze opdracht is de harde deadline van onze opdrachtgever.
+
+Om je krachtig voor te kunnen dragen hebben wij minimaal één werkdag nodig om samen met jou alle bescheiden in orde te maken.
+Wanneer je interesse hebt in deze opdracht en overtuigd bent van een sterke match, reageer dan direct!
+Naast een actueel en op de opdracht gericht CV zullen wij altijd vragen om een bondige persoonlijke motivatiebrief (inclusief een toelichting per functie-eis en -wens) en een indicatief uurtarief/maandloon.
+
+Op basis van deze informatie kunnen wij voor je aan de slag! We nemen contact met je op om alle verdere details goed door te nemen en duidelijke afspraken met je te maken. 
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-software-ontwikkelaar-at-overheidzzp-4501990560?trk=public_jobs_topcard-title,False,"Hi OverheidZZP Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your project at Loxia involving the DGN/IMX Delta Checker and the broader ERTMS program aligns well with my background in software development, backend validation, and working with complex data structures. In my recent roles, I have built reliable applications, set up automated pipelines using Java and TypeScript, and handled intricate data validation tasks. I am comfortable working independently to design, test, and deliver software solutions that meet strict technical standards.
+
+Best regards,
+Shinoy",Shinoy_OverheidZZP_Senior_software_ontwikkelaar.docx,Shinoy_OverheidZZP_Senior_software_ontwikkelaar_Cover_Letter.docx
+45,Software Engineer Machine Learning,"I am a QA Automation Engineer with over 8 years of experience working with Java, Python, and SQL across financial and tech systems. In my recent roles, I have focused on test automation, code migration, and utilizing tools like Gemini Code Assist to streamline script generation. I hold a valid EU residence permit, am based in the Netherlands, and am available to start immediately.","• Evaluated and reviewed code logic during framework migrations and automation script development.
+• Wrote and maintained test scripts and validation logic using Java, Python, and SQL workflows.
+• Analyzed data processing steps and identified edge cases to ensure data integrity across systems.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist.",Alignerr,"About The Role
+
+What if your machine learning expertise could directly influence how the most advanced AI systems in the world think, reason, and write code? We're looking for experienced ML engineers in Amsterdam and across the Netherlands to evaluate AI-generated machine learning solutions — catching errors, improving quality, and helping frontier AI models get genuinely better at one of the hardest things they do.
+
+This is a fully remote, flexible contract role. Work asynchronously on your own schedule, from wherever you are. No fixed hours, no meetings — just high-impact, expert work that matters.
+
+Organization: Alignerr
+Type: Hourly Contract
+Location: Remote (Netherlands)
+Commitment: Flexible, project-based
+
+What You'll Do
+
+Review and evaluate AI-generated machine learning code — including Python, TensorFlow, PyTorch, and scikit-learn — for correctness, efficiency, scalability, and clarity
+Write high-quality ML solutions to modeling, data processing, and deployment problems across a range of difficulty levels
+Craft clear, developer-friendly explanations for model architecture decisions, code logic, and problem-solving approaches
+Identify edge cases, ambiguities, and weaknesses in problem statements, datasets, or AI-generated responses
+Help set the quality bar for how AI understands and produces machine learning code
+
+Who You Are
+
+Deeply fluent in machine learning — you know your way around model development, data preprocessing, training pipelines, and deployment
+Hands-on experience with ML frameworks such as TensorFlow, PyTorch, or scikit-learn
+Strong written communicator — able to explain complex ML concepts clearly and precisely
+Detail-oriented and rigorous — you catch what others miss and care about getting things right
+Self-motivated and comfortable working independently in an async environment
+
+Nice to Have
+
+3–5+ years working on machine learning projects, pipelines, or MLOps
+Experience with model evaluation, cloud deployment, or production ML systems
+Bachelor's, Master's, or PhD in Computer Science, Machine Learning, or a related field
+Background in data labeling, RLHF, or other AI training workflows
+Prior experience with code review or technical writing
+
+Why Join Us
+
+Work on cutting-edge AI projects alongside leading research labs and top AI teams
+Fully remote and async — work when and where it suits you, with no minimum hour commitments beyond project needs
+Freelance autonomy with the structure of meaningful, task-based work
+Your contributions directly improve AI models used by top research labs and enterprise teams worldwide
+High-performing contributors take on expanded responsibilities and lead new programs
+Potential for ongoing work and contract extension as new projects launch
+Show more Show less",https://nl.linkedin.com/jobs/view/software-engineer-%E2%80%93-machine-learning-ai-training-at-alignerr-4501909531?trk=public_jobs_topcard-title,False,"Hi Alignerr Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+While my background is primarily rooted in QA automation, coding, and backend data validation rather than core machine learning model development, I have spent years reviewing code, writing automation scripts in Java and Python, and working closely with technical systems. I am comfortable working independently in async environments and have experience using tools like Gemini Code Assist to streamline script creation and review.
+
+Best regards,
+Shinoy",Shinoy_Alignerr_Software_Engineer_Machine_Learning.docx,Shinoy_Alignerr_Software_Engineer_Machine_Learning_Cover_Letter.docx
