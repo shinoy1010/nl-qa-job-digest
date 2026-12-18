@@ -1,0 +1,992 @@
+Match Score,Target Role,Tailored Summary,Tailored Bullets,Company,Job Description,Apply Link,Easy Apply,Cover Letter,CV File,CL File
+92,Senior QA Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and CI/CD pipelines for financial clients. I specialize in Java, Selenium, and Playwright, and I am comfortable owning testing end-to-end across web applications and backend services. Recently, I have also used tools like Gemini Code Assist to streamline test generation and deployment scripts.","• Migrated Selenium-Java frameworks to Playwright TypeScript for credit analysis workflows, boosting test execution efficiency by 20%.
+• Created and maintained comprehensive automated test suites while performing manual exploratory testing and sanity checks on deployment builds.
+• Implemented automated CI/CD regression test pipelines using Jenkins, Docker, and AWS to maintain high release stability.
+• Streamlined test generation scripts and deployment processes utilizing Gemini Code Assist to meet quality and maintenance requirements.",Kake,"Senior QA Engineer - Remote
+
+Kake is a remote-first company and a people-first global community of senior engineers. Kake engineers are behind some of the world’s most innovative products (Brands you’ve heard!), from Fortune 500 to fast-growing companies. We believe it’s not where your table is, but what you bring to the table that matters. Our community spans 45,000+ engineers across 55+ countries; join a culture where great people stay, grow, and thrive (and love eating kake!).
+
+We’re looking for Senior QA Engineers with strong experience in manual or automated testing, skilled in ensuring the quality of high-performance, scalable systems, and committed to quality best practices. It's a great fit for people who enjoy owning quality end-to-end and collaborating closely with product and engineering teams to ship reliable, well-crafted software.
+
+What you’ll build and own
+Design and execute comprehensive test strategies, test plans, and test cases.
+Perform manual testing to identify functional, integration, usability, and edge-case issues.
+Create, maintain, and improve automated test suites and testing frameworks.
+Test web applications, APIs, and backend services for functionality, reliability, and performance.
+Validate AI-generated code and features to ensure they meet quality, maintainability, and business requirements.
+Investigate defects, perform root cause analysis, and collaborate with developers on solutions.
+Contribute to quality best practices and continuous improvement initiatives across projects.
+Participate in requirement reviews and help identify risks early in the development process.
+
+Core Requirements 
+5+ years of experience in Quality Assurance or Software Testing.
+Strong experience with both manual and automated testing methodologies.
+Experience testing web applications, APIs, mobile apps, and backend systems.
+Hands-on experience with automation tools such as Playwright, Cypress, Selenium, WebdriverIO, or similar.
+Familiarity with CI/CD pipelines and modern software development workflows.
+Ability to review application code and understand system behavior when investigating issues.
+Excellent written and verbal communication skills in English.
+Ability to work independently in a remote, fast-paced environment.
+
+Nice-to-Have
+Experience testing software developed with AI coding tools such as GitHub Copilot, Cursor, Claude, or ChatGPT.
+Programming experience in JavaScript, TypeScript, Python, Java, C#, or similar languages.
+Experience with performance, security, accessibility, or load testing.
+Experience contributing to test strategy, QA processes, or quality initiatives at a senior level.
+Comfortable working flexible hours to overlap with distributed teams across different time zones.
+
+Additional
+US Timezone Overlap: 5h–6h daily PST
+
+Why Join Kake?
+The icing on the Kake:
+💰 Competitive Pay in USD: Work globally, get paid globally.
+🌎 Fully Remote: Simply put, we trust you.
+💜 Better Me Fund: We invest in your personal growth and passions.
+🎂 Compassion is Badass: Join a community that invests in social good.
+
+Ready for your piece of the Kake? Apply now!
+
+Quick note: Due to the high volume of applications, only shortlisted candidates will be contacted.
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-qa-engineer-remote-at-kake-4491922603?trk=public_jobs_topcard-title,False,"Hi Kake Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on building high-performance systems and owning quality end-to-end fits well with my background in test automation and manual testing. In my recent work, I have built test frameworks using Java and Playwright, while also validating backend services and APIs. I am comfortable working independently in remote settings and collaborating closely with development teams to find root causes for tricky issues.
+
+I have also explored tools like Gemini Code Assist to speed up test script generation, which aligns with your interest in validating AI-generated code and features. I enjoy tackling complex testing problems and helping teams ship reliable software without unnecessary friction.
+
+Best regards,
+Shinoy",Shinoy_Kake_Senior_QA_Engineer.docx,Shinoy_Kake_Senior_QA_Engineer_Cover_Letter.docx
+85,Test Manager,"I am a QA automation engineer with over eight years of experience optimizing testing processes for financial clients. In my recent work, I have defined test strategies, built scalable automation frameworks using Playwright and Selenium, and streamlined workflows with Gemini Code Assist. I hold a valid EU residence permit and am ready to contribute to the arrears management transformation at Nationale-Nederlanden.","• Defined and maintained test strategies and quality approaches for banking workflows, coordinating testing across multiple teams and stakeholders.
+• Migrated automation frameworks to Playwright TypeScript and utilized Java Selenium to improve execution efficiency and test coverage.
+• Managed testing risks, backend validation using Oracle SQL, and defect tracking in JIRA to ensure release readiness in regulated environments.
+• Streamlined test generation and deployment scripts by deploying AI tools like Gemini Code Assist to support agile delivery.",Nationale-Nederlanden,"This is a 1-year freelance assignment, 24 hours per week
+
+As a Test Manager at Nationale-Nederlanden (NN), you will play a key role in the Empowered Product Team within the Debt Recovery, Collections & Financial Health department at one of the Netherlands’ largest financial services companies. Based in The Hague, you will use your testing expertise to drive quality across our software products and services, helping us deliver reliable solutions that truly make a difference to our customers and stakeholders.
+
+What you are going to do 
+
+Debt Recovery, Collections & Financial Health (DRC&FH) supports customers who are facing or may be at risk of financial difficulties. Our ambition is not only to manage arrears effectively, but also to help customers regain and maintain their financial health.
+
+DRC&FH is currently undergoing a major transformation through our Transformation Arrears Management (Trans-AM) program. We are modernizing our processes, technology and way of working to create a more digital, effective and customer-focused arrears management landscape.
+
+Testing and quality assurance are key to making this transformation successful. You will help shape and strengthen our testing capabilities, working across systems, processes and teams to ensure that changes work reliably from end to end. You will have plenty of room to bring your expertise, improve the way we test and make a visible impact.
+
+As a Test Manager, you will be responsible for leading testing and quality assurance activities within a multidisciplinary team of around 15 professionals. You will define the testing strategy, provide guidance and coaching to QA Engineers, and work closely with business and IT stakeholders to ensure high-quality delivery outcomes. You will:
+
+Define and maintain the overall test strategy, governance framework, and quality approach for a complex transformation programme, including test planning, automation, documentation, and reporting
+Coordinate testing activities across multiple teams, applications, suppliers, and business stakeholders, ensuring adequate coverage of system, integration, end-to-end, UAT, regression, performance, security
+Coach and support testers across the programme, promoting quality engineering practices, test automation, knowledge sharing, and continuous improvement
+Promote and expand test automation practices, improving test coverage, delivery efficiency, and product quality
+Manage testing risks, defects, environments, test data, and dependencies, ensuring issues are proactively addressed and escalated where required
+Ensure compliance with regulatory, audit, and organisational standards, maintaining appropriate test documentation, traceability, governance, and evidence
+Collaborate with business, security, supplier, and other stakeholders to align testing priorities, coordinate user acceptance testing, and support release readiness and sign-off decisions
+Provide clear reporting on testing progress, quality metrics, risks, and overall programme readiness, while driving continuous improvement and risk-based testing practices
+
+What we offer you
+
+Our people are the driving force behind our organisation. We value the knowledge and expertise you bring. We believe that your temporary commitment can take our organization to a higher level. We offer you:
+
+A competitive hourly rate depending on your knowledge and experience 
+A 1-year assignment
+Hybrid way of working, partly from home and partly from the office in the Hague 
+International working environment with loads of knowledge sharing
+
+Who you are 
+
+You are an experienced Test Manager with a strong background in test strategy, governance, and coordinating testing across complex programmes and multiple stakeholders. You have proven expertise in risk-based testing, quality assurance, and managing testing risks to support informed release decisions and successful delivery outcomes. You are a strong communicator who leads, coaches, and mentors testing teams while effectively collaborating with business, IT, security, and supplier partners.
+
+What You Bring
+
+Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent professional experience
+At least 5 years of experience in software testing and quality assurance, including 2-3 years in a Test Manager, Test Lead, or similar leadership role
+Experience developing test strategies, test plans, governance frameworks, and coordinating testing across multiple systems, teams, and supplier
+Strong knowledge of software testing methodologies, quality assurance practices, defect management, and the software development lifecycle
+Experience in Agile/Scrum delivery environments and familiarity with CI/CD practices and tools such as GitLab Pipelines
+Good understanding of modern test automation and quality engineering practices, including frameworks such as Playwright, Cypress, Jest, or similar industry-standard tooling
+Familiarity with web, API, integration, and backend testing, including REST/SOAP services, API testing tools, and database validation techniques
+Working knowledge of technologies commonly used in modern software development, such as JavaScript, TypeScript, Python, and frontend architectures, enabling effective collaboration with engineering teams
+Experience working within banking, insurance, or another regulated environment is highly desirable
+ISTQB Advanced Test Manager (CTAL-TM), TMAP, or equivalent testing certification
+Experience with performance and security testing
+Experience leading quality transformation, test automation adoption, or testing process improvements across multiple teams
+Knowledge of DevOps and cloud-native delivery practices
+
+Who you will work with
+
+As Test Manager DRC&FH, you will join NN Bank’s Transformation Arrears Management (Trans-AM) project team within Risk. Trans-AM is responsible for driving the transformation of the Debt Recovery, Collections & Financial Health (DRC&FH) department.
+
+As part of an Empowered Product Team (EPT), you will be responsible for shaping and driving the overall test strategy and approach. You will coordinate end-to-end testing across teams and systems, provide guidance to QA engineers and other team members, and ensure that quality is embedded throughout the development process. In close collaboration with business and IT stakeholders across the value chain, you will identify risks, improve testing practices and help deliver reliable solutions that support our customers, intermediaries and colleagues.
+
+Any questions? 
+
+If you have any questions about the job, you can reach out to Nina Moekotte (Talent Acquisition Specialist) via nina.moekotte@nn-group.com. 
+Show more Show less",https://nl.linkedin.com/jobs/view/test-manager-transformation-arrears-management-program-freelance-at-nationale-nederlanden-4502900662?trk=public_jobs_topcard-title,False,"Hi Nina Moekotte,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+At Nationale-Nederlanden, your Trans-AM program needs strong quality leadership to modernize arrears management processes. Throughout my career in global banking and financial services, I have shaped test strategies, coordinated testing across multidisciplinary teams, and guided engineers in test automation practices. I have also used tools like Gemini Code Assist to streamline test generation and deployment scripts, which helps teams deliver reliable solutions more efficiently.
+
+Managing testing risks, backend validation with Oracle SQL, and ensuring compliance in regulated environments are core parts of my background. I am ready to bring this experience to the Debt Recovery, Collections and Financial Health department.
+
+Best regards,
+Shinoy",Shinoy_Nationale_Nederlanden_Test_Manager.docx,Shinoy_Nationale_Nederlanden_Test_Manager_Cover_Letter.docx
+85,Cloud QA Engineer,"I am a QA automation engineer with over 8 years of experience building scalable test frameworks and CI/CD pipelines for distributed financial systems. My background includes working with Java, TypeScript, and AWS to maintain reliable test environments. I also utilize Gemini Code Assist to streamline test generation workflows and help teams catch regressions early.","• Maintained and migrated end-to-end test suites using Java Selenium and Playwright TypeScript to support complex distributed microservices architectures.
+• Orchestrated automated CI/CD regression test builds via Jenkins while provisioning underlying test environments using Terraform and AWS.
+• Executed complex Oracle SQL queries to validate backend datasets and ensure data integrity across credit risk and transaction workflows.
+• Streamlined test generation and deployment scripts utilizing Gemini Code Assist to improve execution efficiency and reduce defect leakage.",ClickHouse,"Data Plane - Cloud QA Engineer
+
+About The Team
+
+The Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes to core database features, cloud features and platform migrations must work on every cloud provider and across a wide range of customer workloads. As a Cloud QA Engineer you build the automation that catches problems before our customers do: end-to-end test suites, test infrastructure and AI-driven workflows that find, triage and follow up on regressions with minimal human effort. You will give product teams the frameworks and tooling to test their own work better. If you enjoy building the system that finds problems as much as digging into the problems it finds, this role is for you.
+
+What You'll Do
+
+Own the Data Plane end-to-end test suite and its framework, and automate when and where it runs so regressions surface quickly
+Turn test results into signals: automate analysis, eliminate flaky tests, and route failures to the team that can fix them
+Keep our staging environment reliable and production-like, with automated cleanup and alerting that catches regressions early
+Build the tooling and guidance that lets feature teams test cross-feature interactions (backups, encryption, access control) themselves
+Partner with the core database team to automatically validate the impact of ClickHouse changes on our cloud platform
+Design, build and operate AI agents and workflows that run tests, triage failures and investigate issues, taking on more of the running, analysis and follow-up over time
+
+About You
+
+5+ years of software development, including test automation or test infrastructure for stateful distributed systems (databases, storage, queues)
+Software development experience in Go, Python or a similar language
+Experience with cloud infrastructure (AWS, GCP or Azure) and Kubernetes
+Experience maintaining large E2E or integration suites in CI
+Hands-on experience building with LLMs and agents
+Strong debugging skills: you can trace a failure across unfamiliar layers to root cause
+
+Nice to have
+
+Experience with ClickHouse as a user, operator or contributor
+
+Perks
+
+Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+Healthcare - Employer contributions towards your healthcare.
+Equity in the company - Every new eligible team member who joins our company receives equity.
+Time off - Flexible time off in the US, generous entitlement in other countries.
+A USD$500 Home office setup if you’re a remote employee.
+Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+Culture - We All Shape It
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here. Check out our blog posts or follow us on LinkedIn to find out more about what’s happening at ClickHouse.
+
+Equal Opportunity & Privacy
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here for our Privacy Statement.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/cloud-qa-engineer-at-clickhouse-4503920839?trk=public_jobs_topcard-title,False,"Hi ClickHouse Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your Data Plane team builds infrastructure that has to work reliably across multiple cloud providers and complex customer workloads. In my recent role at Tata Consultancy Services, I focused on building scalable automation frameworks and running scheduled regression test builds using Jenkins, Terraform, and AWS. I also used Gemini Code Assist to streamline test script generation, which fits well with your work on AI-driven workflows.
+
+Best regards,
+Shinoy",Shinoy_ClickHouse_Cloud_QA_Engineer.docx,Shinoy_ClickHouse_Cloud_QA_Engineer_Cover_Letter.docx
+78,Data Warehouse Tester,"I am a QA automation engineer with over 8 years of experience testing complex data flows, APIs, and microservices in financial and banking environments. I build scalable test frameworks using Python, Java, and SQL to validate backend datasets and ensure data integrity. My background includes close collaboration with developers and business analysts to translate requirements into reliable test strategies.","• Executed complex Oracle SQL queries and data validations to verify backend credit risk workflows and ensure strict data integrity from source to reporting.
+• Migrated and maintained test automation frameworks using Python and TypeScript to streamline end-to-end data pipelines and improve execution efficiency.
+• Collaborated with SRE and development teams during sprint cycles to review user stories, map business requirements to test plans, and reduce defect leakage.
+• Streamlined test case generation and script deployment tasks using AI tooling such as Gemini Code Assist to speed up validation cycles.",ASN Bank,"Als Data Warehouse Tester bij ASN Bank in Utrecht zorg jij voor betrouwbare data. Met jouw testaanpak draag je bij aan cijfers waarop ASN Bank en toezichthouders vertrouwen.
+
+Wat ga je doen?
+
+Jij gaat aan de slag met het testen van onze complexe data warehouse-omgeving. Je onderzoekt datastromen van bron tot rapportage, ontwikkelt slimme testoplossingen en werkt samen met data engineers, business analisten en andere data professionals. Zo draag je direct bij aan de kwaliteit van de cijfers en rapportages waarop ASN Bank en externe toezichthouders vertrouwen.
+
+Jouw verantwoordelijkheden zijn:
+
+
+Je vertaalt business requirements naar testplannen en testgevallen voor datamarts en ETL-processen, en bepaalt welke controles nodig zijn om de datakwaliteit aantoonbaar te maken.
+Je valideert datastromen met SQL en controleert source-to-target mappings, transformatielogica en dataintegriteit, zodat afwijkingen worden ontdekt voordat ze rapportages raken.
+Je ontwikkelt en onderhoudt geautomatiseerde regressietests met Robot Framework, Python of dbt, en draagt zo bij aan een efficiënter en toekomstbestendig testproces.
+Je signaleert data-anomalieën en bugs, legt bevindingen helder vast in Jira en werkt samen met developers en analisten aan structurele verbeteringen van de datakwaliteit.
+Je test de volledige dataketen, van bronsysteem tot BI-rapportage, en controleert of dashboards in Power BI of Tableau aansluiten op de onderliggende brondata.
+
+
+
+Hier kom je te werken
+
+Het Data Delivery team binnen het CFO-domein is een team van gedreven data professionals. Samen werken jullie aan datavraagstukken die belangrijk zijn voor de financiële besturing van de bank én voor onze verantwoording richting externe toezichthouders. We werken volgens Agile/Scrum, waarbij samenwerking, eigenaarschap en kennisdeling centraal staan. Je werkt nauw samen met andere data professionals, Finance, business stakeholders en IT-collega’s. Door elkaars werk te reviewen en kennis actief vast te leggen in onze Wiki, bouwen we samen aan kwalitatief sterke en toekomstbestendige dataoplossingen.
+
+Wat breng jij mee?
+
+Je bent nauwkeurig, analytisch en nieuwsgierig, en je haalt energie uit het uitpluizen van complexe datasets. Je neemt eigenaarschap, ziet waar processen beter kunnen en neemt collega's mee in het belang van datakwaliteit.
+
+Verder heb je:
+
+
+Minimaal hbo werk- en denkniveau, bij voorkeur in IT, Informatica, Data Science of een vergelijkbare richting, en ervaring met functioneel testen in een complexe data- of IT-omgeving.
+Aantoonbare ervaring met testmethodieken zoals TMap of ISTQB, bij voorkeur met Agile/Scrum, en kennis van testautomatisering met Robot Framework, Python of dbt.
+Uitstekende SQL-kennis, waaronder complexe queries met joins, subqueries en window functions.
+Ruime kennis van data warehouse-concepten zoals Kimball en ster- en sneeuwvlokschema's, en ervaring met ETL/ELT-processen.
+Kennis van de bancaire sector en ervaring met financiële rapportages is een pré.
+
+
+
+Wat krijg je van ons?
+
+Deze functie valt in schaal 10, met een bruto maandsalaris tussen € 5.179,72 en € 6.906,29 (op basis van 36 uur per week). Verder bieden wij:
+
+
+Een flexibel in te delen 36-urige werkweek, zoals 4x9 en thuiswerken
+8% vakantiegeld en een 13e maand, op een moment dat het jou goed uitkomt
+Op basis van een fulltime dienstverband: 208,8 uur verlofuren per jaar
+Een goede collectieve pensioenregeling
+€ 750,- per jaar om jezelf te blijven ontwikkelen (te sparen tot € 3.000,-)
+Elke 5 jaar € 900,- om je thuiswerkplek weer helemaal op orde te maken
+Een NS-Business Card en een kilometervergoeding voor als je op de fiets komt
+
+
+
+Nieuwsgierig naar de rest? Lees hier alles over onze arbeidsvoorwaarden.
+
+Over ons
+
+ASN Bank is een toegankelijke en vooruitstrevende bank met oog voor mens, maatschappij en de toekomst. We dragen bij aan financiële oplossingen voor onze klanten. Zo investeren we spaargeld met respect voor mens, dier en natuur, in lijn met ons unieke duurzaamheidsbeleid. Daarnaast hebben we bijzondere aandacht voor financieel welzijn en betaalbaar wonen.
+
+Word onze collega
+
+Maak jij je sterk voor morgen? Solliciteer dan vandaag bij ASN Bank. Upload je motivatie en cv, dan nemen we snel contact met je op. De sollicitatieprocedure bestaat uit twee gesprekken en een assessment. Voor meer informatie kun je terecht bij Nancy van de Wiel, corporate recruiter, via Nancy.vandewiel@asnbank.nl.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/data-warehouse-tester-at-asn-bank-4471500996?trk=public_jobs_topcard-title,False,"Hi Nancy van de Wiel,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I was drawn to ASN Bank because of your focus on financial control and data integrity within the CFO domain. In my recent work at global financial institutions, I have spent a lot of time writing complex SQL queries, validating data pipelines, and working alongside developers to catch discrepancies before reports are generated. I am comfortable digging into large datasets and turning business requirements into practical test plans.
+
+Your team works closely with finance and IT colleagues in an Agile setup, which matches the way I have delivered software and data quality in past roles. I use tools like Python and SQL daily to check source-to-target mappings and ensure that reports reflect accurate underlying data.
+
+Best regards,
+Shinoy",Shinoy_ASN_Bank_Data_Warehouse_Tester.docx,Shinoy_ASN_Bank_Data_Warehouse_Tester_Cover_Letter.docx
+78,Quality Manager Operations Enablement,"Quality Automation Engineer with over eight years of experience building scalable testing frameworks and optimizing operational processes in regulated environments. I hold a valid EU residence permit and am based nearby in Amstelveen. I bring strong skills in defining quality standards, tracking metrics, and driving cross-functional collaboration to improve release quality.","• Owned overarching quality processes and defect reduction initiatives by partnering with SRE and operations teams to align on release objectives and minimize leakage.
+• Defined specifications, acceptance criteria, and regression test frameworks using Java Selenium and Playwright TypeScript to ensure high reliability across microservices.
+• Managed document control, standard operating procedures, and process improvements that increased overall team efficiency by thirty percent.
+• Streamlined test generation and deployment scripts by deploying AI tools such as Gemini Code Assist to optimize delivery workflows.",Cyclomedia,"Are you interested in joining a highly successful, fast-growing technology company that brings the world to our customers’ fingertips?
+
+Cyclomedia is a leading provider of geospatial imagery and data solutions, utilizing cutting-edge technology to capture, analyze, and visualize the world around us. With a global presence and a commitment to innovation, Cyclomedia is at the forefront of transforming how organizations leverage spatial information.
+
+Position Overview
+
+We are seeking an experienced Quality Manager to build and run the quality framework of CycloMedia Operations. This is a tactical and strategic role: you are accountable for the overarching Quality Framework, the implementation of a sound Quality Management System (QMS), the ‘quality at the core’ principle, ISO certification and internal audits.
+
+Operations Enablement is the improvement and governance core of CycloMedia Operations. It owns the Operations roadmap, OKRs and KPI hierarchy, portfolio status (PMO), the quality management system, certifications and tooling policy (Dynamics 365 and Cygap). It does not run production: Data Capture and Data Insights run the factory, and Enablement works next to them to make it better.
+
+Quality is split by design. You set the standard, the method and the system. Quality control execution stays in the factories with the QA/QC teams, so the people who do the work do not check their own work, and the people who set the standard do not perform the checks.
+
+You report to the Global Director Operations Enablement and work with the factory leads and their QA/QC managers, Project Managers, Improvement Managers, Partner Management, Product, Sales and Technology.
+
+Job Responsibilities
+
+Quality Framework & QMS
+
+Own the overarching Quality Framework and build the QMS around six parts: direction (what quality means and the KPIs we steer on), processes (each with a process owner), requirements and records (one version of the truth), people and culture, tools, and check and improve.
+Set the quality standard, QC method, specifications and acceptance criteria for all deliverables, including partner-generated data. Checks come from the actual project specification, not from generic checklists.
+Maintain document control for standards, SOPs and work instructions.
+Start with the tools we already have (documents, defect tracking, automated checks, dashboards) before an eQMS is considered.
+
+
+Quality at the core
+
+Embed the principle that every role owns the quality of its output, through a quality competence and training framework, coaching and visible leadership.
+Make the QMS tangible for the factories: clear roles, process owners and a way of working that makes quality repeatable.
+
+
+ISO, audits & governance
+
+Lead ISO certification and re-certification, and prepare the management review.
+Plan and run internal audits, and audit partners and suppliers against defined quality requirements.
+Define the corrective and preventive action (CAPA) process, and facilitate root-cause analysis on major incidents so that checks are updated for the next project.
+
+
+KPIs & reporting
+
+Hold the quality KPIs within the KPI hierarchy (defects, first-pass yield, rework) and review trends with the factory leads.
+Report quality performance, risks and improvement opportunities to the Operations leadership team.
+
+
+Cross-functional collaboration
+
+Guide the factory QA/QC managers on standards and method, without taking over QC execution or line management.
+Integrate quality planning into the project lifecycle with the Project Managers, and into process changes with the Improvement Managers.
+Work with Partner Management on supplier requirements, and with Sales and Finance on scoping and risk tied to quality expectations.
+8+ years of experience in Quality Management, preferably in data analytics, geospatial or technical delivery environments
+Proven experience designing or maturing an organisational QMS
+Experience with ISO standards (such as ISO 9001) including certification, internal audits and management review; auditor qualification is a plus
+Background in Six Sigma, lean methods or similar frameworks
+Influence without line authority: able to set standards and win commitment from the factories
+Analytical Thinking: Ability to analyse data to identify deviations and root causes.
+Communication: Effective communication with team members, management and suppliers.
+Bachelor’s degree or equivalent experience in Engineering, Business Administration, GIS or IT
+Proficient in Microsoft Office, particularly Excel; experience with Power BI and GIS software is desired
+Fluent English; able to work across European and US time zones
+Strong attention to detail, organisation and communication skills.
+
+
+Benefits
+
+Working with Cyclomedia has benefits!
+
+The benefits go beyond assisting others and helping make the world a greener place. Below are just a few of the additional benefits of joining our team.
+
+Room to make your mark: A challenging role in a strong, growing international company, with real freedom to build the quality framework from the ground up.
+A great team to join: Operations Enablement, the improvement and governance core of Cyclomedia Operations, plus experienced colleagues across the factories to build on.
+Growth: Training, online courses and (team) coaching to support your development.
+Time off: 25 holidays, the option to buy up to 10 extra days a year, and an extra day off after Ascension Day.
+Wellbeing: A flexible Mental Health Day each year to rest and recharge, and a sports allowance of €25 gross per month.
+Hybrid working: 3 days in the office and 2 from home, with a home-working allowance of €2 per day.
+The right tools: A company phone and laptop.
+Show more Show less",https://nl.linkedin.com/jobs/view/quality-manager-%E2%80%93-operations-enablement-at-cyclomedia-4503706540?trk=public_jobs_topcard-title,False,"Hi Cyclomedia Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on building a structured quality management framework and separating quality standards from factory execution aligns closely with my background. In my previous roles at Tata Consultancy Services and Infosys, I have often worked alongside operations and project teams to establish clear standards, document standard operating procedures, and track performance metrics.
+
+I have experience setting up frameworks from scratch, streamlining workflows, and using tools like Gemini Code Assist to improve delivery processes. I am comfortable collaborating across different teams and time zones to help support operational improvements.
+
+Best regards,
+Shinoy",Shinoy_Cyclomedia_Quality_Manager_Operations_Enablement.docx,Shinoy_Cyclomedia_Quality_Manager_Operations_Enablement_Cover_Letter.docx
+78,Senior Software Engineer - Agentic Coding,"I am a QA automation engineer with over 8 years of experience building scalable frameworks in Java and TypeScript. I have spent my career designing automated testing workflows, managing CI/CD pipelines, and writing code to validate complex software systems. Recently, I have also used AI coding assistants like Gemini Code Assist to streamline test generation and deployment scripts. I am currently based in Amstelveen with a valid EU residence permit and can start immediately.","• Designed and maintained test automation frameworks from scratch using Java Selenium and TypeScript WDIO for enterprise financial applications.
+• Migrated existing Selenium-Java frameworks to Playwright TypeScript within a microservices architecture to improve execution efficiency and code maintainability.
+• Built and maintained automated CI/CD pipelines using Jenkins, Docker, Terraform, and AWS to provision reliable test environments and run continuous regression builds.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist to evaluate code output quality and speed up delivery.",Alignerr,"Senior Software Engineer — Agentic Coding (AI Training)
+
+About The Role
+
+What if your software engineering expertise could define how the next generation of AI writes, debugs, and ships code on its own? We're looking for Senior Software Engineers in Amsterdam to work at the frontier of agentic AI — building, evaluating, and improving autonomous coding systems that can reason through complex problems, execute multi-step plans, and produce production-quality software with minimal human intervention.
+
+Amsterdam's international tech community and strong engineering talent make it an ideal base for this kind of work. Your code, judgment, and architectural thinking will directly shape how autonomous AI coding systems evolve.
+
+This is a fully remote, flexible contract role. If you're a senior engineer who's excited about agentic AI and wants to work on problems that genuinely matter, we want to hear from you.
+
+Organization: Alignerr
+Type: Hourly Contract
+Location: Remote
+Commitment: 10–40 hours/week
+
+What You'll Do
+
+Design, build, and refine agentic coding workflows — systems where AI autonomously plans, writes, tests, and iterates on code
+Evaluate AI-generated code for correctness, efficiency, security, and adherence to best practices
+Create complex, real-world coding challenges and benchmarks to stress-test agentic AI capabilities
+Provide expert-level feedback on AI reasoning chains, tool usage, and code output quality
+Identify failure modes, edge cases, and areas where autonomous agents break down
+Develop and improve evaluation frameworks, rubrics, and testing harnesses for agentic systems
+Collaborate asynchronously with researchers and engineers working on large language models and AI agents
+Work independently on task-based assignments at your own pace and on your own schedule
+
+Who You Are
+
+5+ years of professional software engineering experience — you've built, shipped, and maintained real systems
+Proficient in one or more major languages: Python, JavaScript/TypeScript, Java, C++, Go, or Rust
+Strong understanding of software architecture, design patterns, and system design principles
+Comfortable reading, reviewing, and debugging code you didn't write — across diverse codebases and styles
+Deep familiarity with modern development workflows: version control, CI/CD, testing frameworks, and code review
+Excellent problem-solving and analytical thinking — you can reason through ambiguous, multi-step technical challenges
+Clear, precise technical communicator who can articulate why code is good, bad, or broken
+Self-directed and reliable when working independently without close supervision
+Genuinely curious about AI, LLMs, and the future of autonomous software development
+
+Nice to Have
+
+Experience with AI/ML systems, prompt engineering, or LLM-based tooling
+Familiarity with agentic frameworks (e.g., LangChain, AutoGPT, CrewAI, OpenAI function calling)
+Background in developer tools, compilers, static analysis, or code generation
+Experience evaluating or training AI models — RLHF, preference labeling, or similar workflows
+Contributions to open-source projects or a strong public engineering portfolio
+Knowledge of multiple programming paradigms and languages
+
+Why Join Us
+
+Work at the absolute frontier of agentic AI — one of the most exciting areas in technology today
+Collaborate on cutting-edge projects alongside leading AI research labs
+Fully remote and flexible — work when and where it suits you
+Freelance autonomy with the depth and challenge of meaningful, high-impact engineering work
+Your expertise directly shapes how AI agents write software — influencing tools used by millions of developers
+Ongoing learning exposure to state-of-the-art large language models and autonomous systems
+Potential for long-term engagement and contract extension as projects scale
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-software-engineer-%E2%80%94-agentic-coding-at-alignerr-4502062286?trk=public_jobs_topcard-title,False,"Hi Alignerr Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on agentic AI and autonomous coding systems aligns well with my background in software testing and automation. Throughout my career, I have spent a lot of time reviewing code, building testing harnesses, and working with diverse codebases. I have also used AI tools like Gemini Code Assist to help generate and refine test scripts, which gives me a practical perspective on how developers interact with AI coding assistants. I am comfortable reading unfamiliar code, debugging edge cases, and working independently.
+
+Best regards,
+Shinoy",Shinoy_Alignerr_Senior_Software_Engineer___Agentic_Coding.docx,Shinoy_Alignerr_Senior_Software_Engineer___Agentic_Coding_Cover_Letter.docx
+78,Test Automation Engineer,"I am a QA automation engineer with over 8 years of experience building reliable test frameworks using Selenium and Playwright. I enjoy working alongside developers and product owners in agile teams to ensure software quality from the early stages of development. My background includes setting up CI/CD pipelines, writing API tests, and using tools like Gemini Code Assist to speed up test generation.","• Migrated a Selenium-Java framework to Playwright TypeScript for credit limit and rating analysis end-to-end workflows, boosting execution efficiency by 20%.
+• Built automated test frameworks from scratch for payment processing systems using Java, Selenium, and BDD Cucumber.
+• Implemented CI/CD pipelines and ran scheduled regression test builds using Jenkins while provisioning test environments with Terraform and AWS.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist to support faster release cycles.",Codeclan,"Ben jij nieuwsgierig, denk je graag kritisch en wil je weten of software écht goed werkt? Krijg je energie van het verbeteren van applicaties en het vinden van slimme oplossingen? Dan is Codeclan misschien wel jouw volgende stap!
+
+Of je nu graag functioneel test, gespecialiseerd bent in testautomatisering of ervaring hebt met complexe ketentesten: bij ons krijg je de ruimte om te doen waar je goed in bent én jezelf verder te ontwikkelen. Je bent geen nummertje, maar onderdeel van de Clan!
+
+Wat ga je doen?
+Je werkt aan uitdagende projecten waarbij je de kwaliteit van software bewaakt en continu verbetert. Dat doe je bij opdrachtgevers binnen de overheid, energie, het onderwijs en bij commerciële partijen. Afhankelijk van jouw specialisatie houd je je bijvoorbeeld bezig met:
+
+Functioneel testen: controleren of applicaties voldoen aan de verwachtingen en eisen.
+Testautomatisering: bouwen en onderhouden van geautomatiseerde tests met bijvoorbeeld Playwright, Cypress of Selenium.
+API- en integratietesten: controleren of verschillende systemen goed samenwerken.
+Ketentesten: testen van complete processen en applicatieketens.
+Agile & DevOps: samen met developers en andere teamleden kwaliteit vanaf het begin waarborgen.
+
+Je hoeft natuurlijk niet alles te beheersen. We kijken vooral naar jouw kennis en ambities.
+
+De Clansdag: tijd om te groeien!
+Bij Codeclan geloven we dat je nooit uitgeleerd bent. Daarom hebben we iets waar we best trots op zijn: de Clansdag! Elke twee weken krijg je een volledige werkdag (naar rato van je uren) om aan je eigen ontwikkeling te werken.
+
+Denk aan nieuwe testtools ontdekken, experimenteren met testautomatisering en AI, werken aan certificeringen of je verdiepen in nieuwe technieken. Even geen klantdeadlines, maar tijd om samen met collega’s te investeren in jezelf. Want groeien doe je niet alleen!
+
+Wie zoeken we?
+We zoeken een tester die kritisch denkt, nieuwsgierig is en energie krijgt van het verbeteren van software. Verder:
+Heb je minimaal 5 jaar werkervaring als Software Tester, QA Engineer, Test Automation Engineer of in een soortgelijke rol.
+Heb je een afgeronde hbo-opleiding, of een mbo-opleiding gecombineerd met een onuitputtelijke drive.
+Heb je ervaring met functioneel testen, API-testing, ketentesten en/of testautomatisering.
+Heb je kennis van testmethodieken en werk je graag binnen Agile, Scrum of DevOps.
+Deel je graag kennis en wil je jezelf blijven ontwikkelen.
+
+Pluspunten
+Ervaring met tools zoals Playwright, Cypress, Selenium, Jira of Azure DevOps.
+Een ISTQB-certificering of vergelijkbaar.
+Ervaring met het integreren van tests in CI/CD-pipelines.
+
+Ben jij een ervaren tester die klaar is voor de volgende stap in je carrière? Dan zijn we benieuwd naar jouw verhaal!
+
+Wat krijg je van ons?
+Een salaris tussen € 4.000 en € 7.500 bruto per maand, afhankelijk van je kennis en ervaring.
+Een dienstverband bij Codeclan met persoonlijke aandacht en korte lijnen.
+Elke twee weken een Clansdag en ruimte voor opleidingen en certificeringen.
+25 vakantiedagen, 8,33% vakantiegeld en een eindejaarsuitkering van 4%.
+Een maandelijks mobiliteitsbudget, een thuiswerkvergoeding en een telefoonbudget van € 35 netto per maand.
+Hybride werken, met opdrachten door heel Nederland.
+Leuke collega’s, gezellige borrels, uitjes en andere Clanactiviteiten.
+
+Tijd om kennis te maken?
+Geen ingewikkelde sollicitatieprocedure, maar gewoon een kop koffie en ontdekken of het van beide kanten klikt. Digitaal kennismaken mag natuurlijk ook!
+
+Klaar om software iedere dag een beetje beter te maken én jezelf verder te ontwikkelen? Dan leren we je graag kennen!
+
+Neem dan contact op met Noah Tinga via 06-43989645 of noah.tinga@codeclan.nl en ontdek waar jouw avontuur begint!
+
+Word jij onze nieuwe Tester?
+Show more Show less",https://nl.linkedin.com/jobs/view/test-automation-engineer-at-codeclan-4503766039?trk=public_jobs_topcard-title,True,,Shinoy_Codeclan_Test_Automation_Engineer.docx,
+75,Medior / Senior Test Engineer,"QA Automation Engineer with over eight years of experience building scalable test frameworks for financial clients. Proficient in Playwright, Java Selenium, and REST Assured within microservices architectures. Experienced in integrating automated tests into CI/CD pipelines and utilizing Gemini Code Assist to streamline test generation. Eager to bring this technical background to the team at DICTU.","• Migrated Selenium-Java frameworks to Playwright TypeScript for end-to-end workflows in a microservices architecture, improving test execution efficiency by 20%.
+• Tested REST services and validated backend data integrity using complex Oracle SQL queries and REST Assured.
+• Integrated Jenkins pipelines and provisioned test environments using Terraform and AWS to support continuous testing and release stability.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist to speed up delivery.",DICTU,"Op deze pagina:
+
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+
+Dit ga je doen
+
+Wil jij bijdragen aan betrouwbare ICT-oplossingen voor de Rijksoverheid? Goede software vraagt om meer dan alleen werkende functionaliteit. Het vraagt om een kritische blik, grip op kwaliteit en een doordachte testaanpak binnen complexe IT-landschappen. Bij DICTU krijg je als tester de ruimte om technische uitdagingen aan te pakken en de kwaliteit van applicaties continu te verbeteren. Heb jij affiniteit met testautomatisering en wil je daarin het verschil maken? Dan zijn wij van DICTU op zoek naar jou!
+
+Dit ga je doen
+
+Als Medior/Senior Test Engineer ben je verantwoordelijk voor het bewaken en verbeteren van de kwaliteit van applicaties binnen team Agro Klantinteractie en Telecom. Je werkt in een moderne IT-omgeving waarin applicaties zijn opgebouwd uit verschillende microservices die onderling met elkaar communiceren. Dat vraagt om een doordachte testaanpak, een kritische blik en waar mogelijk slimme automatisering.
+
+Je zorgt ervoor dat wijzigingen betrouwbaar en gecontroleerd naar productie kunnen. Daarbij werk je nauw samen met ontwikkelaars, andere testers en collega's binnen het team. Je denkt actief mee over de teststrategie en kijkt continu waar de kwaliteit en efficiëntie van het testproces verder verbeterd kunnen worden.
+
+Je houdt je onder andere bezig met:
+
+Uitvoeren, ontwikkelen en verbeteren van tests, waarbij je gebruikmaakt van testautomatisering met Playwright (TypeScript/JavaScript) en REST Assured (Java in combinatie met Cucumber BDD);
+Testen van REST- en SOAP-services binnen een microservicearchitectuur, waarbij je ook gebruikmaakt van WireMock om afhankelijkheden tussen services te simuleren;
+Integreren en uitvoeren van geautomatiseerde tests binnen de CI/CD-pijplijnen van GitLab;
+Werken met Docker, Kubernetes en GitOps, waarbij Argo CD wordt ingezet voor het beheren en uitrollen van applicaties;
+Analyseren van testresultaten, signaleren van risico's en actief bijdragen aan het verbeteren van de softwarekwaliteit;
+Samenwerken met het ontwikkelteam om testbaarheid, kwaliteit en betrouwbaarheid vanaf het begin mee te nemen in het ontwikkelproces.
+
+Afhankelijk van je ervaring pak je hierin steeds meer verantwoordelijkheid. Als senior neem je bovendien de inhoudelijke regie op complexe testvraagstukken, denk je mee over de verdere ontwikkeling van de testaanpak en help je collega's hun testkennis te vergroten.
+
+Dit krijg je
+
+Schaal 10 €3.496 - €5.535 (bruto) 
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd 
+12 maanden 
+36 uur 
+Het salaris is gebaseerd op een werkweek van 36 uur. 
+
+Dit bieden we nog meer
+
+Een salaris in schaal 10 (€ 3.496 - € 5.535 bruto bij 36 uur), afhankelijk van je kennis en ervaring;
+Een fulltime werkweek van 36 uur, met de mogelijkheid om (meer) uren te werken en extra verlof op te bouwen;
+Een Individueel Keuzebudget (IKB) van 16,5% van je salaris dat je kunt inzetten voor extra verlof, uitbetaling op momenten die jij kiest of fiscaal aantrekkelijke doelen zoals een fiets, woningverduurzaming of aflossing van je studieschuld;
+Een goede pensioenregeling op grond van het ABP-pensioenreglement;
+Wij bieden een uitdagende functie met een gezonde balans tussen werk en privé en daarom werken wij hybride. Voor de dagen dat je naar kantoor of een externe locatie komt, ontvang je reiskostenvergoeding of reis je gratis met het OV;
+Uitstekende opleidings- en ontwikkelmogelijkheden via DICTU Academy en andere leerprogramma’s, zodat je je kennis continu kunt verdiepen;
+Goede verlofregelingen (onder andere zorgverlof en ouderschapsverlof) en faciliteiten zoals bedrijfsfitness.
+
+Dit vragen wij
+
+Je bent een tester die verder kijkt dan het uitvoeren van tests. Je denkt kritisch mee, stelt vragen en neemt initiatief wanneer je verbeterkansen ziet. Je hebt affiniteit met testautomatisering en vindt het leuk om met nieuwe technologieën te werken. Je voelt je thuis in een omgeving waarin kwaliteit, samenwerking en continue verbetering centraal staan.
+
+Daarnaast heb je:
+
+Aantoonbare ervaring met softwaretesten en affiniteit met testautomatisering, bij voorkeur met Playwright in TypeScript/JavaScript en REST Assured met Java en Cucumber BDD;
+Ervaring met het testen van applicaties binnen een microservicearchitectuur, inclusief REST- en SOAP-services;
+Ervaring met JWT, OAuth2 en OpenID Connect (OIDC);
+Kennis van GitLab en GitLab CI/CD en ervaring met GitOps, bij voorkeur met Argo CD;
+Ervaring met Docker en Kubernetes. Ervaring met WireMock is een pré;
+Een proactieve en kritische houding. Je neemt initiatief, bent assertief in het bespreken van bevindingen en blijft jezelf ontwikkelen.
+
+Ervaring met performancetesten, bijvoorbeeld met Gatling, is een mooie pré. Ook ervaring met het testen van beveiligingsaspecten, zoals authenticatie en autorisatie, is een pré.
+
+Voor de seniorrol verwachten we daarnaast dat je zelfstandig complexe testvraagstukken kunt oppakken, richting kunt geven aan de testaanpak en actief bijdraagt aan de kennisontwikkeling binnen het team.
+
+Hier kom je te werken
+
+Meer over jouw toekomstige plek in de organisatie
+
+Je komt te werken bij team Agro Klantinteractie en Telecom binnen de Dienst ICT Uitvoering (DICTU). Binnen dit team werk je samen met professionals aan de ontwikkeling en het beheer van ICT-oplossingen. Je maakt deel uit van een multidisciplinair team waarin ontwikkelaars, testers en andere specialisten gezamenlijk verantwoordelijk zijn voor de kwaliteit en continuïteit van de applicaties.
+
+De samenwerking is open en gericht op verbetering. Je krijgt de ruimte om initiatief te nemen, technische oplossingen aan te dragen en mee te denken over de manier waarop het team werkt. Daarbij is kennisdeling belangrijk: samen zorg je ervoor dat de kwaliteit van het product én het ontwikkelproces steeds verder groeit.
+
+Over Dienst ICT Uitvoering (DICTU)
+
+DICTU is één van de grootste ICT-dienstverleners binnen de Rijksoverheid. Ruim 1.800 gedreven professionals werken in Den Haag, Assen en Zwolle vol enthousiasme en met focus op de klant aan voor Nederland belangrijke IT-systemen. Dat kunnen bedrijfsvoering applicaties, websites en apps zijn, maar ook digitale werkplekken en applicaties op het gebied van subsidies, inspecties en registers. Wij maken daarbij gebruik van moderne technieken en ontwikkelingen zoals Cloud, Mobile en Big Data. Samen met onze klanten kijken we naar de technologische oplossingen voor morgen: afgestemd op de gebruikers en continu inspelend op innovaties!
+
+Bijzonderheden
+
+De vacature kan bij voldoende geschikte kandidaten eerder worden gesloten. Na het sluiten van de vacature zullen de vacaturetekst en de gegevens van de vacaturehouder online niet meer zichtbaar zijn. Om te voorkomen dat je deze moet opvragen, verzoeken wij je de vacaturetekst te bewaren.
+
+Ben je nieuw bij DICTU (en de Rijksoverheid)? Dan is de intentie om, na de periode van een tijdelijke arbeidsovereenkomst, de overeenkomst voor onbepaalde tijd voort te zetten. Wanneer je al een vaste overeenkomst bij de Rijksoverheid hebt, dan behoud je deze.
+
+Tot slot vinden wij het belangrijk om een diverse en inclusieve organisatie te zijn. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. We streven naar een cultuur van gelijkwaardigheid en van veiligheid, waar je kunt zijn wie je bent. Waar je ingezet wordt op je unieke kwaliteiten en waar je gestimuleerd wordt om je talenten verder te ontwikkelen. We willen dat onze organisatie een nog betere afspiegeling van de maatschappij is en daarom nodigen wij eenieder uit om te solliciteren!
+
+Sluiten jouw werkervaring en ambities goed aan op deze vacature? Dan zien we jouw sollicitatie graag tegemoet! Bij voldoende geschikte reacties zal de vacature eerder sluiten.
+
+DICTU is groot voorstander van technologische innovaties, waaronder het gebruik van AI. We vragen je daarom transparant te zijn over eventueel gebruik van AI in je sollicitatie. DICTU maakt géén gebruik van AI bij de beoordeling van sollicitaties.
+
+Tip: geef in je motivatiebrief concrete voorbeelden die jouw competenties onderbouwen!
+
+DICTU maakt dat het werkt, werk jij mee?
+
+Acquisitie naar aanleiding van onze vacatures wordt niet op prijs gesteld.
+
+Voor meer informatie over de vacature graag contact opnemen met: Jennifer Admiraal via [email protected].
+
+Over de functiegroep Adviseur Bedrijfsvoering
+
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+
+Meer informatie op Functiegebouw Rijksoverheid 
+Show more Show less",https://nl.linkedin.com/jobs/view/de-rijksoverheid-zoekt-medior-senior-test-engineer-at-dictu-4503908088?trk=public_jobs_topcard-title,False,"Hi Jennifer Admiraal,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I have spent over eight years working as a QA engineer, focusing on automation and test strategy in complex environments. Your work at DICTU on microservices architectures and modern test automation caught my eye, as it closely matches my background with Playwright in TypeScript, Java with Cucumber, and REST Assured. I also have experience integrating test suites into CI/CD pipelines and using tools like Gemini Code Assist to help generate test scripts more efficiently.
+
+Best regards,
+Shinoy",Shinoy_DICTU_Medior___Senior_Test_Engineer.docx,Shinoy_DICTU_Medior___Senior_Test_Engineer_Cover_Letter.docx
+55,Senior Test Engineer,"I am a QA Automation Engineer with over eight years of experience building scalable test frameworks using Java, Selenium, and Playwright. In my recent work with global financial clients, I have focused on test automation, regression testing, and CI/CD integration. I also use tools like Gemini Code Assist to streamline test generation. I am looking forward to bringing these practical testing skills to Team GRIP.","• Set up and maintained automated regression test suites and end-to-end testing frameworks using Java and Playwright to improve execution speed.
+• Integrated automated test builds into Jenkins CI/CD pipelines to support continuous delivery and catch regressions early.
+• Wrote and executed backend queries to validate data integrity across complex system workflows.
+• Streamlined test generation and deployment scripts using Gemini Code Assist to speed up daily quality tasks.",OverheidZZP,"Over de functie
+
+In het kort: Je gaat als Senior Test Engineer bij Team GRIP de kwaliteit van metercommunicatie-software borgen door testen op te zetten, uit te voeren en te automatiseren, en het testproces verder professionaliseren.
+
+Omschrijving van de afdeling (werkzaamheden, bezetting en doelstellingen)
+
+Binnen Enexis speelt de energietransitie een belangrijke rol. Slimme meters en betrouwbare metercommunicatie zijn essentieel om inzicht te krijgen in energieverbruik en de energienetten van de toekomst te ondersteunen. Binnen de waardeketen Kleinverbruik werken IT-professionals in multidisciplinaire DevOps-teams samen aan het ontwikkelen, beheren en verbeteren van systemen die onze dienstverlening aan klanten mogelijk maken.
+
+Team GRIP maakt onderdeel uit van het cluster Energiegebruik & Inzicht en richt zich op metercommunicatie. Het team speelt een belangrijke rol in het betrouwbaar laten functioneren van de communicatie met slimme meters en de bijbehorende processen en applicaties. Daarbij werkt het team aan zowel het beheer en de continuïteit van bestaande systemen als de ontwikkeling en verbetering van nieuwe functionaliteiten.
+
+Als Senior Test Engineer kom je terecht in een multidisciplinair DevOps-team met onder andere Mendix- en Flowable-ontwikkelaars, informatieanalisten en functioneel beheerders. Samen zijn jullie verantwoordelijk voor het ontwikkelen, testen, beheren en continu verbeteren van softwareoplossingen rondom metercommunicatie.
+
+Binnen Team GRIP wordt gewerkt aan verschillende belangrijke ontwikkelingen, waaronder de doorontwikkeling van Pitlane, integraties met andere systemen en de vernieuwing van applicaties binnen de metercommunicatieketen. Betrouwbaarheid, stabiliteit en kwaliteit staan hierbij centraal.
+
+Naast eigen applicaties werkt Team GRIP met SaaS-oplossingen van externe leveranciers. Dit vraagt om een integrale testaanpak waarin zowel de geleverde functionaliteit als de integraties en processen binnen de metercommunicatieketen worden gevalideerd. Je werkt daarbij nauw samen met SaaS-leveranciers, interne teams en ketenpartners om kwaliteit en continuïteit te borgen.
+
+Als ervaren Test Engineer speel je een belangrijke rol in het verder professionaliseren en borgen van de kwaliteit binnen het team. Je bent verantwoordelijk voor het opzetten, uitvoeren en automatiseren van testen, waaronder integratie-, regressie- en end-to-endtesten. Daarbij werk je risicogestuurd en zorg je ervoor dat bevindingen tijdig worden gesignaleerd, geanalyseerd en opgelost.
+
+Naast je inhoudelijke bijdrage neem je een voortrekkersrol in het verbeteren van de testaanpak. Je helpt het team om testprocessen verder te structureren, testautomatisering te versterken en kennis over testen actief te delen. Met jouw ervaring draag je bij aan de ontwikkeling van testvaardigheden binnen het team, zodat kwaliteit steeds meer een gezamenlijke verantwoordelijkheid wordt.
+
+Zo lever je niet alleen een bijdrage aan betrouwbare metercommunicatie, maar help je Team GRIP ook om als zelfstandig DevOps-team verder te groeien.
+
+Functieomschrijving
+
+Opzetten, onderhouden en uitvoeren van handmatige- en geautomatiseerde (keten)testen (end-to-end) op basis van risicoanalyse en strategie.
+
+Opstellen van testcases m.b.v. specificatietechnieken, opstellen van logische en fysieke testgevallen, toepassen van risicoanalyses en uitvoeren van handmatige testscenario's.
+Ontwikkelen en onderhouden van regressietestsets om regressies snel te identificeren en op te lossen.
+Definiëren en beheren van testomgevingen en testdata: opzetten en beheren van testomgevingen die representatief zijn voor productieomgevingen. Creëren en beheren van testdata die benodigd is voor verschillende testscenario's.
+Identificeren, rapporteren en opvolgen van defecten en testbevindingen. Samenwerken met ontwikkelaars om root causes te analyseren en oplossingsrichtingen te bepalen.
+Samenwerken met andere teams die werken aan dezelfde of aanverwante producten. Nauwe samenwerking met ontwikkelaars, business- & informatieanalisten, testengineers, testlead en andere stakeholders om testvereisten te begrijpen, te vertalen naar acceptatiecriteria en te implementeren met als doel de kwaliteit van de software te verbeteren, sprint- en PI-doelen te behalen binnen de kwaliteitscriteria en waardecreatie te realiseren.
+Zorgen dat user stories correct en volledig beschreven zijn op de kwaliteitscriteria, zodat deze tijdig gerefined kunnen worden.
+Actief deelnemen aan agile ceremonies zoals sprint planning, daily stand-ups, refinements en retrospectives.
+Actueel houden van project- en testmanagementapplicaties, zoals Jira en TesterSuite. Je bent mede verantwoordelijk voor het vastleggen van de uitgevoerde testen en het advies voor besluitvorming (Go/No-Go).
+Implementeren van testautomatisering en best practices met tools zoals Tricentis Tosca, API Spector en Robot Framework, en bijdragen aan continue testen binnen CI/CD-pipelines.
+Opstellen en onderhouden van testplannen, strategieën en risicobeoordelingen (PRA) in overleg met de testlead.
+Waarborgen van compliance en regelgeving, zoals NIS2 en GDPR/AVG.
+Coördineren en uitvoeren van functionele, integratie-, regressie- en acceptatietesten van SaaS-oplossingen in samenwerking met SaaS-leveranciers, inclusief het vertalen van requirements naar testscenario's, beoordelen van leveranciersresultaten en valideren van wijzigingen in de keten.
+Analyseren en verbeteren van bestaande testautomatisering, met aandacht voor betrouwbaarheid, onderhoudbaarheid, aantoonbare testdekking en kortere doorlooptijden van regressietesten.
+Doorontwikkelen van een risicogestuurde, ketenbrede teststrategie, met inzicht in systeemafhankelijkheden, leveranciersverantwoordelijkheden en kwaliteitsrisico's.
+
+Eisen
+
+Dienstverband: Detachering
+Minimaal een afgeronde HBO/WO-opleiding in IT of een gerelateerd vakgebied.
+Certificering in één van de standaarden op het gebied van softwaretesten en kwaliteitsborging: ISTQB, TMAP, ISQI CAT of een vergelijkbare certificering.
+Certificering in Tricentis Tosca vaardigheden: AS1 (Automation Specialist Level 1), AS2 (Automation Specialist Level 2), TDS1 (Test Design Specialist Level 1) en API (Automation Specialist for API)
+Ervaring met risk-based (PRA) en/of impact-based testing.
+Ervaring met het opzetten, uitvoeren en automatiseren van API- en GUI-testen.
+Ervaring met het uitwerken van testanalyses op basis van testtechnieken en dekking.
+Ervaring met testautomatiseringstools zoals Tricentis Tosca, Robot Framework en API Spector.
+
+Wensen
+
+Ervaring met project- en testmanagementtools, zoals Jira en TesterSuite, is een pré.
+Ervaring en/of kennis van softwareplatformen zoals Mendix en Flowable is een pré.
+Ervaring met het testen van SaaS-oplossingen en samenwerken met externe SaaS-leveranciers, inclusief releaseacceptatie en ketenintegraties, is een pré.
+
+Overige informatie
+
+Optie tot verlenging: Ja, verlenging mogelijk
+
+Gespreksdatum: Onbekend
+
+Dienstverband: Detachering
+
+Over de opdrachtgever
+
+Enexis is een nutsbedrijf dat verantwoordelijk is voor de distributie van energie, zoals gas en elektriciteit, in Nederland. Enexis zorgt ervoor dat huishoudens en bedrijven betrouwbaar en veilig van energie worden voorzien. Het bedrijf beheert en onderhoudt het energienetwerk en zorgt voor een continue levering van energie aan haar klanten. Enexis speelt een belangrijke rol in de energietransitie door te investeren in duurzame energieoplossingen en het stimuleren van energiebesparing.
+
+De sluitingsdatum van deze opdracht is de harde deadline van onze opdrachtgever.
+
+Om je krachtig voor te kunnen dragen hebben wij minimaal één werkdag nodig om samen met jou alle bescheiden in orde te maken.
+Wanneer je interesse hebt in deze opdracht en overtuigd bent van een sterke match, reageer dan direct!
+Naast een actueel en op de opdracht gericht CV zullen wij altijd vragen om een bondige persoonlijke motivatiebrief (inclusief een toelichting per functie-eis en -wens) en een indicatief uurtarief/maandloon.
+
+Op basis van deze informatie kunnen wij voor je aan de slag! We nemen contact met je op om alle verdere details goed door te nemen en duidelijke afspraken met je te maken. 
+Show more Show less",https://nl.linkedin.com/jobs/view/test-engineer-17187-at-overheidzzp-4502069196?trk=public_jobs_topcard-title,False,"Hi OverheidZZP Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I was glad to see your opening for a Test Engineer at Enexis because it closely matches my background in setting up automation frameworks and handling end-to-end testing. In my recent roles, I have built and maintained test suites using Java and Playwright, and I am used to working within DevOps teams to keep release cycles stable. I also use tools like Gemini Code Assist to help generate and clean up test scripts more efficiently.
+
+Best regards,
+Shinoy",Shinoy_OverheidZZP_Senior_Test_Engineer.docx,Shinoy_OverheidZZP_Senior_Test_Engineer_Cover_Letter.docx
+55,Forward Deployed Engineer,"I am a QA automation engineer with over 8 years of experience building scalable testing frameworks and working directly with enterprise clients. I have a strong background in translating technical requirements into working solutions using Python, Java, and cloud platforms. I also bring hands-on experience using tools like Gemini Code Assist to streamline script generation and deployment tasks. I am based in Amstelveen with a valid EU residence permit and ready to help build reliable AI platforms.","• Built and maintained scalable test automation frameworks using Playwright TypeScript and Java Selenium for enterprise banking and financial clients.
+• Collaborated directly with cross-functional teams and clients to understand requirements and translate them into practical testing strategies.
+• Provisioned and managed test environments using AWS, Terraform, Docker, and Linux to support continuous integration workflows.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist to improve delivery efficiency.",voila.eu,"Own the problem, the solution and the result.
+At voila.eu, we build a sovereign AI platform for regulated markets. Our software gives organisations control over their data, models and processes while meeting strict privacy, security, reliability and compliance requirements.
+
+Own your work
+You’ll join a technical team and own customer problems from business question to working solution. Work directly with customers to understand their processes, identify useful AI applications and build prototypes that people can test in their daily work.
+You’ll work in short development and feedback cycles. An idea you explore on Monday could be tested by real users on Friday. Build, deploy, observe and improve. Together with Product and Engineering, you’ll turn successful customer solutions into reusable platform capabilities and help users adopt new ways of working.
+
+What you’ll do
+Explore customer workflows, challenge assumptions and identify where AI can create measurable business value.
+Build and deploy sector-specific proofs of concept, taking responsibility from initial analysis to practical validation.
+Test solutions with users and improve them based on feedback, usage and results.
+Work with Product and Engineering to turn successful pilots into reliable, scalable platform capabilities.
+Guide users through implementation and adoption, helping them understand how AI supports their work.
+
+What you bring
+A master’s degree in engineering, econometrics, mathematics, physics, computer science, artificial intelligence or an equivalent quantitative field.
+Strong analytical skills and the ability to bring structure to unclear business and technical problems.
+The technical ability and creativity to turn ideas into working solutions alongside engineering teams.
+Curiosity about how organisations operate and the communication skills to work directly with customers.
+Initiative, sound judgement and a focus on speed, quality, adoption and impact.
+Experience with Python, consultancy, data analysis, AI projects, product implementation or customer-facing software development is a plus.
+
+What we offer
+A full-time role working closely with Product, AI Engineering, Platform Engineering and UX/UI.
+A competitive salary and attractive employment benefits.
+Autonomy, short communication lines and direct influence on our product.
+The opportunity to build sovereign AI solutions and see their impact in customers’ daily work.
+
+Apply
+Send us one concrete example of something you’ve built and delivered, with links where available. Briefly explain what you made, why you built it and what you would do differently next time.
+We’re interested in what you’ve accomplished. It doesn’t need to be perfectly presented.
+Show more Show less",https://nl.linkedin.com/jobs/view/forward-deployed-engineer-at-voila-eu-4503974160?trk=public_jobs_topcard-title,True,,Shinoy_voila_eu_Forward_Deployed_Engineer.docx,
+55,Software Developer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks using Java and TypeScript. I work closely with Agile teams to translate requirements into reliable testing strategies and automated pipelines. Currently, I am focused on improving release stability and backend validation for financial systems.","• Participated in agile/scrum planning sessions to translate business and technical requirements into structured testing workflows for financial software.
+• Migrated legacy Selenium-Java frameworks to Playwright TypeScript, improving test execution efficiency by 20 percent within microservices.
+• Executed complex SQL queries to validate massive backend datasets and ensure data integrity across credit risk workflows.
+• Streamlined test generation and deployment scripts utilizing Gemini Code Assist to speed up delivery cycles.",Octave,"Responsibilities
+
+Octave is looking for a Software Developer to join the team. This position will be responsible for creating and maintaining software for the Octave OnCall product suite. This position will work on our next-generation computer-added dispatch system. Will work in a high-performance agile/scrum team of mixed disciplines. Will participate in design and development discussions, create software according to requirements, implement automated testing methods and diagnose failures, assist in review of documentation to verify correctness.
+
+Education / Qualifications
+
+Bachelor’s degree in computer science or a related technical discipline with 3-5 or more years of relevant experience
+Knowledge of agile/scrum
+Experience using GIT is preferred
+Experience with relational database concepts and SQL is preferred
+Experience in .NET development is preferred
+Experience in web UI development is preferred
+Experience with ReactJS, Angular, View or similar web UI technologies is highly desirable 
+
+About Octave
+
+Octave provides mission-critical software that empowers organizations to make informed decisions across every stage of the asset lifecycle - Design, Build, Operate and Protect - where performance, safety, and reliability are non-negotiable and failure is not an option.
+
+Turning complex operational data into actionable intelligence, Octave connects expertise, real-world conditions and enterprise-scale insight to improve performance, resilience and incident response where it matters most.
+
+Octave has more than 7,000 employees in 45 countries. Learn more at octave.com and follow us on LinkedIn.
+
+Why work for Octave?
+
+All in. Always forward. That's the way we do things around here. We put trust in our people because we believe it's the best way to unleash potential, bring ideas to life, and keep moving ahead. And it's why we're committed to creating an environment that's truly supportive, providing you with the resources you need to support your ambitions, no matter who you are or where you are in the world.
+
+Everyone is welcome
+
+At Octave, we believe that diverse and inclusive teams are critical to the success of our people and our business. Here, everyone is welcome. As an inclusive workplace, we don't discriminate. In fact, we embrace differences and are fully committed to creating equal opportunities, an inclusive environment, and fairness for all.
+
+Respect is the cornerstone of how we operate, so speak up and be yourself. You're valued here. 
+Show more Show less",https://nl.linkedin.com/jobs/view/software-developer-at-octave-4502443327?trk=public_jobs_topcard-title,False,"Hi Octave Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I have spent over eight years working on software testing and automation for financial systems, often collaborating within agile and scrum teams to design and build reliable products. Since your team focuses on computer-aided dispatch and mission-critical software where reliability is key, my background in validating complex backend data and automating test suites aligns well with your goals. I have experience using Git for version control and working with relational databases like Oracle SQL.
+
+Best regards,
+Shinoy",Shinoy_Octave_Software_Developer.docx,Shinoy_Octave_Software_Developer_Cover_Letter.docx
+55,Test Automation Engineer,I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and CI/CD pipelines. My background includes writing automated test scripts and working closely with development teams to ensure software reliability. I bring practical experience in test automation and pipeline integration to help teams deliver stable releases.,"• Set up and maintained automated test frameworks using Java and TypeScript to support reliable software delivery.
+• Created CI/CD pipelines using Jenkins and AWS to run scheduled regression tests and maintain test environments.
+• Translated technical requirements into test plans and structured testing strategies for software releases.
+• Analyzed test results and tracked defects using JIRA to help teams resolve issues before deployment.",Looper Engineering,"Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests tot de validatie van embedded systemen, samen met ontwikkelaars, system engineers en testcollega's.
+
+De functie
+Locatie: regio Eindhoven.
+Dienstverband: fulltime.
+Opleidingsniveau: hbo of wo.
+Salaris: marktconform, afhankelijk van ervaring.
+
+Wat ga je doen
+Opzetten, onderhouden en verbeteren van geautomatiseerde testframeworks met Python, C++ en CI/CD-tooling.
+Systeem- en software-eisen omzetten naar testplannen en teststrategieën die echt iets opleveren.
+Testresultaten analyseren, software debuggen en structurele verbeteringen aandragen.
+Samenwerken in multidisciplinaire teams waar kennisdelen de norm is.
+Afhankelijk van je ervaring: collega's coachen en code en testaanpakken reviewen.
+
+Wat vragen wij
+Een afgeronde hbo- of wo-opleiding in (Technische) Informatica, Embedded Systems, Software Engineering of een vergelijkbare richting.
+Ervaring met testautomatisering in een software- of embedded omgeving.
+Programmeerervaring in Python, C++ of C#.
+Een analytische, gestructureerde werkwijze met oog voor detail en kwaliteit.
+
+Wat bieden wij
+Uitdagende hightech projecten waarin jouw werk direct zichtbaar is in de kwaliteit van het eindproduct.
+Ruimte om te groeien in testarchitectuur, embedded validatie of een coachende rol.
+Een marktconform salaris met goede secundaire arbeidsvoorwaarden.
+Een omgeving waar vooruitgang in technologie én in mensen centraal staat.
+
+Interesse? Solliciteer direct bij Looper Engineering!
+Show more Show less",https://nl.linkedin.com/jobs/view/test-automation-engineer-at-looper-engineering-4503958597?trk=public_jobs_topcard-title,True,,Shinoy_Looper_Engineering_Test_Automation_Engineer.docx,
+55,Senior System Test Engineer,"I am a QA automation engineer with over 8 years of experience building testing frameworks and CI/CD pipelines in agile environments. My background includes writing test scenarios using Gherkin syntax, automating workflows with Selenium and Playwright, and working closely with development teams to resolve issues. I bring a practical approach to test planning and execution, focusing on reliable software delivery for complex technical systems.","• Defined system integration scenarios using Gherkin and BDD Cucumber frameworks to test payment processing and microservices workflows.
+• Built and maintained test automation frameworks from scratch using Java Selenium and TypeScript Playwright within scalable agile environments.
+• Integrated CI/CD pipelines using Jenkins, Docker, and AWS to run automated regression test builds and maintain continuous feedback loops.
+• Collaborated with cross-functional development and SRE teams to analyze issues, reduce defect leakage, and streamline test execution processes.",High Tech Source,"Are you a multidisciplinary engineer who makes sure complex systems are high quality, reliable and work as intended? Do you enjoy working where software meets hardware? Then this Senior System Test Engineer role at an international high tech organisation could be your next career step.
+
+About the department
+The Technology department keeps developing innovative products and technologies. You’ll join a development team of 5 to 7 software developers and test how software and hardware work together in advanced technical solutions and control software. You’ll also help the team build its testing expertise and improve its test processes.
+
+Your role
+You’ll be part of a development team organised according to Scaled Agile. Your focus is automated testing of control software for complex, large-scale automated systems. This software runs the process logic and controls the machines in real time. It also provides diagnostic data, supports the user interface and communicates with customers’ IT systems. Other functions include process control, reporting, data analysis and simulation.
+You’ll work closely with software and hardware developers to make system integration smooth and keep product quality high. Testing takes place partly in emulation environments and partly on real hardware in the test centre. It covers component, regression and software release testing.
+
+What you’ll do
+Help define system integration scenarios in Gherkin
+Turn automated test scenarios into code using an in-house Test Automation Framework
+Analyse, troubleshoot and resolve issues
+Run, analyse and report on system integration tests on your own
+Solve technical challenges in your own work environment
+Work with highly skilled colleagues in your team and in other software teams
+
+What you bring
+Education & certification
+A bachelor’s (HBO) or master’s (WO) degree, preferably in mechatronics or electrical engineering, with an affinity for software
+ISTQB Foundation (or equivalent)
+ISTQB Advanced Test Automation Engineer is a plus
+Experience
+At least 3 years of experience in software development and/or testing in a technical environment, with a strong focus on quality
+At least 2 years of experience with C# and Visual Studio / VS Code
+Experience with Build/Deploy/Test pipelines is a plus
+Experience in Agile Scrum or Kanban teams is a plus
+Technical skills
+Linux (Debian) and Windows
+PowerShell and Docker
+Requirements, change, version control and test management tools
+Jira, Git, Bitbucket, Bamboo and Artifactory
+Writing test plans, test designs and test cases
+DevOps and CI/CD are a plus
+Knowledge of Gherkin is a plus
+Who you are
+Enthusiastic and results-driven
+Proactive, pragmatic and hands-on
+A true team player with an agile mindset
+An excellent communicator with a strong command of English
+
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-software-test-engineer-control-software-for-high-tech-systems-at-high-tech-source-4490883109?trk=public_jobs_topcard-title,True,,Shinoy_High_Tech_Source_Senior_System_Test_Engineer.docx,
+55,Technical Support Specialist,"I am a QA engineer with over 8 years of experience supporting software releases, managing defects, and coordinating with users. My background includes functional testing, writing test scenarios, and tracking issues using JIRA. I am comfortable collaborating with teams to ensure applications meet user needs and run smoothly.","• Managed defect tracking on JIRA and maintained documentation to ensure alignment with business requirements during release cycles.
+• Performed exploratory testing, sanity runs, and functional verification on deployment builds to support high release stability.
+• Collaborated with cross-functional teams and stakeholders to investigate issues, explain release objectives, and reduce defect leakage.
+• Documented Standard Operating Procedures and service reports to improve support processes and team efficiency.",Abroad Experience International Recruitment,"Our client is the largest cooperative chartering organisation in European inland shipping, with at least 200 vessels transporting dry cargo across Europe every day. In this role, you are part of the IT team. You play an important role in the quality and daily use of existing and new applications. You support users, collaborate with the IT team on new functionalities, and ensure that improvements are successfully implemented within the organization. 
+Responsibilities/Tasks
+As a Test & Support employee, you are responsible for supporting users and monitoring the quality of digital products. You will be involved in, among other things:
+
+Functional testing of new functionalities
+Drafting, executing, and documenting test scenarios
+Supporting users with acceptance testing
+Recording, analyzing, and following up on findings and incidents
+First-line support for workstations, Microsoft 365, telephony, and user questions.
+Functional support for Cargos Next, Cargosight and our Portals.
+Coordination with external suppliers regarding incidents and changes.
+Identifying opportunities for improvement and contributing ideas for new functionalities.
+Contribute to user documentation and work instructions.
+
+Requirements 
+You don't have to know everything already. In this role, we are primarily looking for someone who enjoys learning, is curious, and isn't afraid to take responsibility. In short, a real go-getter!
+
+We are looking for someone who:
+Has at least an MBO-4 or HBO working and thinking level.
+1-2 years of relevant work experience.
+Has an affinity with IT, software, and digital processes.
+Is analytically strong and works in a structured manner.
+Is skilled in communication and interacts easily with users.
+Can independently investigate and solve problems.
+Good command of the Dutch language; English, German and/or French is a plus.
+
+You have an advantage if you have experience with:
+Logistical processes or the inland shipping sector
+Functional testing or test management
+Experience with Jira, Azure DevOps, or similar tooling
+Microsoft 365
+Functional management or service desk activities
+
+Benefits
+27 vacation days
+One-year contract
+Full travel reimbursement by public transport, or €0.23 per km by car
+
+Work location
+Rotterdam
+Show more Show less",https://nl.linkedin.com/jobs/view/technical-support-specialist-at-abroad-experience-international-recruitment-4502502747?trk=public_jobs_topcard-title,True,,Shinoy_Abroad_Experience_International_Recruitment_Technical_Support_Specialist.docx,
+45,Senior Test Engineer THI,"I am a QA automation engineer with over 8 years of experience building reliable test frameworks using Java, Selenium, and Cucumber. My background includes working on payment processing systems and financial services, aligning testing strategies with agile development teams. I hold a valid EU residence permit and am ready to contribute to your data transformation services.","• Created a test automation framework from scratch for payment processing systems utilizing Java and BDD Cucumber.
+• Contributed to agile refinements and team discussions to plan manual and automated testing efforts.
+• Partnered with developers to track and resolve defects effectively using Jira.
+• Implemented automated regression test suites and verified backend data integrity using SQL queries.",Delta Solutions,"Over de functie
+
+Opdrachtbeschrijving Als senior testengineer van het Agile/ScrUM-team van de services THI en HOB ben je multidisciplinair inzetbaar. Het team THIHOB is een klein team dat voor de uitdaging staat een gegevensverwerkende en -transformerende service te leveren. Je hebt een brede kennis van fabrieksmatige en kantoormatige, zaaksgewijze verwerking en ondersteunt naast testen ook andere teamleden in ontwerp en bouw vanuit je testrol. Werkzaamheden Testvisie inbrengen tijdens de refinements. Handmatige testen voorbereiden en uitvoeren. Automatische testen opstellen en implementeren. Automatische testen uitvoeren, resultaten analyseren en waar nodig aanpassen. Defects afstemmen met developers en correct registreren. Nieuwe methoden, tools en technieken implementeren en toepassen. Achtergrond opdracht De services THI en HOB standaardiseren het gegevenstransport van Heffen naar Innen (poortfunctie). Ze leveren gegevens op basis van een vastgelegde aanlevervorm aan elk gewenst systeem binnen Inning. Hiermee is een ontkoppeling gerealiseerd tussen aanleverend en verwerkend systeem, waardoor wijzigingen in de procesketen weinig tot geen impact hebben. Organisatorische context De Belastingdienst draagt bij aan een financieel gezond Nederland. Dat doen we door eerlijk en zorgvuldig belasting te heffen en te innen. Met deze missie zorgen we ervoor dat er in Nederland geld is voor onder meer zorg, onderwijs en openbaar vervoer. Onze visie helpt ons om onze taken uit te voeren in een steeds veranderende samenleving. De IV-organisatie van de Belastingdienst is verantwoordelijk voor en verzorgt de ICT-voorzieningen. Dit gebeurt deels door gebruik te maken van de expertise die intern aanwezig is, maar ook door het aantrekken van oplossingen en expertise uit de markt.
+
+Wat breng jij als Senior testengineer THI
+
+Eisen
+
+Minimaal hbo+ werk- en denkniveau.
+
+Aantoonbare en relevante werkervaring in een soortgelijke functie (minimaal vijf jaar).
+
+Aantoonbare ervaring met testautomatisering, Java en Cucumber (minimaal vijf jaar).
+
+Plannen en organiseren.
+
+Kwaliteit.
+
+Omgevingsbewustzijn.
+
+Kennis van SOA, microservices en REST/SOAP.
+
+Resultaatsgerichtheid.
+
+Samenwerken. 
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-testengineer-thi-at-delta-solutions-4502069191?trk=public_jobs_topcard-title,False,"Hi Delta Solutions Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work on standardizing data transport and supporting the Belastingdienst's data processing services fits well with my background in testing financial and banking systems. I have spent over five years working with Java and Cucumber to build automated test frameworks, and I am comfortable stepping into agile teams to help with both manual checks and test automation design.
+
+Best regards,
+Shinoy",Shinoy_Delta_Solutions_Senior_Test_Engineer_THI.docx,Shinoy_Delta_Solutions_Senior_Test_Engineer_THI_Cover_Letter.docx
+45,Software Engineering Manager - Interim,"I am an experienced QA automation engineer with a strong background in building scalable frameworks using Java, Selenium, and TypeScript. In my recent work, I have also used tools like Gemini Code Assist to streamline test generation and deployment scripts. I frequently collaborate with cross-functional teams to translate business needs into technical strategies while maintaining high delivery standards. I hold a valid EU residence permit and am based near Delft.","• Migrated Selenium-Java frameworks to Playwright TypeScript for credit limit and rating analysis workflows within a microservices architecture, boosting execution efficiency by 20%.
+• Implemented CI/CD pipelines and ran scheduled regression test builds via Jenkins while provisioning test environments using Terraform and AWS.
+• Hosted targeted calls with SRE teams to explain release objectives prior to deployment, identifying critical bottlenecks and reducing defect leakage.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist to support efficient delivery cycles.",TrueNorth®,"Engineering Manager | Delft
+Day rate: 400–500 per day
+
+How do you lead engineering teams when AI agents are part of everyday delivery?
+
+We’re looking for an Engineering Manager who combines technical depth, strong people leadership and practical experience with AI-assisted engineering. You’ll lead one or two teams with a defined mission across front-end, middleware, back-end services, data or platform.
+
+You’ll join an engineering organisation of approximately 170 people across three European locations, helping modernise an established software platform while developing how teams build, verify and operate software.
+
+The role
+You’ll own your teams’ delivery and operational outcomes, working alongside engineers to set technical direction and uphold clear standards for quality, security and reliability.
+
+Your responsibilities will include:
+Guiding technical decisions within your domain and contributing to wider architecture decisions with Enterprise Architects and fellow engineering leaders.
+Delivering roadmap commitments while protecting cycle time, quality and operational stability.
+Coaching engineers and helping them progress into senior and staff roles.
+Hiring, managing performance and handling difficult people decisions with clarity and care.
+Working across teams to resolve dependencies, align priorities and improve processes.
+Making AI-native development effective and sustainable: controlling review burden, avoiding unnecessary code and matching agent autonomy to task risk.
+Operating agents yourself, building reusable subagents, evaluations and workflows, and contributing useful patterns to shared libraries.
+
+What you’ll bring
+You’re a technically credible engineering leader who connects technology decisions to business outcomes. You take initiative, adapt when circumstances change and can explain what you’ve learned from decisions that didn’t work out.
+
+We’re looking for experience in:
+Leading engineering teams, developing people and managing performance.
+Making pragmatic technical trade-offs, supported by depth in your own area and breadth across systems.
+Owning delivery and production outcomes.
+Collaborating across teams and communicating clearly with engineers, peers and senior stakeholders.
+Using agentic engineering tools in practice, with sound judgement around verification, security and human accountability.
+
+The technical environment
+
+The organisation is moving from a heritage Java and MS SQL architecture towards cloud-native, service-oriented systems. The modern environment includes Python, TypeScript, Vue, Postgres, Azure, Kubernetes and Terraform; your specific stack will depend on your teams’ mission.
+Claude Code is the current primary agentic engineering environment, supported by subagents, MCP integrations, multi-agent workflows and shared prompt, agent and evaluation libraries. Engineers remain accountable for architecture, acceptance criteria, verification and production outcomes.
+
+Interested? Send your CV or get in touch to discuss the role.
+
+
+Show more Show less",https://nl.linkedin.com/jobs/view/software-engineering-manager-interim-at-truenorth%C2%AE-4503718221?trk=public_jobs_topcard-title,True,,Shinoy_TrueNorth__Software_Engineering_Manager___Interim.docx,
+45,Agentic Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable testing frameworks and working closely with product owners and stakeholders. I enjoy translating user needs into technical solutions and automating workflows. Recently, I have used AI tools like Gemini Code Assist to streamline test generation and deployment scripts. I am looking forward to bringing this practical background to help test and improve software with end users.","• Collaborated directly with cross-functional teams and clients to gather requirements and translate user needs into clear technical testing strategies.
+• Tested software features with real users and collected feedback to improve end-to-end workflows and overall product quality.
+• Built and maintained automated testing frameworks using Java Selenium and TypeScript Playwright, improving execution efficiency by 20%.
+• Streamlined test generation and deployment scripts by leveraging AI tools like Gemini Code Assist to automate routine engineering tasks.",TMI | Digitale Geletterdheid en AI voor het onderwijs,"Bij TMI geloven we dat software een belangrijke rol heeft in de achterkant van een school. Software helpt coördineren, zodat elke medewerker bijdraagt aan een groter doel: kinderen op een bepaalde manier opleiden. Het leren zelf gebeurt niet in software. Leren gebeurt in meer dimensies dan dat scherm. Daarom bouwen we geen e-learning, maar systemen die scholen helpen samenwerken en hun curriculum inzichtelijk maken.
+We bouwen die software met AI-agents. Het uitwerken doen vooral de agents. Ons werk verschuift daardoor naar het ophalen van wensen bij gebruikers, het testen van software en het slim inrichten van onze werkomgeving. Daar zoeken we een nieuwe collega voor.
+‍
+Wat ga je doen?
+Je gaat de school en het bedrijf in. Je interviewt docenten, leerlingen en andere gebruikers en vertaalt hun wensen naar wat we bouwen.
+Je test software met echte gebruikers en verbetert op basis van wat je ziet.
+Je bouwt en verbetert applicaties met agentic tools zoals Claude Code, Cursor of Codex.
+Je denkt mee over hoe we het onderwijs van de toekomst kunnen faciliteren.
+Je richt je eigen werkomgeving in: connectors, repositories, tools. En je zoekt steeds naar manieren om meer van ons ontwikkelwerk te automatiseren.
+Je bent sparringpartner: je deelt je werkproces, brengt inspiratie uit de agentic-engineeringwereld mee en geeft tegengas als je het ergens niet mee eens bent.
+‍
+Wie ben jij?
+Je werkt al regelmatig met agentic tools (Claude Code, Cursor of Codex) en wordt enthousiast van de vraag hoe je je eigen werk verder kunt automatiseren.
+Je hebt een GitHub-account met minstens een paar applicaties die je zelf hebt gemaakt.
+Je denkt als een systeemarchitect: je weet hoe een database werkt en wat queries zijn.
+Je werkt het liefst direct met eindgebruikers en durft het gesprek aan met docenten en leerlingen.
+Je hebt ervaring met het optimaliseren van processen.
+Je neemt verantwoordelijkheid voor wat je bouwt.
+Je kent de basis van de AVG.
+Je wilt veel en snel leren, in een werkomgeving die extreem snel verandert.
+‍
+Pluspunten
+Je hebt een hart voor het onderwijs, het liefst het voortgezet onderwijs.
+Je bent bescheiden over wat goed is om te bouwen. Je overweegt eerst, voordat je conclusies trekt.
+‍
+Wat bieden we?
+Een baan van 24 uur per week, met start in januari 2027.
+Een plek in een niet-hiërarchisch team waarin we als gelijken samenwerken.
+Een werkplek in Utrecht, in het gebouw van RTV Utrecht, afgewisseld met werk op scholen en bij bedrijven.
+Werk aan de voorhoede van agentic engineering, met directe impact op het onderwijs.
+Show more Show less",https://nl.linkedin.com/jobs/view/agentic-engineer-at-tmi-digitale-geletterdheid-en-ai-voor-het-onderwijs-4503950904?trk=public_jobs_topcard-title,True,,Shinoy_TMI___Digitale_Geletterdheid_en_AI_voor_het_onderwijs_Agentic_Engineer.docx,
