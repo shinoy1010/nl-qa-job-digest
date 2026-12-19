@@ -1,0 +1,764 @@
+Match Score,Target Role,Tailored Summary,Tailored Bullets,Company,Job Description,Apply Link,Easy Apply,Cover Letter,CV File,CL File
+90,QA Automation Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and CI/CD pipelines. My background includes migrating Selenium suites to Playwright TypeScript, validating backend workflows, and using Gemini Code Assist to streamline test generation. I look forward to bringing this hands-on automation and quality mindset to Fairphone.","• Migrated legacy Selenium frameworks to Playwright for complex credit and e-commerce workflows, boosting execution efficiency by 20%.
+• Integrated automated regression test suites and quality gates into Jenkins and CI/CD pipelines to support continuous delivery.
+• Streamlined test generation and deployment scripts by utilizing AI tools like Gemini Code Assist to accelerate workflows.
+• Partnered with product owners and cross-functional teams during refinement sessions to translate business requirements into technical testing strategies.",Fairphone,"About Fairphone
+
+Fairphone is more than just a company; we are a global leader in sustainable, modular electronics, on a mission to change the electronics industry from the inside out. Built on strong social and environmental values, we are a diverse and inclusive team from all walks of life creating market consumer electronics that make a real impact.
+At Fairphone, you will find a supportive and safe space where everyone can be themselves, collaborate openly, and have the freedom to learn and grow because that's how we innovate and drive change together!
+
+So... are you a proactive, self-motivated team player who loves taking initiative and bringing positive energy? Do you thrive in a fast-moving start-up or scale-up environment? Are you a great communicator who values collaboration and embraces different perspectives? And most importantly, do you feel a strong connection to Fairphone's mission and values? If you're nodding along and thinking, ""Yes, that's me!"", then check out our vacancy below!
+Please know that we acknowledge that we are living in a time where the use of AI can bring many efficiencies and support. However, we want to know the real YOU. Please try to limit the use of AI tools to generate answers to the application; we value authenticity and encourage you to use your creativity!
+Location: Amsterdam (you must have the right to work in the Netherlands)
+Hours: 32–40 hours per week
+Start: 1st of the month
+Contract duration: 1st 12-month employment contract with the possibility of extension to permanent
+Deadline to apply: Rolling basis. Please apply as soon as possible.
+
+About your role
+As our QA Automation Engineer , you will shape and elevate the quality culture across our web development team. Reporting to the Lead Developer, you will sit at the intersection of technical automation, release management, and critical analysis across our two Agile Scrum development teams.
+
+This is not a traditional downstream testing role. You will shift quality ""left"" by critically questioning requirements, spotting edge cases, and embedding acceptance criteria into Jira tickets before a single line of code is written. Today, much of our QA work is handled manually by our UX Designers and Implementation Manager. You will lead our transition into a modern, automated QA environment while retaining the pragmatic mindset needed to manage structured manual test plans for ongoing deployments and, around 1–2 major launches a year.
+
+You will establish our automated pre-deploy gates, create scheduled bug-detection scripts, and define clear severity rules. You need to empower our developers to take true ownership of their own unit and integration tests, serving as the authority who makes the final go/no-go call on deployments.
+Key Responsibilities & ObjectivesYour Key Responsibilities
+Automation Architecture & Ownership: Plan, build, and maintain our end-to-end test automation suites using Playwright with Python.
+CI/CD Quality Gates: Integrate automated testing into GitHub Actions to create automated pre-deployment quality gates and run weekly automated bug-detection scripts across our webshop.
+Refinement & Critical Analysis: Partner with Product Owners and UX Designers during Jira refinement sessions to define rigorous acceptance criteria, edge-case scenarios, as well as non-functional requirements.
+Release & Bug Governance: Establish bug severity rules, manage staging environment improvements, and hold ultimate accountability for the go/no-go release decisions.
+Manual Release Planning: Design and execute structured manual test plans, ensuring cross-device and -browser compatibility, usability, and performance. For frontend as well as for APIs and backend.
+Enforce Quality Standards & Developer Accountability: Establish firm quality guardrails and hold developers accountable for their code's baseline quality. You will persistently challenge user stories, pull requests, and test coverage to ensure teams strictly adhere to quality rules before any increment moves to production.
+Process Advice: Provide active input on refining our team's Definition of Done and improving our staging environment infrastructure alongside the Lead Developer and Product Owners.
+
+Key Objectives
+Build the Automation Foundation: Establish an automated CI/CD pre-deploy quality gate in GitHub Actions using Playwright (Python bindings) to safeguard our storefront and backend logic.
+Embed Shift-Left Quality: Actively participate in Jira refinements, applying extreme critical thinking to identify technical edge cases and acceptance criteria before development begins.
+Guide the QA Transition: Balance immediate needs (~30% manual test planning & release strategy) with long-term goals (~70% test automation setup and developer coaching).
+Elevate Increment Quality: Take ownership of improving the overall quality of software increments shipped to production, driving a continuous reduction in post-release bugs and regression defects.
+
+Your Skills & Experience
+Minimum 3+ years of experience in Software Quality Assurance with a focus on web application test automation.
+Hands-on experience setting up automation frameworks from scratch using Playwright (Python bindings preferred) or Cypress.
+Practical experience configuring automated quality pipelines within CI/CD workflows using GitHub Actions.
+Experience with, or an eagerness to explore and adopt, AI-assisted testing and development tools (e.g., GitHub Copilot, AI test generation tools) to accelerate test coverage, script maintenance, and bug detection.
+Strong background in Agile Scrum environments, with proven success driving critical thinking, edge-case discovery, and acceptance criteria writing during user story refinement.
+Solid understanding of web architectures and e-commerce platforms (experience with Python-based backends or platforms like Odoo is an advantage).
+Ability to balance automated suite development with hands-on manual test strategy for major commercial releases.
+Excellent written and verbal communication skills in English; comfortable handling various projects at the same time, coaching team members and driving process improvements.
+
+
+What Fairphone can offer you?
+The opportunity to create an impact on the electronics industry around the world.
+A diverse work environment full of international, passionate, warm-hearted team members.
+25 paid holidays per year (based on a full-time contract) next to the other public holidays in the Netherlands. You’ll also get a day off on your birthday! Additionally, the longer you stay, the more holidays you get! 
+Daily, healthy lunch, organic FairChain coffee, and many more tasty things.
+You will join Fairphone’s collective pension scheme, and we will contribute to building your pension.
+You will receive a MacBook, Fairbuds, and a Fairphone as working devices.
+Hybrid working model: We are remote-friendly and also contribute up to €250 toward your home office set-up.
+Public transport allowance – we fully cover your 2nd-class commute from your home to the office
+Bike allowance – We support you with a bike purchase of up to €300, and you’ll also have a yearly repair budget of up to €100! We also cover 23 cents per km for your biking distance from home to the office (or train station) and back!
+Grow with us! We encourage you to develop at Fairphone. In addition to €500 for L&D, we’ll support your career goals with coaching (Inuka), workshops, or courses that you can join with your development budget. You will get access to Udemy with unlimited courses and trainings.
+Kitchen with beautiful views to the IJ waterfront.
+There’s a gym in the building where you can build healthy habits, stay active and have fun with your colleagues, as well as a subscription to our mental & physical well-being services (Inuka & Urban Sports) 
+
+Show more Show less",https://nl.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-fairphone-4503313090?trk=public_jobs_topcard-title,False,"Hi Fairphone Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on sustainable electronics and the goal of establishing automated pre-deploy gates in your webshop really caught my attention. In my recent work, I transitioned test suites to modern frameworks like Playwright and integrated automation into CI/CD pipelines. I also use tools like Gemini Code Assist to speed up test generation and script maintenance, which aligns well with your interest in AI-assisted testing.
+
+I am comfortable balancing manual test planning with building long-term automation foundations, and I appreciate the chance to help coach developers on quality guardrails.
+
+Best regards,
+Shinoy",Shinoy_Fairphone_QA_Automation_Engineer.docx,Shinoy_Fairphone_QA_Automation_Engineer_Cover_Letter.docx
+85,IVVQ Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and maintaining test environments for complex software. My background spans Java development, Selenium, and Playwright, alongside hands-on work with CI/CD pipelines and backend data verification. I bring a structured approach to test design and execution, helping cross-functional teams deliver stable releases.","• Defined and maintained scalable test automation frameworks utilizing Java Selenium and TypeScript Playwright to support complex microservices architectures.
+• Created and executed test suites while maintaining traceability and ensuring high test coverage across critical backend and frontend workflows.
+• Managed test environments and ran scheduled regression test builds using Jenkins, Docker, and AWS to support continuous delivery cycles.
+• Performed root cause analysis on test failures and investigated deployment issues by reviewing execution reports and database queries.",Thales,"Location: Hengelo, Netherlands
+
+Software tester - team Palpatine
+
+There is a vacancy for a software tester in a development team in the AWW-FCS domain (Naval). The team’s assets are focused on software for fire control and then specifically on the scheduling functionality. Fire Control is a core expertise for Thales the Netherlands and in full development. The position is based in Hengelo.
+
+Responsibilities & tasks
+
+Define the test design & strategy for the software development and implementation
+Write out the Test Suites and cases and maintain traceability (according to the company’s processes)
+Create and deliver test documentation (STP, STD, STR)
+Support the team in creating testing frameworks suitable for the team’s scope (ideally automated testing)
+Maintain the running automated test suite and perform root cause analysis on failures
+Maintain the test environment, possibly expanding on it
+Collaborate and align with the team and the (internal) stakeholders (e.g. IVVQ)
+Support other colleagues professionally and share knowledge effectively
+Confidently present test results to (internal) stakeholders
+
+
+Skills & strengths
+
+Java knowledge, additional C++ knowledge is a plus
+Strong experience with software testing
+Affinity with knowing a little bit about everything, considering the large variety of components that the team is working on
+Ability to deal with many dependencies that the software components are associated with
+Experience configuring and maintaining test equipment (hardware and solutions)
+Pro-active approach for problem solving, taking the lead and getting things done
+Polarion knowledge is a plus
+Fluent in English
+
+
+What’s In It For You
+
+Become part of a great team in a high tech, innovative international organization
+(International) opportunities for growth in tech-, management- and commercial roles
+Attention for personal development and own initiative
+A nice workplace in a modern building, where we value a good work-life balance and flexibility
+40 leave days per year, travel expenses and a flexible benefits à la carte package with options like purchase/sale of leave hours, internet costs, bicycle plan, company fitness, trade union contribution or relocation costs
+
+
+Diversity Statement
+
+We actively support a working pattern that suits your lifestyle and helps you reach your ambitions. That means that equal opportunities, inclusion and an informal culture are integral to our success. It also means that your well-being and happiness matter to us! That’s why we offer you the flexibility to do what’s important to you; whether that’s part time hours, job sharing, remote working, or the ability to flex your start and finish times.
+
+Security Requirements
+
+In line with Thales' Baseline Security requirements, candidates will be asked to provide evidence of identity, eligibility to work in The Netherlands and employment and/or education history. This vacancy requires a security clearance which can require further evidence to be provided. For further details of the evidence required to apply for security clearance please refer to the General Intelligence and Security Service.
+
+LI-AB4 
+Show more Show less",https://nl.linkedin.com/jobs/view/ivvq-engineer-at-thales-4504178951?trk=public_jobs_topcard-title,False,"Hi Thales Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your opening for an IVVQ Engineer caught my attention because it focuses heavily on test design, framework maintenance, and structured test documentation within a complex technical domain. In my recent work for global financial clients, I have spent considerable time writing and maintaining test suites, provisioning test environments, and performing root cause analysis on test failures to ensure release stability. Working with both Java and automation tooling has given me a solid foundation for building practical testing solutions that integrate smoothly into development pipelines. I am comfortable collaborating closely with engineering teams and stakeholders to trace requirements and present clear results.
+
+Best regards,
+Shinoy",Shinoy_Thales_IVVQ_Engineer.docx,Shinoy_Thales_IVVQ_Engineer_Cover_Letter.docx
+85,Internship Software Engineering Payments Cards,"I am a QA automation engineer with over eight years of experience building scalable frameworks with Java, Selenium, and Playwright. Currently holding a valid EU residence permit, I am eager to contribute my background in API validation, test automation, and CI/CD pipelines to the DOCA application team at Rabobank. I also utilize tools like Gemini Code Assist to streamline test generation workflows.","• Migrated legacy testing frameworks to Playwright and TypeScript for credit limit workflows, boosting execution efficiency by 20%.
+• Executed complex Oracle SQL queries to validate massive datasets and ensure data integrity across backend financial systems.
+• Integrated automated regression test suites into Jenkins CI/CD pipelines while provisioning underlying test environments using Terraform and AWS.
+• Streamlined test generation and deployment scripts using Gemini Code Assist to accelerate the software delivery lifecycle.",Rabobank,"Want to become the best version of yourself? At Rabobank you work on your personal development and contribute to the world around you. You get to focus on your own growth in an environment in which you continue to learn. In addition, you can also expect:
+
+An internship allowance of EUR 600 gross per month based on a 36-hour week.
+Personal guidance.
+A professional working and learning environment.
+An internship community and inspiring events.
+
+Would you like to develop your software engineering skills by working on APIs, Java development and automated testing at Rabobank?
+
+Summary
+
+As a Software Engineering Intern at Rabobank, you will gain hands-on experience in backend development, API engineering and test automation. You will contribute to DOCA, an application that forms part of the bank's wider IT landscape.
+
+During this five-month internship, you will work on three technical assignments involving OpenAPI, Java, API contracts and automated testing with Playwright. You will learn how banking applications communicate, how software quality is maintained and how development processes can be improved.
+
+At a glance:
+
+Develop OpenAPI specifications and integrate generated Java code into DOCA.
+Design and validate API contracts between applications and internal services.
+Improve automated testing with Playwright and integrate tests into CI/CD pipelines.
+
+What will you learn and do as a Software Engineering Intern?
+
+During your internship, you will work on three technical assignments within Rabobank's software development environment.
+
+API-first development with OpenAPI and Java: Create OpenAPI specifications, generate Java classes and integrate them into DOCA. You will learn how API-first development improves consistency and maintainability.
+Automated testing with Playwright: Analyse existing test coverage for Local Bank customer journeys, identify missing test scenarios and improve automated end-to-end tests. You will also work on integrating tests into CI/CD pipelines and improving test reports.
+
+These assignments will give you practical experience across the software development process, from API design and backend development to automated testing and software quality.
+
+Skills, tools and areas of expertise
+
+During your internship, you will develop practical knowledge and experience in:
+
+Java and backend development: Generating Java classes from API specifications and integrating them into existing applications.
+REST APIs and OpenAPI: Designing API specifications and applying API-first and contract-first development principles.
+Software architecture: Understanding communication between frontend applications, backend systems and internal services.
+Playwright and test automation: Analysing test coverage and developing automated end-to-end tests.
+CI/CD and software quality: Integrating automated tests into development pipelines and improving software reliability and maintainability.
+
+Together we achieve more than alone
+
+We believe in the power of differences. By combining people's differences, we become an even better bank. We are curious about what you will bring to our team. You will join Rabobank's Cards department, within the area responsible for payment card services and the customer journey around card payments. The department develops technology supporting activities such as applying for a payment card, blocking a lost card and using digital payment services. Within the development team, you will contribute to DOCA and work on software engineering assignments involving APIs, application integration and automated testing. You will work with experienced colleagues and receive guidance from the team. Because colleagues generally work at the office no more than two days per week, you will also need to be comfortable working independently and asking for support remotely. The department holds regular reviews, including sprint reviews and monthly area reviews, where colleagues can share their work and discuss progress.
+
+Your development as an intern
+
+During your internship at Rabobank, your development is our priority and you will gain hands-on experience in a professional environment.
+
+You will gain practical experience across three important areas of software engineering:
+
+API engineering and backend development: Learn how to design OpenAPI specifications, generate Java code and integrate it into existing applications.
+Application integration and software architecture: Understand how frontend, backend and internal services communicate through API contracts.
+Test automation and DevOps: Develop automated tests using Playwright and learn how CI/CD pipelines support software quality and reliable development.
+
+You will also learn how to analyse technical challenges, improve software maintainability and document your findings and recommendations.
+
+Throughout your internship, you will receive guidance from colleagues within the development team. You will have opportunities to discuss your work, ask questions and share your progress during team reviews. Rabobank also organises quarterly activities that bring interns from across the bank together.
+
+Why everyone is welcome at Rabobank
+
+At Rabobank, we are working towards a culture where everyone feels welcome. We value our differences and use them to collaborate more effectively and make better decisions. By being open to different perspectives, we create an environment where colleagues feel heard.
+
+What do you bring?
+
+Must-haves:
+
+You are studying HBO ICT or a similar subject.
+You have an interest in Java, REST APIs and modern software development.
+You have some basic programming knowledge gained through your studies or personal projects.
+You can work independently on development tasks and actively ask colleagues for support when needed.
+Your educational internship requirements allow you to work in a hybrid environment, with a maximum of two days per week at the office.
+
+Nice-to-haves:
+
+You would like to learn more about test automation, software quality and DevOps.
+You enjoy analysing technical challenges and exploring ways to improve existing software.
+You are comfortable sharing your work and discussing technical solutions with other developers.
+
+Previous experience with all the technologies mentioned in this vacancy is not required. The internship offers opportunities to develop these skills through practical assignments.
+
+You and the application process
+
+Adding a motivational letter is required to your application.
+Contact Clemens Schinkel, Young Talent Recruiter with question about the recruitment proces at Clemens.Schinkel@Rabobank.nl
+Interviews will take place online or our office in Utrecht.
+If you are invited for an interview, Bo, our virtual assistant, will contact you by SMS and email to schedule the interview.
+A reliability assessment is part of the procedure.
+An assessment can be part of the application process.
+You can find answers to frequently asked questions here: https://rabobank.jobs/en/faq/.
+We respect your privacy: https://www.rabobank.com/privacy/downloads.
+
+Frequently asked questions
+
+Is this role suitable if I have little work experience?
+
+Yes. This internship is intended for HBO Informatica students who want to develop their practical software engineering skills. Basic programming knowledge is expected, but previous professional experience with Java, OpenAPI or Playwright is not required.
+
+What will I learn and do?
+
+You will work on three technical assignments involving API-first development, API contract design and automated testing. You will contribute to DOCA and learn how software development practices support reliable banking applications.
+
+What guidance will I receive?
+
+You will receive guidance from colleagues within the development team. You can discuss technical challenges, ask questions and receive support while working on your assignments.
+
+Which skills or tools will I develop?
+
+You will develop practical skills in Java, OpenAPI, REST APIs, API contract design, Playwright, end-to-endtesting and CI/CD. You will also learn more about software architecture, application integration and software quality.
+
+Can I work hybrid?
+
+Yes. The department works in a hybrid environment, with a maximum of two office days per week. This arrangement is important because some educational institutions require more frequent on-site supervision.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/internship-software-engineering-payments-cards-at-rabobank-4504133035?trk=public_jobs_topcard-title,False,"Hi Clemens Schinkel,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your internship opening at Rabobank caught my attention because it focuses on API engineering, Java development, and test automation within the Cards department. In my recent role at Tata Consultancy Services, I migrated automation frameworks to Playwright and worked extensively with Java and backend workflows. I also used Gemini Code Assist to streamline test generation scripts.
+
+I would welcome the opportunity to apply these skills to the DOCA application and help maintain high software standards across your payment card services.
+
+Best regards,
+Shinoy",Shinoy_Rabobank_Internship_Software_Engineering_Payments_Cards.docx,Shinoy_Rabobank_Internship_Software_Engineering_Payments_Cards_Cover_Letter.docx
+78,ASIC Digital Design Engineer,"I am a QA Automation Engineer with over eight years of experience building scalable test frameworks and automated CI/CD pipelines. My background includes writing robust test code in Java and Python, validating software across multiple configurations, and using tools like Gemini Code Assist to streamline test generation. I am based in the Netherlands with a valid EU residence permit and can start right away.","• Built and maintained automated test environments and regression frameworks using modern build and integration tools to ensure high reliability.
+• Verified software across multiple configurations, compiler options, and target environments to catch integration issues early.
+• Analyzed test results, logs, and coverage reports to isolate failures and drive defects to resolution with development teams.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist to improve verification workflows.",Synopsys Inc,"We are
+
+Synopsys is the leader in engineering solutions from silicon to systems, enabling customers to rapidly innovate AI-powered products. We deliver industry-leading silicon design, IP, simulation and analysis solutions, and design services. We partner closely with our customers across a wide range of industries to maximize their R&D capability and productivity, powering innovation today that ignites the ingenuity of tomorrow.
+
+You Are
+
+You have spent years testing and verifying embedded software used in complex production systems, where missed corner cases can affect product quality, reliability, and security. You understand that embedded software verification requires a systematic strategy that demonstrates correct behavior across interfaces, operating modes, build variants, and target configurations—not simply the execution of individual tests. You are experienced in designing scalable test environments, automating verification activities, and applying modern build and test frameworks to embedded software.
+
+You are comfortable translating subsystem requirements and software architecture specifications into practical verification strategies and traceable test plans. You can isolate failures across software components, hardware interfaces, build environments, and test infrastructure, and you communicate findings clearly to developers and architects. You understand the challenges of verifying embedded software across multiple product configurations. At Synopsys, you will take the lead in verifying embedded security software that runs on embedded Security IP products, in particular on a programmable Root of Trust security subsystem. As part of an experienced team in Eindhoven, you help to protect devices across automotive, mobile, networking, and IoT applications.
+
+What You'll Be Doing
+
+Define and execute verification strategies for embedded software in complex security subsystems, including firmware, device drivers, hardware abstraction layers, libraries, and host-side software.
+Develop requirement-based test plans, test specifications, and traceability that cover functional behavior, interfaces, error handling, robustness, performance, and security-relevant scenarios.
+Guide a team of verification engineers to efficiently implement and execute the specified test plans.
+Build and maintain automated test environments using modern build, test, and continuous integration frameworks.
+Verify software across multiple configurations, including processor targets, compiler and build options, enabled features, hardware variants, and deployment environments.
+Create and maintain unit, component, integration, subsystem, regression, and hardware-software co-verification tests.
+Run tests in simulation, emulation, virtual-platform, FPGA, and target-hardware environments as appropriate.
+Analyze test results, logs, traces, and coverage data; distinguish software defects from hardware, configuration, build, and test-infrastructure issues.
+Work closely with software developers, hardware designers, system architects, and product teams to root-cause defects and drive them to resolution.
+Improve regression efficiency, reproducibility, reporting, and coverage through scripting, tooling, and test-framework development.
+Contribute to verification reviews, release readiness assessments, and continuous improvement of software quality processes.
+Use AI to optimize and implement efficient workflows.
+
+The Impact You Will Have
+
+Your verification strategies will identify critical product defects before release and increase confidence in embedded security products deployed in production systems.
+The scalable test environments you develop will enable consistent verification across multiple subsystem configurations and product variants.
+Your automation work will shorten regression cycles, improve reproducibility, and provide faster feedback to development teams.
+The test plans, traceability, and coverage measures you establish will define a clear and measurable quality bar for product releases.
+Your failure analysis and cross-functional collaboration will reduce debug time and improve the quality of both software and hardware-software interfaces.
+Your technical leadership will strengthen verification practices and help the Eindhoven team adopt effective modern build, test, and continuous integration approaches.
+
+What You'll Need
+
+Bachelor's or Master's degree in Computer Science, Software Engineering, Electrical Engineering, or a related field, with 8+ years of hands-on experience in embedded software testing or verification.
+Proven experience defining and executing verification strategies for embedded software, firmware, drivers, or complex software subsystems.
+Strong programming and scripting skills in languages such as C, C++, Python, or comparable languages used for embedded development and test automation.
+Practical knowledge of modern build systems, test frameworks, package or dependency management, and continuous integration pipelines.
+Experience effectively deploying AI tools to improve embedded software verification, test automation, and engineering workflows.
+Experience managing verification across multiple build variants, target platforms, feature configurations, and hardware or software environments.
+Experience with unit, integration, subsystem, regression, and system-level testing, including test automation and results analysis.
+Strong understanding of embedded systems, processor architectures, memory-mapped interfaces, device drivers, and hardware-software interaction.
+Experience with debugging tools, logs, traces, code coverage, static analysis, and defect-tracking workflows.
+Familiarity with simulation, emulation, virtual platforms, FPGA prototypes, or target-hardware test environments is an advantage.
+Knowledge of security software, cryptographic algorithms, secure boot, or embedded security is a strong plus.
+
+Who You Are
+
+You can analyze subsystem requirements and software architecture, identify verification risks, and propose a practical, coverage-driven verification strategy.
+You develop test code, automation, and verification infrastructure that are maintainable, reusable, and clear to other engineers.
+You approach failures methodically, narrowing problems across software, hardware, configuration, and infrastructure boundaries.
+You provide constructive technical feedback when requirements, test plans, or coverage need strengthening.
+You work effectively across disciplines and time zones, maintaining clear communication and alignment on verification goals.
+You stay current with embedded software verification practices, build and test frameworks, automation techniques, and security developments.
+You communicate findings clearly, with evidence, root-cause analysis, risk assessment, and a practical path to resolution.
+
+The Team You'll Be Part Of
+
+You will join the Security IP group in Eindhoven, a dedicated team advancing embedded security technologies that enable customers to build chips and systems with cutting-edge cryptographic solutions. The team brings together hardware, firmware, software, architecture, and verification expertise to deliver security IP used in advanced automotive, networking, mobile, and IoT applications. You will play a senior role in ensuring that embedded software operates correctly and consistently across complex subsystem configurations and integration environments. This is a global group that takes security and engineering quality seriously and builds products to the Synopsys standard for best-in-class quality.
+
+Rewards And Benefits
+
+We offer a comprehensive range of health, wellness, and financial benefits to cater to your needs. Our total rewards include both monetary and non-monetary offerings. Your recruiter will provide more details about the salary range and benefits during the hiring process.
+
+At Synopsys, we want talented people of every background to feel valued and supported to do their best work. Synopsys considers all applicants for employment without regard to race, color, religion, national origin, gender, sexual orientation, age, military veteran status, or disability. 
+Show more Show less",https://nl.linkedin.com/jobs/view/asic-digital-design-sr-staff-engineer-at-synopsys-inc-4495595898?trk=public_jobs_topcard-title,False,"Hi Synopsys Inc Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work verifying embedded security software on programmable Root of Trust subsystems closely aligns with my background in test automation and pipeline orchestration. I have spent years designing scalable test environments, tracking down issues across software and infrastructure boundaries, and using Gemini Code Assist to streamline script generation. Joining the Eindhoven team would allow me to apply these practices to complex security IP products.
+
+Best regards,
+Shinoy",Shinoy_Synopsys_Inc_ASIC_Digital_Design_Engineer.docx,Shinoy_Synopsys_Inc_ASIC_Digital_Design_Engineer_Cover_Letter.docx
+78,Test Engineer,"I am a QA Automation Engineer with over 8 years of experience testing software across banking, healthcare, and retail sectors. I work closely with engineering teams to translate requirements into clear test plans and reliable test coverage. My background includes building scalable automation frameworks in Java and TypeScript while using AI tools like Gemini Code Assist to streamline test script generation. I am comfortable collaborating with backend, frontend, and hardware teams to ensure release stability.","• Translated complex business requirements into clear test plans and structured automation scripts using Java Selenium and TypeScript WDIO.
+• Performed comprehensive exploratory testing and sanity runs on deployment builds to ensure rapid feedback cycles and high release stability.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist to improve overall testing efficiency.
+• Collaborated directly with cross-functional development teams to investigate issues, report findings, and improve existing software features.",PAYTER,"As Test Engineer, you will be the point of contact for developing and maintaining functionalities for payment terminals and our Payters portal. You’ll work in a diverse team of engineers, including a hardware engineer, embedded software engineers, backend and frontend engineers, and test engineers. Together, you make sure new features work as intended: you ask questions, investigate, test, uncover the true meaning of the requirements, and make quality visible.
+
+You read and understand requirements and translate them into clear test plans.
+You perform tests on both hardware and software, together with fellow engineers.
+You ask critical questions when things are unclear and observe with curiosity: what’s really happening, and why?
+You report findings, coordinate with your team, and help improve features.
+You support the maintenance of existing functionalities for both the payment terminals and the portal.
+
+
+What Makes This Role Unique
+
+Your work makes a real impact on products used daily by real people. You’ll work with both hardware and software, without needing to master everything upfront. Join a close-knit tech team where curiosity is welcomed and your growth is supported through hands-on learning and mentoring. With 12 extra leave days, you’ll also have the flexibility to balance work and life your way. This role offers the space and support to grow with confidence and take initiative.
+
+About Payter
+
+At Payter, we are innovators, pioneers, and leaders in the dynamic realm of unattended/self-service contactless and cashless payment technology in a wide range of markets such as Electrical Vehicle Charging, Transportation, Retail, Hospitality, Vending, Charity, Parking, and beyond. The adaptable Payter platform accommodates a diverse range of payment technologies (NFC, EMV, ApplePay, GooglePay, etc.), international banking processes, closed-loop payment and loyalty schemes and telemetry. Through continuous innovation and in-house development, we redefine how vendors connect with their customers, empowering them to boost revenue, enhance user experiences, and access real-time sales and performance data. We support a broad range of technologies, from Contact & Contactless EMV, Mifare, WiFi, 5G, Bluetooth, Touch Screens and more. Our state-of-the-art products have an extremely long service life, are of high quality, compliant with multiple international standards, boast great design, are user-friendly for all, multifunctional, and easy to integrate.
+
+Examples of successful collaboration include:
+
+⚡ EV Charging: Fastned, Shell, BP, Ionity, Alfen, EVBOX
+
+💙 Cashless Charity Donations: Hartstichting, WWF, Save the Children, Royal British Legion
+
+☕ Food & Drink Vending: Coca Cola, Lavazza, Starbucks, Jacobs Douwe Egberts, Costa, Heineken, Maas International, Franke, WMF, Wurlitzer, Selecta
+
+🏨 Hospitality & Public Locations: Compass Group, Sodexo, Albron, TU Delft, TU Eindhoven
+
+🎮 Gaming & Entertainment: Pinball, Slot Machines, Gaming Arcades, Efteling
+
+⛽ Petrol Stations & Services: Laundry, Car Wash, Kiosks, Toilets – Shell, BP, Exxon
+
+🎁 Special Products: Photo Booths, Dog Wash Station
+
+What do we offer?
+
+A competitive salary.
+25 vacation days + 12 additional “balance” well-being days.
+Travel expense reimbursement and an attractive pension scheme.
+Flexible hybrid working: 3 days WFO and 2 days WFH (NL).
+A shared lunch at the office.
+Plenty of room to learn and grow professionally.
+
+
+You have at least a bachelor’s level education in software (electrical engineering is a plus). You have at least 2 years of experience, for example, at a company that develops both hardware and software. You demonstrate that you:
+
+can lead or coordinate others when needed, such as assigning test cases or giving feedback;
+are flexible and can switch easily between different parts of the development process;
+can empathize with the perspectives of different types of engineers: hardware, embedded, and software;
+listen carefully to colleagues and stakeholders to understand what’s really needed;
+are willing to ask deeper questions and investigate issues with curiosity to find what’s going wrong or what can be improved.
+
+
+Additionally, you can assess what requirements really mean and read various programming or scripting languages, so you understand where the software or hardware needs to go. You enjoy working in a research and test-driven role where “testing” and “inquisitive” describe your working style perfectly.
+
+Got excited?
+
+After reading this JD, do you feel like getting to know us better and introducing yourself? Then click on the apply button! You'll hear from us as soon as possible! 
+Show more Show less",https://nl.linkedin.com/jobs/view/test-engineer-at-payter-4503991397?trk=public_jobs_topcard-title,False,"Hi Payter Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work building payment terminals and the Payters portal relies heavily on clear communication between hardware, embedded, and software engineers. Throughout my career testing systems like payment processing platforms and enterprise portals, I have focused on asking critical questions and turning requirements into reliable test plans. I also use tools like Gemini Code Assist to speed up test generation and help teams catch issues early.
+
+I appreciate how your team balances hardware and software testing while keeping a strong focus on real-world reliability. My background in building test frameworks and working alongside diverse engineering groups makes me well-prepared to contribute to your testing efforts.
+
+Best regards,
+Shinoy",Shinoy_PAYTER_Test_Engineer.docx,Shinoy_PAYTER_Test_Engineer_Cover_Letter.docx
+78,DevOps Fullstack Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and CI/CD pipelines using Java, Python, SQL, and AWS. I currently hold a valid EU residence permit and live in Amstelveen, allowing me to start immediately. My background includes close collaboration with development and SRE teams to maintain software quality and reliability.","• Implemented CI/CD pipelines and ran scheduled test builds via Jenkins while provisioning test environments using Terraform and AWS.
+• Executed complex SQL queries to validate massive datasets and ensure strict data integrity across backend workflows.
+• Migrated automation frameworks for end-to-end workflows within microservices architectures to boost execution efficiency.
+• Streamlined complex test generation and deployment scripts utilizing Gemini Code Assist.",Swisscom,"DevOps Engineer
+
+Location service Team (GAIA) is Swisscom’s central address data management and address validation system. Our main task is to provide the most accurate and precise data coming from Swiss Government and from Swiss Post. We are an international team of 5 people coming from France, Germany, Switzerland, Iran and Italy, all dedicated on providing the best address system via rest services and our UI interface. We prize out of the box thinking and challenge each other to improve and promote our system.
+
+About The Role
+
+Within GAIA team you will participate in the development and maintenance of the software, this includes testing and operations.
+
+What You Will Work On
+
+Your role will be to define, implement and test and/or operate our software GAIA location system. You will have to work closely with other IT teams as well as our customers to implement and enhance our system.
+
+Must-haves
+
+Knowledge of Java, Python and SQL
+Knowledge of Typescript and Angular is a plus
+AWS knowledge 
+Good communication skills in english
+Open to innovation and proactive
+Work in a multicultural environment and team
+Out of the box thinker
+
+Nice-to-haves
+
+Worked in Cloud Environment.
+Knowledge of bash scripting and Linux environment is a plus.
+Writing specification documentation.
+Business analysis is a plus
+Use of testing environment.
+Basic knowledge of GitLab CI/CD pipelines
+
+Want to know more about us?
+
+We are serving the Swiss market as Switzerland’s leading IT & Telecom company. Thus, we are actively driving digitalization and networking, and tapping new paths for our customers and our employees. Our values are spark passion, aim high and stand true.
+
+Since 2019, we have been building up the coolest DevOps Center with a wonderful office at the World Trade Center in the heart of Rotterdam. We are currently recruiting IT passionate professionals who are keen on developing high-quality software, have an agile mindset and appreciate the collaboration with motivated colleagues from all over the world.
+
+What's in it for you?
+
+Work environment
+
+Agile way of working, multi-cultural work environment promoting work-life balance
+Autonomy, flexibility, opportunity and growth
+Cool office space in the World Trade Center Rotterdam!
+Are you coming to the office by bike or car? You can park right here at the office
+Be a part of our events to build a stronger Swisscom community - for example, culture lunches, fun quizzes, game nights and a lot more!
+
+Allowances
+
+Full relocation support (Housing, settling in, etc.) for you and your family
+200 euros per month Telephone/internet allowance
+275 euros per month contribution to health insurance
+5 Paid training days and access to Swisscom learning platforms
+Travel allowance reimbursement
+500 euros home office allowance
+Gym subscription, Tax advice, and language course
+Salary range: 60,000 to 65,000 euros gross per year including holiday allowance
+
+Leaves policy
+
+Work from abroad possibility for one month per year
+Care, bereavement, maternity and paternity leaves
+25 days paid vacation days plus Dutch national holidays
+
+Contract terms
+
+To begin with you will receive a fixed term contract (one year), after 6 months of your employment with us, after a feedback meeting with the team, there is a possibility of extending the contract 
+The salary ranges mentioned in our Job Descriptions are base annual gross salaries including the 8% holiday allowance
+Show more Show less",https://nl.linkedin.com/jobs/view/devops-fullstack-engineer-at-swisscom-4460974746?trk=public_jobs_topcard-title,False,"Hi Swisscom Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your location service team working on the GAIA address management system caught my attention because it relies on the exact technical stack I use every day, including Java, Python, and SQL. I have spent years working with cloud environments like AWS and setting up CI/CD pipelines to ensure software reliability. I also have experience streamlining my workflow using Gemini Code Assist to generate scripts more efficiently.
+
+Working in a multicultural setup comes naturally to me, and I appreciate your focus on team collaboration and autonomy. I am ready to contribute to your address validation software and support your development goals.
+
+Best regards,
+Shinoy",Shinoy_Swisscom_DevOps_Fullstack_Engineer.docx,Shinoy_Swisscom_DevOps_Fullstack_Engineer_Cover_Letter.docx
+78,Senior Product Software Engineer DevSecOps,I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and CI/CD pipelines using AWS and Terraform. I have hands-on experience using Gemini Code Assist to streamline test generation and deployment scripts. I currently hold a valid EU residence permit in the Netherlands and am available to start immediately.,"• Architected automated CI/CD pipelines and provisioned infrastructure using AWS, Terraform, and Linux environments to support continuous delivery.
+• Migrated a Selenium-Java framework to Playwright TypeScript for microservices workflows, increasing execution efficiency by 20%.
+• Containerized test environments using Docker and configured infrastructure to maintain high availability across deployment builds.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist.",Wolters Kluwer,"About the Role:
+
+Take your platform engineering career to the next level as a Senior Product Software Engineer DevSecOps. You will play a key role in designing, developing, and troubleshooting the CICD, infrastructure and foundational agentic automation capabilities at the heart of our AI software factory. Your technical skills and innovative mindset will contribute to the continuous improvement of our products, making a significant impact on user experience and satisfaction.
+
+Responsibilities:
+
+Platform Engineering: design, develop, and maintain an infrastructure as code, CICD, IDP and agentic factory platform.
+Design Collaboration: Collaborate with cross-functional teams to define design specifications and details, taking into account diverse perspectives.
+Testing Strategies: Create comprehensive testing routines and procedures to ensure the reliability and accuracy of engineering platform capabilities.
+Observability Data: Provide capabilities to prepare and process observability data and collaborate with engineering teams to use the data to continuously improve the software factory and product features.
+
+
+Requirements :
+
+Platform Engineering: The ability to design, develop, and maintain infrastructure as code, capabilities used to build and deploy software in an agentic factory where AI is producing much of the code, applying principles and techniques of computer science, engineering, and mathematical analysis. This includes the capacity to understand engineering user and AI coding assistant requirements, create and test the platform capabilities, and resolve any engineering platform-related issues.
+Infrastructure as code and platform services feature development: The ability to design, write, test, and implement engineering platform and infrastructure automation. This includes understanding various programming languages as well as a deep understanding of cloud and networking services.
+Agentic engineering: The ability to use AI to drive the development, evolution and maintenance of engineering platform features, including spec driven development and multi-agent review and verification processes. Lead responsible AI initiatives and establish team best practices. Design and optimize AI agent workflows for team efficiency.
+Troubleshooting across multiple technical domains: investigate and resolve issues at the intersection of multiple software services interacting across networks, Kubernetes clusters, firewalls and load balancers, as well as issues that arise in the automation of CICD pipelines.
+Implementing software and data security: A strong understanding of network and software security as well as standard practices promoted by organizations like OWASP, and how to apply these practices to protect and monitor software services and data exposed to customers and the public
+Programming Interfaces, which constitute the set of protocols and tools used for building application software. This skill includes the capacity to create and maintain high-quality API documentation, implement API security practices, and understand API testing techniques. Additionally, having this ability means understanding how APIs enable interaction between different software systems, allowing them to communicate with each other.
+
+
+Our Interview Practices
+
+To maintain a fair and genuine hiring process, we kindly ask that all candidates participate in interviews without the assistance of AI tools or external prompts. Our interview process is designed to assess your individual skills, experiences, and communication style. We value authenticity and want to ensure we’re getting to know you—not a digital assistant. To help maintain this integrity, we ask to remove virtual backgrounds and include in-person interviews in our hiring process. Please note that use of AI-generated responses or third-party support during interviews will be grounds for disqualification from the recruitment process.
+
+Applicants may be required to appear onsite at a Wolters Kluwer office as part of the recruitment process.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-product-software-engineer-devsecops-platform-automation-at-wolters-kluwer-4502940906?trk=public_jobs_topcard-title,False,"Hi Wolters Kluwer Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on platform engineering, infrastructure as code, and agentic workflows aligns well with my background. In my recent roles, I have built and maintained CI/CD pipelines using AWS and Terraform, while also containerizing environments with Docker. I have experience using Gemini Code Assist to streamline test generation and deployment scripts, which connects with the work you are doing in your AI software factory.
+
+Best regards,
+Shinoy",Shinoy_Wolters_Kluwer_Senior_Product_Software_Engineer_DevSecOps.docx,Shinoy_Wolters_Kluwer_Senior_Product_Software_Engineer_DevSecOps_Cover_Letter.docx
+55,iPLM Data Quality Specialist,"I am a QA Automation Engineer with over 8 years of experience working with complex financial and technical data systems. I bring a strong background in data quality assurance, backend validation with Oracle SQL, and translating business requirements into structured technical testing strategies. I am comfortable collaborating across teams to coordinate data projects and improve system workflows. Currently holding a valid EU residence permit, I am ready to contribute to your digital initiatives in the Netherlands.","• Executed complex Oracle SQL queries to validate massive datasets and ensure strict data integrity across backend workflows.
+• Collaborated with cross-functional teams and product owners to translate business needs into technical testing strategies and process improvements.
+• Documented Standard Operating Procedures and managed defect tracking to align technical processes with business requirements.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist to improve delivery efficiency.",Unilever,"Earlier this year, Unilever announced an agreement to combine its Foods business with McCormick & Company, creating a scaled global flavour powerhouse. The proposed combination would bring together iconic Foods brands, including Hellmann’s and Knorr, with McCormick’s portfolio to create a global leader across spices, seasonings, condiments and complementary food categories, supported by strong retail and foodservice platforms. McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands. The transaction remains subject to regulatory approvals and other customary closing conditions, with completion estimated for mid-2027. 
+
+Join us as a iPLM Data Quality Specialist!
+
+Unilever function: Foods, R&D
+
+Location: Wageningen/HIVE (NL)
+
+Terms & Conditions: Full-time; Travel – No/limited
+
+Salary range: € 46.722 - € 68.200 gross per year, depending on experience and internal peer positioning.
+
+ABOUT FOODS R&D Digital And Data Team
+
+The Foods R&D, Digital and Data team covers diverse capabilities such as data management and data quality, data analytics, data science and data engineering, applications development and input to the design of core R&D PLM systems. The team drives digital transformation of Unilever Foods R&D, applying world class IT technologies. Here, you will continuously learn, problem solve and empower others.
+
+Our team Purpose “We unlock the potential of Foods R&D” 
+
+Job Purpose
+
+The role acts as the key interface between Foods Business Unit R&D teams, Digital R&D and IT. It drives Data quality and improvements to Foods-specific SAP PLM, Active Workspace and connected product-data systems supporting specifications, recipes, packaging, R&D input to artwork, production BOMs, ingredient data and Buy and Make processes. SAP PLM is in scope, but the role is not limited to SAP PLM.
+
+The role manages communication and co-ordination of digital and data projects from business needs through implementation and adoption. It translates Foods R&D needs into clear requirements, coordinates business and technical teams, and uses data analytics to prioritize opportunities and measure results. This is an R&D-facing project management role requiring practical business analysis and strong data analytics skills.
+
+Key Requirements
+
+Experience in Food Technology, Food Chemistry, computer science, data science or similar. 
+Experience: in data management for food products, expertise in PLM/AWS, packaging specification systems, BOM management, product master data tools or similar platforms. 
+Experience in data analytics and visualization will be a benefit. 
+Experience supporting projects across R&D and connected Supply Chain Master Data, Buy or Make processes. 
+Demonstrated interest or initial experience in Digital & Data projects, with motivation to develop further in this area. 
+Good analytical skills, including advanced Excel and Power BI. 
+Basic project management and business analysis skills. 
+
+Strongly Preferred
+
+Experience in a Foods BU R&D or Foods Global R&D role. 
+Experience contributing to Digital & Data initiatives in R&D or Supply Chain. 
+Basic understanding of data models, structured data and system interfaces. 
+Experience communicating effectively through digital channels. 
+Experience with agile project delivery. 
+
+Capabilities
+
+Fluent in English, with strong verbal and written communication skills. 
+Strong collaboration skills across teams, functions and locations. 
+Ability to work effectively in inclusive, multicultural and geographically dispersed teams. 
+Passion for continuous learning and enabling positive change. 
+Ability to communicate Digital & Data topics effectively to different audiences, including stakeholders, technical experts and the R&D community. 
+
+What's in it for you?
+
+Unilever is the place where you can be yourself and bring your purpose to life with the work that you do – creating a better business and a better world. We offer an exciting & dynamic work environment where you can make things happen. Furthermore, we offer some great reward and benefits!
+
+Attractive total remuneration package: excellent company pension and bonus
+Flexible cross-disciplinary career opportunities and a wealth of training opportunities & wellbeing resources whenever and wherever
+38 company-paid holidays to further ensure your work-life balance is maintained.
+Under the Hybrid Working principles, you will be expected to spend a minimum of 60% in the office or at customers, suppliers or partners to connect and collaborate. For the time you work from home, we will ensure you are well equipped. When you are at the office, you can enjoy our tasty canteen with prepped food and own products
+Informal culture and being the first one trying our new products 
+My Fitness Plan (deduction on your Fitness Subscription)
+Home working allowance
+Company laptop and mobile phone
+Green Mobility Policy
+
+DISCLAIMER 
+
+Equal Opportunity Employer: Unilever is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, gender expression, national origin, or any other basis protected by applicable law, and will not be discriminated against on the basis of disability.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/iplm-data-quality-specialist-at-unilever-4503369374?trk=public_jobs_topcard-title,False,"Hi Unilever Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on driving digital transformation and data quality across Foods R&D systems aligns well with my background in handling complex datasets, backend validation, and process improvements. Throughout my career, I have worked closely with cross-functional teams to translate business needs into technical solutions while maintaining high data integrity.
+
+I am particularly drawn to this role because it combines data management with project coordination across connected product systems. I bring practical experience in analyzing data workflows and collaborating with technical and business teams to support ongoing system updates. I would welcome the opportunity to apply my background in data validation and process optimization to support the Foods R&D Digital and Data team at Unilever.
+
+Best regards,
+Shinoy",Shinoy_Unilever_iPLM_Data_Quality_Specialist.docx,Shinoy_Unilever_iPLM_Data_Quality_Specialist_Cover_Letter.docx
+55,Technical Team Lead,"I am an automation engineer with over eight years of experience building frameworks and guiding cross-functional agile teams. My background includes managing testing processes, collaborating closely with developers, and deploying AI tools like Gemini Code Assist to improve delivery efficiency. I understand how to set standards for quality and help teams clear delivery bottlenecks without unnecessary friction.","• Led cross-functional coordination and hosted agile standups to translate business requirements into clear technical testing strategies.
+• Set testing and quality standards while migrating frameworks to improve overall execution efficiency and reduce defect leakage.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist within daily workflows.
+• Partnered with development and SRE teams prior to deployments to identify critical bottlenecks and maintain high system uptime.",Vivid Resourcing,"On behalf of a growing consumer brand, we’re looking for a Technical Team Lead to take charge of their development team and lead it through its next phase.
+
+This is a genuine leadership role. You’d be accountable for how the development team performs: the people, the output, and the engineering quality behind it. You’ll have a technology manager to align with, but the aim is someone who spots what needs attention, forms a view and follows through without needing to be chased.
+
+It’s a mix of people leadership, delivery management and real technical judgement. You don’t need to be the strongest coder in the room, but you do need to understand the decisions well enough to challenge them.
+
+Responsibilities
+Build a predictable, high-quality delivery rhythm and fix the structural causes of delays and rework
+Lead, coach and grow the team, including recruitment, feedback and performance management
+Act as a technical sparring partner for medior and senior developers
+Set standards for code review, testing, deployment and security, and reduce key-person dependencies
+Drive improvement in areas such as technical debt, uptime and the smart use of AI-assisted development
+Turn the technology roadmap into a clear plan for people, skills and ways of working
+
+Your Profile
+Substantial software development experience, ideally with prior lead or senior responsibility
+Skilled in Python or back-end software development
+Proven people and performance management skills
+Enough technical depth to challenge, decide and take accountability
+Experience in a larger or more mature engineering environment is a strong plus
+Independent judgement and a direct, constructive communication style
+
+The Offer
+A role with real ownership and a seat at the table in shaping how development works
+A team that’s ready to step up, with room to build it the right way
+A competitive salary up to €7k
+Chance to take responsibility over a high potential platform
+Flexible hybrid work
+
+Show more Show less",https://nl.linkedin.com/jobs/view/technical-lead-at-vivid-resourcing-4477679478?trk=public_jobs_topcard-title,True,,Shinoy_Vivid_Resourcing_Technical_Team_Lead.docx,
+45,Technical Support Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and managing CI/CD pipelines. While my background is in automation rather than IT support, I bring strong debugging skills, log analysis experience using Oracle SQL and Allure, and a solid understanding of integrations. I am currently based in Amstelveen with a valid EU residence permit.","• Investigated system issues and analyzed logs to identify critical bottlenecks, directly reducing defect leakage across global banking solutions.
+• Managed release deployments and scheduled automated regression test builds using Jenkins and AWS to maintain high availability.
+• Provisioned and configured underlying test environments using Terraform, Docker, and Linux environments to support continuous delivery.
+• Streamlined complex test generation and deployment scripts by utilizing AI tools like Gemini Code Assist.",WLG,"The interesting problems are the ones that only appear in production.
+
+A multinational defence service line in The Hague needs a support engineer for the software solutions its users depend on: diagnosing what has gone wrong, configuring what needs configuring, and telling the development side what they need to hear. On site, with a share of the immediate on-call rota.
+
+What You Would Be Doing
+
+Resolving technical issues across software, hardware and the integrations between them, and getting to the actual root cause
+Supporting the applications day to day - agreed maintenance, performance statistics, and the deployment activity around releases
+Contributing to solution architecture in your area: weighing alternatives on cost, performance and scalability, and documenting the decisions that matter
+Specifying cloud or on-premises components and interfaces so they can be designed in detail, in line with the wider architecture and its security requirements
+Helping elicit and document requirements for well-bounded subject areas, and keeping the baseline honest
+Planning and tracking development activity, keeping stakeholders aware of what is needed, and reporting progress
+Taking your turn on the immediate on-call rota for second-line response
+
+What you would bring
+
+Real diagnostic ability across software, hardware and integrations, with debugging and log analysis as habits
+Experience of a cloud platform, and working knowledge of APIs and basic integration techniques
+The organisation to run a support effort: tracking resolutions and talking to several teams until something is actually fixed
+A customer-facing background - technical support, service desk or similar - and ITIL training
+Welcome extras: software design, implementation and testing; the languages and patterns that go with it; agile delivery; on-site installation in a military environment
+
+Why this one is worth a look
+
+It sits between operations and engineering, so you see both, and it runs from a standing framework rather than a one-off project. 
+Show more Show less",https://nl.linkedin.com/jobs/view/technical-support-engineer-debugging-log-analysis-integrations-for-nato-with-security-clearance-at-wlg-4502949681?trk=public_jobs_topcard-title,False,"Hi WLG Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your opening for a technical support engineer caught my attention because it sits right between operations and engineering. While my professional background is rooted in test automation and QA engineering rather than traditional IT support, I have spent years troubleshooting complex software systems, analyzing logs, and working closely with SRE teams to resolve deployment issues. I have also used tools like Gemini Code Assist to streamline scripts and troubleshoot technical workflows.
+
+Best regards,
+Shinoy",Shinoy_WLG_Technical_Support_Engineer.docx,Shinoy_WLG_Technical_Support_Engineer_Cover_Letter.docx
+45,R&D Digital & Data Technologist,"I am a QA Automation Engineer with over eight years of experience working with financial clients, focusing on data quality assurance, system integration, and process optimization. I bring a strong background in requirements analysis, backend validation, and cross-functional team collaboration. Currently holding a valid EU residence permit in the Netherlands, I am available to start immediately.","• Executed complex Oracle SQL queries to validate massive datasets and ensure strict data integrity across backend workflows.
+• Translated business requirements into technical testing strategies through regular coordination with product owners and cross-functional teams.
+• Documented over 15 Standard Operating Procedures to improve team efficiency and maintain clear operational standards.
+• Streamlined test generation and deployment scripts using Gemini Code Assist to support efficient project delivery.",Unilever,"Earlier this year, Unilever announced an agreement to combine its Foods business with McCormick & Company, creating a scaled global flavour powerhouse. The proposed combination would bring together iconic Foods brands, including Hellmann’s and Knorr, with McCormick’s portfolio to create a global leader across spices, seasonings, condiments and complementary food categories, supported by strong retail and foodservice platforms. McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands. The transaction remains subject to regulatory approvals and other customary closing conditions, with completion estimated for mid-2027. 
+
+Join us as a R&D Digital & Data Technologist / iPLM Data Quality Specialist
+
+Unilever function: Foods / R&D
+
+Location: Wageningen/HIVE (NL)
+
+Salary range: € 50,246 - € 77,550 gross per year, depending on experience and internal peer positioning.
+
+ABOUT FOODS R&D Digital And Data Team
+
+The Foods R&D, Digital and Data team covers diverse capabilities such as data management and data quality, data analytics, data science and data engineering, applications development and input to the design of core R&D PLM systems. The team drives digital transformation of Unilever Foods R&D, applying world class IT technologies. Here, you will continuously learn, problem solve and empower others.
+
+Our team Purpose “We unlock the potential of Foods R&D” 
+
+Job Purpose
+
+The role acts as the key interface between Foods Business Unit R&D teams, Digital R&D and IT. It drives Data quality and improvements to Foods-specific SAP PLM, Active Workspace and connected product-data systems supporting specifications, recipes, packaging, R&D input to artwork, production BOMs, ingredient data and Buy and Make processes. SAP PLM is in scope, but the role is not limited to SAP PLM.
+
+The role manages communication and co-ordination of digital and data projects from business needs through implementation and adoption. It translates Foods R&D needs into clear requirements, coordinates business and technical teams, and uses data analytics to prioritize opportunities and measure results. This is an R&D-facing project management role requiring practical business analysis and strong data analytics skills.
+
+Key Requirements
+
+Experience in Food Technology, Food Chemistry, computer science, data science or similar. 
+Data management – maintains and secures an organization’s data systems to ensure high quality, compliance, and easy access for business decisions. 
+Data Quality: Monitor data integrity, clean messy datasets, and resolve system or data inconsistencies. 
+Governance and Security -Set policies, standards, and metadata tracking to keep data compliant and trustworthy. 
+Focus on the customer Managing diverse perspectives, varying priorities, and different ways of working while maintaining alignment and efficiency across the flow of data in Ingredient Specifications. 
+Analytical Mindset: Strong problem-solving skills and strict attention to detail for data auditing 
+Communication: Listen closely to team members and stakeholders to understand their actual goals and operational pain points before presenting data in a clear narrative (dashboards, Graphs). 
+Collaboration: Manage specification data quality across different spec types and Business Units. 
+Troubleshooting: Resolve data flow issues, handle system upgrades, and manage communication/training with end users of tools/data. 
+Ownership – Able to execute tasks independently take ownership. 
+Experience in data analytics and visualization will be a benefit. 
+Languages: Very good English (speaking and writing). 
+Experience supporting projects across R&D and connected Supply Chain Master Data, Buy or Make processes. 
+Demonstrated interest or initial experience in Digital & Data projects, with motivation to develop further in this area. 
+Basic project management and business analysis skills. 
+
+Strongly Preferred
+
+Experience in a Foods BU R&D or Foods Global R&D role. 
+Experience contributing to Digital & Data initiatives in R&D or Supply Chain. 
+Basic understanding of data models, structured data and system interfaces. 
+Experience communicating effectively through digital channels. 
+Experience with agile project delivery. 
+
+Capabilities
+
+Fluent in English, with strong verbal and written communication skills. 
+Strong collaboration skills across teams, functions and locations. 
+Ability to work effectively in inclusive, multicultural and geographically dispersed teams. 
+Passion for continuous learning and enabling positive change. 
+Ability to communicate Digital & Data topics effectively to different audiences, including stakeholders, technical experts and the R&D community. 
+
+What's in it for you?
+
+Unilever is the place where you can be yourself and bring your purpose to life with the work that you do – creating a better business and a better world. We offer an exciting & dynamic work environment where you can make things happen. Furthermore, we offer some great reward and benefits!
+
+Attractive total remuneration package: excellent company pension and bonus
+Flexible cross-disciplinary career opportunities and a wealth of training opportunities & wellbeing resources whenever and wherever
+38 company-paid holidays to further ensure your work-life balance is maintained.
+Under the Hybrid Working principles, you will be expected to spend a minimum of 60% in the office or at customers, suppliers or partners to connect and collaborate. For the time you work from home, we will ensure you are well equipped. When you are at the office, you can enjoy our tasty canteen with prepped food and own products
+Informal culture and being the first one trying our new products 
+My Fitness Plan (deduction on your Fitness Subscription)
+Home working allowance
+Company laptop and mobile phone
+Green Mobility Policy
+
+DISCLAIMER 
+
+Equal Opportunity Employer: Unilever is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, gender expression, national origin, or any other basis protected by applicable law, and will not be discriminated against on the basis of disability.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/r-d-digital-data-technologist-iplm-data-quality-specialist-at-unilever-4503363556?trk=public_jobs_topcard-title,False,"Hi Unilever Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your R&D Digital and Data team at Unilever focuses heavily on data management, data quality, and improving systems like SAP PLM. In my previous work with global financial clients, I have often focused on validating backend data integrity, managing system data, and translating business needs into clear technical processes. I am comfortable working with diverse teams and handling data consistency tasks.
+
+Working with tools like Gemini Code Assist has also helped me improve how I approach data and test generation workflows. I appreciate how your team acts as an interface between R&D and digital systems, and I am glad to offer my background in data validation and process improvement to support these goals.
+
+Best regards,
+Shinoy",Shinoy_Unilever_R_D_Digital___Data_Technologist.docx,Shinoy_Unilever_R_D_Digital___Data_Technologist_Cover_Letter.docx
