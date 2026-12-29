@@ -1,0 +1,759 @@
+Match Score,Target Role,Tailored Summary,Tailored Bullets,Company,Job Description,Apply Link,Easy Apply,Cover Letter,CV File,CL File
+92,QA Engineer Core Team,"I am a QA Automation Engineer with over 8 years of experience testing backend financial systems and building scalable test frameworks. I bring hands-on expertise in manual testing, API validation, and executing existing test suites alongside developers and support teams. Recently, I have also streamlined test generation workflows using tools like Gemini Code Assist. I am comfortable working in Linux environments and collaborating closely with distributed engineering groups.","• Owned the testing lifecycle for financial workflows, reviewing requirements, defining scenarios, and verifying solutions before release.
+• Ran automated test suites in Jenkins, analyzed results, and distinguished product defects from environment issues.
+• Tested edge-case scenarios and validated diagnostic capabilities to ensure troubleshooting tools were safe and reliable.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist during daily testing tasks.",Jobgether,"This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a QA Engineer – Core Team based in Netherlands.
+
+We are looking for a hands-on QA Engineer to take ownership of the quality of high-impact product improvements driven by customer and Support team needs. You will work closely with developers and Support engineers to test features that improve system visibility, diagnostics, and troubleshooting capabilities. With short development cycles, you will be involved from the earliest stages, combining thoughtful manual testing with existing automated test suites. You will investigate real-world issues, validate solutions, and ensure that new tools behave reliably under both normal and failure conditions. AI-assisted testing, particularly through Claude Code, will be an important part of your daily workflow. This is an opportunity to make a direct impact on product reliability and customer experience within a collaborative, internationally distributed team.
+
+Accountabilities
+
+Own the testing lifecycle for each feature, from reviewing requirements and defining test scenarios to execution and providing a clear quality assessment before release. 
+Perform manual testing in lab environments, reproducing real customer issues and verifying that new features address the problems reported by Support. 
+Run existing automated test suites, analyze results, and distinguish product defects from test failures or environment-related issues. 
+Test failure and edge-case scenarios, including service interruptions, full disks, and broken connections, to verify the accuracy and usefulness of health indicators, error messages, and logs. 
+Validate diagnostic capabilities to ensure they avoid false alarms, detect relevant issues, and provide clear guidance for next steps. 
+Verify that troubleshooting and mitigation tools are safe and reliable when executed on customer systems. 
+Perform regression, upgrade, and supported-version testing for scenarios affected by product changes. 
+Identify opportunities for additional test automation and collaborate with the team to implement appropriate coverage. 
+Use Claude Code to explore features, design test cases, and analyze logs and test results, while critically reviewing AI-generated outputs and taking responsibility for their accuracy. 
+Report defects with clear reproduction steps, supporting evidence, and initial analysis, then follow them through to resolution and verification. 
+Communicate testing progress, risks, and findings proactively with developers and Support engineers. 
+
+Requirements
+
+At least 2 years of QA experience testing backend or enterprise software products. 
+Strong manual testing and test design skills, with the ability to prioritize critical scenarios under tight delivery timelines. 
+Hands-on experience executing existing automated test suites and investigating test failures. 
+Practical experience using Claude Code or similar AI agents in testing or development workflows, including the ability to critically assess generated results. 
+Experience testing REST APIs and investigating technical issues through log analysis. 
+Comfortable working in Linux environments and using command-line tools. 
+Familiarity with Git and continuous integration (CI) pipelines. 
+Very good written and spoken English, with the ability to collaborate daily with Support and development teams. 
+Strong communication and teamwork skills, including openness to feedback, proactive risk identification, and knowledge sharing. 
+A customer-focused mindset, with the ability to assess whether a feature genuinely helps users resolve problems rather than simply meeting technical specifications. 
+
+Nice To Have
+
+Experience with Playwright or similar UI automation frameworks, as well as Jenkins. 
+Previous experience in technical support or in a product company working closely with Support teams. 
+Knowledge of networking or security concepts, including firewalls, network policies, and cloud networking. 
+Hands-on experience with Docker and Kubernetes. 
+Familiarity with observability practices, including monitoring, metrics, health checks, and log analysis. 
+Experience with fault-injection, upgrade, or performance testing. 
+
+Benefits
+
+Remote work: Fully remote offshore position. 
+International collaboration: Work closely with a team based in Israel. 
+Meaningful ownership: Take responsibility for quality across the full feature lifecycle, from requirements through release. 
+Direct customer impact: Help improve product reliability and make troubleshooting faster and more effective for customers and Support teams. 
+Modern tools and workflows: Use Claude Code and existing automation capabilities as part of your daily QA practice. 
+Short delivery cycles: See the results of your work quickly, with improvements typically delivered within days or a few weeks. 
+Cross-functional environment: Collaborate directly with developers and Support engineers, contributing to product quality and continuous improvement. 
+
+How Jobgether Works
+
+We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.
+
+We appreciate your interest and wish you the best!
+
+Why Apply Through Jobgether?
+
+Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/qa-engineer-core-team-at-jobgether-4505850153?trk=public_jobs_topcard-title,True,,Shinoy_Jobgether_QA_Engineer_Core_Team.docx,
+90,QA Automation Engineer,"I am a QA automation engineer with over 8 years of experience testing complex financial applications and banking systems. My background includes building robust test frameworks with Java and Playwright, validating backend Oracle SQL data, and working closely with Linux environments and Git. I also use Gemini Code Assist to streamline test script generation and handle fast-paced release cycles.","• Migrated and maintained automation frameworks using Selenium and Playwright TypeScript for critical financial workflows, boosting execution efficiency by 20%.
+• Executed complex Oracle SQL queries to validate massive backend datasets and ensure data integrity across credit risk and payment processing systems.
+• Ran automated regression test builds and managed test environments using Jenkins, Linux, and AWS to support continuous delivery cycles.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist to speed up testing workflows.",Jobgether,"This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a QA Automation Engineer based in Netherlands.
+
+As a QA Automation Engineer, you will play a key role in ensuring the quality, reliability, and performance of sophisticated financial technology solutions. You will join an expanding testing team working on complex applications and high-performance systems used in global financial markets. Your responsibilities will combine server-side and client-side testing, automated test development, and in-depth analysis of system logs and application behavior. You will investigate technical requirements, identify potential issues, and ensure comprehensive test coverage across different scenarios and configurations. Working in a fast-paced environment with rapid testing cycles, you will contribute directly to delivering robust, high-quality products. This is an opportunity to develop deep expertise in advanced trading technology while taking ownership of critical quality assurance processes.
+
+Accountabilities
+
+Analyze complex systems to identify missing requirements, potential gaps, and unexpected behaviors. 
+Thoroughly review technical specifications and documentation to identify edge cases, special conditions, and relevant testing scenarios. 
+Design, develop, and maintain automated tests to validate system processes and ensure consistent product quality. 
+Perform in-depth analysis of large system log files to verify processing accuracy and identify potential defects. 
+Conduct comprehensive testing of application interfaces and server-side functionalities. 
+Ensure full test coverage of configuration files, identifying problematic values, combinations, and potential system inconsistencies. 
+Investigate bugs, analyze root causes, and collaborate with relevant teams to support effective resolution. 
+Develop extensive knowledge of the application and become a technical reference point within the testing team. 
+Participate in fast-paced testing cycles to support continuous improvements and timely delivery of high-quality products. 
+
+Requirements
+
+At least 3 years of professional experience in server-side Quality Assurance and software testing. 
+Good knowledge of Linux/Unix environments, regular expressions, and version control systems such as SVN or Git. 
+Experience with scripting languages such as Bash or Python. 
+Strong analytical and problem-solving skills, with the ability to detect bugs, investigate complex issues, and identify root causes. 
+Ability to understand technical specifications, identify missing requirements, and translate them into effective testing scenarios. 
+Familiarity with automated testing methodologies and complex software applications. 
+A proactive, detail-oriented approach, combined with strong organizational skills and the ability to work effectively in a fast-paced environment. 
+
+The Following Qualifications Would Be Considered An Advantage
+
+Previous experience in the financial services industry, particularly Forex, equities, financial trading, or algorithmic trading. 
+Experience developing and executing automated tests across Unix and Windows environments. 
+Additional scripting experience with Python, Playwright, Bash, Perl, PHP, or equivalent technologies. 
+Familiarity with tools and technologies such as Jira, C++, and Jenkins. 
+A Bachelor's degree in Computer Science, Software Engineering, or a related field, or equivalent professional experience. 
+
+Benefits
+
+Opportunity to work on sophisticated, high-performance financial technology solutions. 
+Exposure to international financial markets, including Forex, Fixed Income, and Futures. 
+The chance to work with advanced, ultra-low-latency systems and complex software applications. 
+Opportunity to deepen technical expertise in automation testing, scripting, and server-side quality assurance. 
+A collaborative environment within a growing and dedicated testing team. 
+Involvement in fast-paced development and testing cycles, with a direct impact on product quality and reliability. 
+
+How Jobgether Works
+
+We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.
+
+We appreciate your interest and wish you the best!
+
+Why Apply Through Jobgether?
+
+Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/qa-automation-engineer-at-jobgether-4505838208?trk=public_jobs_topcard-title,True,,Shinoy_Jobgether_QA_Automation_Engineer.docx,
+78,Senior Test Engineer,"I am a QA Automation Engineer with over eight years of experience coordinating complex test strategies and building reliable testing frameworks for financial clients. I have hands-on experience managing release processes, collaborating with cross-functional teams, and applying tools like Gemini Code Assist to streamline test generation. I hold a valid EU residence permit and am ready to contribute to Scholt Energy's international ERP implementations.","• Coordinated test approaches and managed regression test execution across global banking systems, ensuring high release stability.
+• Created and maintained scalable test automation frameworks using Java Selenium and Playwright TypeScript for complex end-to-end workflows.
+• Partnered with product owners and business analysts to translate business requirements into clear technical testing strategies.
+• Streamlined test generation and deployment scripts using Gemini Code Assist to support efficient delivery cycles.",Scholt Energy,"Breng je IT-carrière in beweging! Wil jij een sleutelrol spelen in complexe, internationale ERP-implementaties binnen de energiemarkt?
+
+Als Senior Test Engineer bij Scholt Energy combineer je jouw testexpertise met een coördinerende rol en draag je direct bij aan de kwaliteit van onze bedrijfskritische systemen en processen.
+
+De komende jaren werken we aan de internationale implementatie van MECOMS365 binnen Nederland, België, Frankrijk, Duitsland en Oostenrijk. In 2027 ligt de focus voornamelijk op België en mogelijk Frankrijk. Jij speelt hierin een belangrijke rol door de verschillende testtrajecten te coördineren en de kwaliteit van onze systemen, integraties en bedrijfsprocessen inzichtelijk te maken.
+
+In deze functie ben je verantwoordelijk voor het bepalen van de testaanpak binnen de teststrategie, het coördineren van proces- en integratietesten, User Acceptance Testing (UAT), performance- en securitytesten. Je bewaakt de testvoortgang, testdekking en kwaliteitsrisico's en adviseert stakeholders over de gereedheid van releases. Waar nodig voer je ook zelf testen uit.
+
+Je werkt nauw samen met Product Owners, Business Analysts, Functional Application Specialists, Software Engineers, businessgebruikers en externe leveranciers. Dankzij jouw kennis van de energiemarkt en ERP-systemen doorgrond je complexe bedrijfsprocessen en weet je deze te vertalen naar een effectieve, risicogebaseerde testaanpak.
+
+Binnen Scholt Energy maken we gebruik van Model Based Testing. Het begrijpen, visualiseren en modelleren van bedrijfsprocessen vormt daarom een belangrijk onderdeel van jouw werkzaamheden. Daarnaast denk je actief mee over de toepassing van AI binnen het testproces en het verder verbeteren van onze testmethodieken.
+
+Je krijgt veel ruimte om zelfstandig richting te geven aan complexe testtrajecten, initiatief te nemen en jouw kennis te delen met collega's. Met jouw ervaring en coördinerende vaardigheden draag je direct bij aan succesvolle internationale ERP-implementaties en de verdere professionalisering van onze Testing-discipline.
+
+Dit Breng Jij Mee
+
+Hbo- of wo-werk- en denkniveau, bij voorkeur in Informatica, Bedrijfsinformatica, Technische Bedrijfskunde of een vergelijkbare richting.
+Minimaal vijf jaar relevante werkervaring binnen softwaretesten, testcoördinatie of testmanagement.
+Aantoonbare ervaring binnen de energiemarkt en kennis van de bijbehorende bedrijfsprocessen.
+Het coördineren van complexe testtrajecten.
+Ervaring met proces-, integratie- en end-to-end-testen en het begeleiden van User Acceptance Testing (UAT).
+Ervaring met het analyseren, visualiseren en modelleren van complexe bedrijfsprocessen.
+Kennis van of ervaring met Model Based Testing.
+Goede kennis van testmethodieken, zoals TMap, ISTQB en risicogebaseerd testen.
+Affiniteit met de toepassing van AI binnen softwaretesten en testontwerp.
+Ervaring met Azure DevOps Test Plans of vergelijkbare testmanagementtooling.
+Ervaring met Agile/Scrum en DevOps.
+Goede beheersing van de Engelse taal.
+
+Dit Zijn Nice-to-haves
+
+Ervaring met complexe ERP-systemen, waarbij kennis van MECOMS365 of Microsoft Dynamics 365 een pré is.
+Ervaring met ERP-implementaties, systeemmigraties of internationale uitroltrajecten is een sterke pré.
+Kennis van performance- en securitytesten en het coördineren van specialistische testactiviteiten is een sterke pré.
+
+Tijdens de selectieprocedure kan een pre-employment screening plaatsvinden. Of screening nodig is en welke onderdelen daarbij passen, wordt bepaald aan de hand van de verantwoordelijkheden en relevante risico’s van de functie. Als screening voor jou van toepassing is, informeren wij je vooraf over het doel en de onderdelen daarvan. De screening kan bijvoorbeeld bestaan uit controles van opgegeven gegevens en kwalificaties, een referentiecontrole en/of een Verklaring Omtrent Gedrag (VOG).
+
+Wat wij bieden
+
+Lees hoe wij onze waarde als werkgever bewaken en jou de tools bieden om je werk op de best mogelijke manier te doen.
+
+Onze voorwaarden
+
+Je komt terecht bij een ambitieuze en doelgerichte organisatie die zich richt op het leveren van klimaatneutrale energie voor bedrijven, waar een persoonlijke maar professionele cultuur en een sterke teamgeest centraal staan. Het bedrijf ondersteunt je groei, waardeert initiatief en biedt flexibiliteit, aantrekkelijke secundaire arbeidsvoorwaarden en volop mogelijkheden om jezelf te ontwikkelen terwijl je geniet van een positieve en boeiende werkomgeving.
+
+Duidelijke missie en cultuur: gericht op de energietransitie, met een open, professionele omgeving en een hoge medewerkerstevredenheid 
+Sterke nadruk op werkplezier: wekelijkse borrels, sportevenementen, teamactiviteiten en internationale bedrijfsuitjes 
+Groei- en ontwikkelingsmogelijkheden: neem verantwoordelijkheid voor je carrièrepad met volledige ondersteuning voor training en interne mobiliteit 
+Aantrekkelijke voorwaarden: solide arbeidsvoorwaardenpakket, flexibele werktijden, hybride werkstructuur en € 250 thuiskantoorvergoeding 
+
+Onze sollicitatieprocedure
+
+Ontdek hoe onze sollicitatieprocedure werkt.
+
+Ons sollicitatieproces 
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-test-engineer-at-scholt-energy-4505882204?trk=public_jobs_topcard-title,False,"Hi Scholt Energy Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work on the international implementation of MECOMS365 across several countries caught my attention, as I have extensive experience coordinating test strategies and managing quality for complex enterprise systems. Throughout my career, I have worked closely with cross-functional teams and product owners to align testing efforts with business goals, ensuring smooth releases across integrated architectures.
+
+I also appreciate your openness to applying AI within the testing process. In my recent work, I have used Gemini Code Assist to streamline test script generation and improve everyday efficiency, which aligns well with your goals for the testing discipline at Scholt Energy.
+
+Best regards,
+Shinoy",Shinoy_Scholt_Energy_Senior_Test_Engineer.docx,Shinoy_Scholt_Energy_Senior_Test_Engineer_Cover_Letter.docx
+78,Site Reliability Engineer,"I am a QA Automation Engineer with over eight years of experience building reliable test frameworks and managing cloud infrastructure using AWS and Terraform. My background includes writing scripts in Java and Python, working with Linux environments, and using Git for version control. I am comfortable collaborating with cross-functional teams to track issues in Jira and support smooth system deployments. Currently based in Amsterdam with a valid EU residence permit, I am ready to contribute to day-to-day operations tasks.","• Provisioned and maintained underlying test environments and infrastructure using Terraform, AWS, and Linux to support continuous integration workflows.
+• Managed defect tracking on Jira and maintained documentation to ensure alignment with operational standards and team requirements.
+• Wrote scripts in Java and Python while utilizing Git for version control and code collaboration across different engineering tasks.
+• Streamlined test generation and deployment scripts by incorporating AI tools like Gemini Code Assist into daily workflows.",Nebius,"About Nebius
+
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+
+Summary
+
+Location: Amsterdam
+
+Duration: 3-6 months
+
+Start date: January 2027
+
+Compensation: Paid
+
+Eligibility: Current University student (Computer Science or related field), Recent Graduate or Early Career specialist
+
+Work authorization: Permitted to work in the job’s location
+
+Why work at Nebius
+
+Nebius is leading a new era in cloud computing to serve the global AI economy. We create the tools and resources our customers need to solve real-world challenges and transform industries, without massive infrastructure costs or the need to build large in-house AI/ML teams. Our employees work at the cutting edge of AI cloud infrastructure alongside some of the most experienced and innovative leaders and engineers in the field.
+
+Your Responsibilities Will Include 
+
+Operation:
+assist in day-to-day SRE operations tasks
+Project work:
+execute tasks from the backlog
+together or instead: work on small and well-defined SRE project from backlog
+create tests for their changes/project (if applicable)
+write technical documentation about their work
+track and update Jira tasks according to their progress
+Learning and growth:
+actively study system fundamentals: Linux ( networking, cgroups, ebpf, etc.)
+learn internal tools, workflows and operational standards
+learn container and platform fundamentals: Kubernetes (core architecture and networking), Helm, Terraform
+learn configuration management and automation basics
+What We Expect You To Have
+
+demonstrate strong interest and foundational knowledge in cloud providers, operations, networking, hardware, and software
+programming experience in any of Python, Go, C++ or Java
+basic understanding of the Network (ethernet, ip, tcp/udp, routing fundamentals)
+familiarity with Git
+basic understanding of containers, Kubernetes and Gitops approach
+
+What We Offer
+
+Mentorship from experienced AI, ML, and cloud infrastructure professionals
+Hands-on experience with real customer workloads and production systems
+Opportunities for professional growth within Nebius
+Opportunity to be considered for a full-time role after the Early Talent Program
+
+We’re growing and expanding our products every day. If you’re up to the challenge and are excited about AI and ML as much as we are, join us!
+
+Benefits & Perks
+
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+
+What's It Like To Work At Nebius
+
+Fast moving - Bold thinking - Constant growth - Meaningful impact - Trust and real ownership - Opportunity to shape the future of AI
+
+Equal Opportunity Statement
+
+Nebius is an equal opportunity employer. We are committed to fostering an inclusive and diverse workplace and to providing equal employment opportunities in all aspects of employment. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), national origin, ancestry, age, disability, genetic information, marital status, veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable law.
+
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+
+If you need accommodations during the application process, please let us know. 
+Show more Show less",https://nl.linkedin.com/jobs/view/site-reliability-engineer-sre-early-talent-at-nebius-4462205979?trk=public_jobs_topcard-title,False,"Hi Nebius Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on building full-stack AI cloud infrastructure caught my attention, and my background working with AWS, Terraform, and Linux aligns well with your operational needs. In my recent roles, I have spent considerable time provisioning environments, managing tasks in Jira, and writing scripts in Java and Python to automate various workflows. I have also used tools like Gemini Code Assist to streamline deployment scripts, which fits with the technical environment you are building here.
+
+Best regards,
+Shinoy",Shinoy_Nebius_Site_Reliability_Engineer.docx,Shinoy_Nebius_Site_Reliability_Engineer_Cover_Letter.docx
+78,Systems Integration and Verification Engineer,"I am a QA automation engineer with over eight years of experience building scalable test frameworks and managing verification workflows for complex environments. My background includes developing test procedures, handling CI/CD pipelines, and utilizing tools like Selenium and Playwright to validate system behavior. I also streamline test generation and deployment scripts using Gemini Code Assist.","• Developed and maintained test procedures, specifications, and verification cases for end-to-end workflows across microservices architectures.
+• Integrated automated regression test builds using Jenkins and provisioned test environments with Terraform and AWS to maintain system availability.
+• Executed complex Oracle SQL queries to validate backend datasets and ensure data integrity across critical risk workflows.
+• Streamlined test generation and deployment scripts by deploying AI tools such as Gemini Code Assist to improve execution efficiency.",Eutelsat,"Connect with Eutelsat
+
+Be part of a new era in communications, transforming connectivity with Eutelsat – the world’s first GEO-LEO integrated global satellite operator.
+As a leader in satellite communications, we provide global connectivity solutions - connecting businesses, communities, and governments around the world. We can connect you at on land, at sea and in the air. We also deliver broadcast television channels and packages, transmitting vital news reports around the world.
+With Eutelsa You’ll Get To:
+Pioneer the future of Space Technology
+Bring connectivity to remote frontiers
+Collaborate with customer-centric experts
+Embrace cultural diversity in our global team
+In a dynamic industry where passion drives our teams to make a difference to become the most trusted partner for global satellite connectivity, you will elevate your skills in a stretching, rewarding, and meaningful environment. At Eutelsat, we’re united by inclusion and diversity, striving for gender balance and social responsibility, on Earth and in Space.
+
+Why Eutelsat?
+Commitment to Diversity & Inclusion: With colleagues from over 75 countries, we embrace our global DNA and are committed to creating an inclusive workplace. We are proud that one-third of our executive team and 60% of our board are represented by women.
+Ways of Working That Drive Us: As ""One Team,"" we work collaboratively towards shared goals, with customer-centricity, respect, and inclusivity as our guiding principles.
+Sustainability at Our Core: At Eutelsat, sustainability is more than just a word; it’s woven into our strategy. We’re dedicated to balancing social, environmental, and economic growth — both on Earth and in space.
+Work-Life Balance: We offer flexible schedules and hybrid work options to help you balance your personal and professional life. At Eutelsat, we are committed to supporting your well-being and ensuring you have the flexibility you need to succeed both at work and at home.
+
+Ready to grow with us? Apply today and help us build a more inclusive, sustainable future in the world of satellite technology
+Who You Are
+You are a Systems Integration, Verification and Validation (IVV) Engineer with a strong end-to-end systems perspective and a passion for demonstrating that complex systems perform as intended. You combine technical rigor, analytical thinking and hands-on problem solving to ensure that requirements are verifiable, testable and ultimately proven through objective evidence.
+You are comfortable working across architecture, requirements, software, network, ground, space, operations and service domains, collaborating with system engineers, architects, suppliers and programme teams to identify integration risks early and resolve issues before they impact delivery. You understand that successful verification and validation begins long before formal testing and requires traceability, disciplined engineering and a structured approach to evidence generation.
+You thrive in multidisciplinary environments, can navigate complex technical challenges, and are able to communicate test results, risks and recommendations clearly to both technical and non-technical stakeholders.
+
+What You'll Do
+As an IVV Engineer, you will contribute to the definition, planning, execution and reporting of integration, verification and validation activities across the system lifecycle, ensuring that the delivered solution satisfies stakeholder needs, system requirements and operational expectations.
+Verification & Validation Engineering
+Define and maintain verification and validation approaches, methods and success criteria for system, segment and subsystem requirements.
+Develop verification matrices, compliance records and traceability between stakeholder requirements, system requirements, test cases and verification evidence.
+Support the decomposition of requirements into measurable and verifiable acceptance criteria.
+Contribute to the preparation of integration, verification, validation and acceptance plans.
+Ensure objective evidence is collected, documented and maintained to support compliance and acceptance activities.
+Support audits, reviews and programme milestones by providing verification status, evidence and readiness assessments.
+System Integration & Test
+Plan and execute progressive integration activities across multiple system domains, suppliers and technical disciplines.
+Develop and maintain test procedures, test specifications, test cases and test reports.
+Support laboratory, field and operational test campaigns.
+Verify interfaces, data exchanges and end-to-end functional behaviour across integrated system elements.
+Contribute to test environment preparation, simulation activities, test tooling and automation frameworks.
+Support troubleshooting, defect investigation, root-cause analysis and corrective action implementation.
+Participate in factory, site, system and end-to-end acceptance activities.
+Technical Coordination
+Work closely with System Engineering and Architecture teams to ensure requirements are testable and architectures are verifiable.
+Coordinate with suppliers, partners and engineering teams to establish test readiness, test configurations and evidence expectations.
+Assess technical changes and identify impacts on integration, verification and validation activities.
+Monitor verification progress, identify gaps, risks and dependencies, and support mitigation actions.
+Contribute to technical reviews, design reviews, test readiness reviews and acceptance boards
+Continuous Improvement
+Support the development of reusable test assets, test automation capabilities and verification methodologies.
+Contribute to lessons learned, process improvements and engineering best practices.
+Promote a culture of evidence-based decision-making, quality and engineering discipline throughout the programme.
+
+What You'll Need
+Essential Qualifications & Experience
+Degree in Telecommunications, Systems Engineering, Electrical Engineering, Computer Science, Aerospace Engineering or a related technical discipline.
+Experience in Integration, Verification & Validation (IVV/IVVQ), System Integration & Test (SIT), System Engineering or a related engineering discipline.
+Experience developing and executing test plans, test procedures and verification activities for complex systems.
+Understanding of systems engineering lifecycles, requirements management and configuration management processes.
+Experience working in multidisciplinary engineering environments involving multiple suppliers and stakeholders.
+Strong analytical, troubleshooting and problem-solving skills.
+Excellent written and verbal communication skills.
+Technical Knowledge
+Experience in one or more of the following areas is desirable:
+Satellite communications and non-terrestrial networks.
+4G/LTE and 5G/3GPP systems.
+User terminals, gateways and ground segment systems.
+IP networking, transport networks and service platforms.
+RF systems and communications engineering.
+Cloud, virtualized and software-defined infrastructures.
+Test automation, scripting and data analysis tools.
+Laboratory and integration environment setup and operation.
+Key Competencies
+Strong systems thinking and end-to-end technical understanding.
+Ability to manage complexity across multiple engineering domains.
+Attention to detail and commitment to engineering quality.
+Collaborative approach with strong stakeholder engagement skills.
+Ability to make evidence-based recommendations and technical assessments.
+Structured and methodical approach to problem solving.
+Comfortable operating in dynamic, fast-paced and innovative programme environments.
+
+
+Where You’ll Work
+The position will be based within the SpaceRISE Common Segment Integrated Project Team at ESTEC in the Netherlands, working in an integrated environment with personnel originating from SES, Eutelsat and Hispasat and in close interaction with Grantor and ESA teams.
+Regular interaction with Consortium Members, Segments, Ground Control Centres, industrial partners and European institutional stakeholders will be required.
+
+Eutelsat treats the protection of personal data submitted to it seriously. By submitting this application, you agree to the collection and retention of your personal data by Eutelsat and acknowledge notice of, and understand the terms of Eutelsat’s Privacy Policy (as amended from time to time).
+Show more Show less",https://nl.linkedin.com/jobs/view/systems-integration-verification-and-validation-engineer-for-the-iris2-integrated-project-team-at-eutelsat-4488935827?trk=public_jobs_topcard-title,False,"Hi Eutelsat Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work on integrated satellite operations requires rigorous testing and structured validation across multiple domains. In my recent roles, I have focused on building scalable automation frameworks, handling test procedures, and verifying end-to-end system behaviour. I have also used tools like Gemini Code Assist to streamline test generation scripts.
+
+I appreciate Eutelsat's commitment to building a collaborative and sustainable technical environment.
+
+Best regards,
+Shinoy",Shinoy_Eutelsat_Systems_Integration_and_Verification_Engineer.docx,Shinoy_Eutelsat_Systems_Integration_and_Verification_Engineer_Cover_Letter.docx
+78,People Technology Application Engineer,"I am a software and automation engineer with over 8 years of experience building scalable applications, CI/CD pipelines, and API integrations. I have a strong background in Python, SQL, and modern test automation frameworks. Recently, I have also used tools like Gemini Code Assist to streamline test generation and deployment scripts.","• Designed and maintained API integrations and automated workflows connecting backend systems and databases using Python and Oracle SQL.
+• Built custom test automation frameworks from scratch using Java and TypeScript, improving execution efficiency by 20% across microservices.
+• Provisioned and managed cloud infrastructure and test environments utilizing Terraform, AWS, and Docker.
+• Streamlined complex script generation and workflow deployments utilizing Gemini Code Assist to speed up development cycles.",Adyen,"This is Adyen
+
+Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.
+
+For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.
+
+Join the People Tech Team at Adyen
+
+At Adyen, we believe people are our greatest asset and we want to ensure we deliver the best employee experience globally. People Technology is evolving rapidly from a traditional HRIS function into a high-leverage Product & Engineering Engine. As part of our Build HR Technology & Analytics team, we are looking for a People Technology Applications Engineer based out of our Amsterdam office.
+
+In this role, you will lead the application and integration engineering layer for our People organization. You will design, build, and maintain custom applications, API middleware, automated workflows, and system-to-system integrations across our Workday ecosystem and enterprise tools. You will think beyond individual SaaS platforms to establish scalable application architecture, low-code/custom code solutions, and seamless user experiences.
+
+What You'll Do
+
+Engineer application & integration solutions- Design, develop, and maintain custom applications, programmatic API integrations, webhooks, and middleware connecting Workday HCM with Greenhouse, Qualtrics, Docebo, Slack, and internal platforms.
+Extend platform capabilities- Build custom app extensions and tailored UI/UX workflows utilizing Workday Extend, Python frameworks, and modern low-code/no-code platforms.
+Automate operational friction- Follow our ""simplify first, then automate"" philosophy to eliminate point-to-point manual processes and technical debt. Research, prototype, and deploy automated workflows and custom AI agents (e.g., using Google Vertex AI / Gemini Enterprise). You are curious about emerging technologies (like generative AI and automated agents) and know when they genuinely add business value.
+Design for security, privacy, and governance- Embed strict access controls, data security, and compliance (GDPR) into all software architectures, ensuring responsible boundaries for handling employee data. You treat security, privacy, and system governance as fundamental engineering requirements.
+Set engineering standards & documentation- Establish clear software engineering practices, API specifications, and maintainable technical documentation so solutions can be easily supported and scaled. You move comfortably between technical architecture details and broad operational context.
+Partner across Product & Engineering- Collaborate closely with Core People Tech specialists, Data Engineers, Security, and HR functional leads to translate complex business needs into clean technical solutions. You start with the problem rather than forcing a specific technology, balancing speed with long-term code maintainability.
+
+What You Need
+
+Software Engineering Expertise- 5+ years of software development, application engineering, or integration engineering experience in an international environment.
+Programming & API Proficiency- Strong hands-on proficiency in Python (FastAPI/Flask), React, and web technology fundamentals (REST APIs, JSON, Webhooks, OAuth, SQL (Postgre)).
+Integration & Middleware Tech- Demonstrated experience with integration platforms (iPaaS), event-driven architectures, or middleware tools.
+HRIS & Ecosystem Knowledge- Hands-on experience or familiarity with enterprise SaaS platforms (Workday APIs, Workday Extend, Studio, or similar cloud ecosystems).
+Security-First Mindset- In-depth knowledge of application security, fine-grained access management, and privacy-by-design principles.
+Engineering Mindset & Collaboration- Excellent communication skills, strong problem-solving ability, and a drive to challenge requirements constructively to deliver scalable architectures.
+
+What Success Will Look Like
+
+Workday and our broader SaaS ecosystem are connected through reliable, maintainable API integrations rather than brittle point-to-point fixes.
+Repetitive manual tasks and system friction are systematically eliminated through clean Python automation and custom app extensions.
+Reusable application foundations, middleware, and documentation exist, allowing new People Tech features to be built faster.
+Security and privacy boundaries are seamlessly embedded into every deployed application and integration.
+
+Ready to Shape the Future of People Tech?
+
+If you enjoy building custom applications, engineering modern integrations, and defining the future of employee experience technology, we invite you to apply and help build our next-generation platform!
+
+Our Diversity, Equity and Inclusion commitments 
+
+Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.
+
+Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!
+
+What’s next?
+
+Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here. Don’t be afraid to let us know if you need more flexibility.
+
+This role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles. 
+Show more Show less",https://nl.linkedin.com/jobs/view/people-technology-application-engineer-at-adyen-4505587522?trk=public_jobs_topcard-title,False,"Hi Adyen Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I have spent over eight years building software solutions, writing Python and SQL, and connecting applications through APIs and middleware. I am comfortable working with cloud infrastructure and automating operational workflows to remove manual friction.
+
+Since your team focuses on building custom applications and automated tools within the People Tech space, I wanted to mention that I have also used Gemini Code Assist to streamline script generation and deployment tasks. I enjoy working across different technical stacks to build maintainable systems.
+
+Best regards,
+Shinoy",Shinoy_Adyen_People_Technology_Application_Engineer.docx,Shinoy_Adyen_People_Technology_Application_Engineer_Cover_Letter.docx
+75,Medior Test Engineer,"I am a QA Automation Engineer with over eight years of experience testing complex financial applications and system integrations. My background includes building scalable test frameworks, validating backend datastromen with SQL, and using tools like Postman for API testing. I also use Gemini Code Assist to streamline test generation, fitting right into your focus on practical AI applications.","• Tested complex system integrations, API endpoints, and database datastromen across microservices and enterprise workflows.
+• Executed manual and automated regression, functional, and end-to-end test scenarios using Selenium, Playwright, and Postman.
+• Validated backend data integrity for financial and risk workflows by writing and executing complex Oracle SQL queries.
+• Streamlined test script generation and deployment tasks by incorporating AI tools like Gemini Code Assist into the daily testing process.",Scholt Energy,"Breng je IT-carrière in beweging! Krijg jij energie van het doorgronden van complexe systemen, het analyseren van datastromen en het waarborgen van softwarekwaliteit?
+
+Als Medior Test Engineer bij Scholt Energy draag jij direct bij aan de betrouwbaarheid van onze bedrijfskritische applicaties. In deze functie houd je je bezig met het zelfstandig ontwerpen, uitvoeren en verbeteren van technische en functionele testen binnen ons applicatielandschap. Je werkt voornamelijk aan de implementatie van MECOMS365 in België, maar kunt daarnaast worden ingezet op andere IT-projecten binnen Scholt Energy.
+
+Met een sterke focus op systeemintegraties, interfaces, datastromen en technische processen onderzoek je of onze applicaties correct functioneren en naadloos samenwerken. Je vertaalt requirements, user stories en acceptatiecriteria naar gestructureerde testscenario's en voert systeem-, integratie-, regressie- en end-to-end-testen uit.
+
+Je maakt onderdeel uit van een multidisciplinair DevOps-team en werkt nauw samen met Test Engineers, Software Engineers, Business Analysts, Functional Application Specialists en Product Owners. Je analyseert testresultaten, onderzoekt technische afwijkingen en ondersteunt collega's bij het achterhalen van de oorzaak van defecten.
+
+Daarnaast denk je actief mee over het verbeteren van onze testmethodieken en de toepassing van AI binnen het testproces. Je onderzoekt mogelijkheden om testscenario's efficiënter op te stellen, testdata te genereren en testresultaten te analyseren. Ook draag je bij aan het identificeren van testscenario's die geschikt zijn voor automatisering.
+
+Binnen deze functie krijg je veel ruimte om zelfstandig aan technische vraagstukken te werken en verantwoordelijkheid te nemen voor jouw testactiviteiten. Met jouw analytische vermogen, technische kennis en kwaliteitsgerichte aanpak draag je bij aan succesvolle ERP-implementaties en een betrouwbaar, toekomstbestendig IT-landschap.
+
+Dit Breng Jij Mee
+
+Hbo- of wo-werk- en denkniveau, bij voorkeur in Informatica, Software Engineering, Bedrijfsinformatica of een vergelijkbare richting.
+Minimaal twee jaar relevante werkervaring als Test Engineer, Software Tester, Technical Tester of in een vergelijkbare functie.
+Ervaring met het zelfstandig opstellen en uitvoeren van technische en functionele testen.
+Ervaring met systeemintegratie-, regressie- en end-to-end-testen.
+Inzicht in systeemarchitectuur, interfaces, API's en datastromen.
+Kennis van of ervaring met API-testen, bijvoorbeeld met Postman of vergelijkbare tooling.
+Goede kennis van testmethodieken en gestructureerde testontwerptechnieken.
+Affiniteit met AI en de praktische toepassing hiervan binnen softwaretesten.
+Ervaring met Azure DevOps Test Plans of vergelijkbare testmanagementtooling.
+Ervaring met Agile/Scrum en DevOps.
+Affiniteit met Model Based Testing en testautomatisering.
+Goede beheersing van de Engelse taal.
+
+Dit Zijn Nice-to-haves
+
+Kennis van SQL en datavalidatie is een pré.
+Ervaring met ERP-systemen, zoals MECOMS365 of Microsoft Dynamics 365, is een pré.
+Ervaring binnen de energiemarkt is een pré.
+Een ISTQB- of TMap-certificering is een pré.
+
+Tijdens de selectieprocedure kan een pre-employment screening plaatsvinden. Of screening nodig is en welke onderdelen daarbij passen, wordt bepaald aan de hand van de verantwoordelijkheden en relevante risico’s van de functie. Als screening voor jou van toepassing is, informeren wij je vooraf over het doel en de onderdelen daarvan. De screening kan bijvoorbeeld bestaan uit controles van opgegeven gegevens en kwalificaties, een referentiecontrole en/of een Verklaring Omtrent Gedrag (VOG).
+
+Wat wij bieden
+
+Lees hoe wij onze waarde als werkgever bewaken en jou de tools bieden om je werk op de best mogelijke manier te doen.
+
+Onze voorwaarden
+
+Je komt terecht bij een ambitieuze en doelgerichte organisatie die zich richt op het leveren van klimaatneutrale energie voor bedrijven, waar een persoonlijke maar professionele cultuur en een sterke teamgeest centraal staan. Het bedrijf ondersteunt je groei, waardeert initiatief en biedt flexibiliteit, aantrekkelijke secundaire arbeidsvoorwaarden en volop mogelijkheden om jezelf te ontwikkelen terwijl je geniet van een positieve en boeiende werkomgeving.
+
+Duidelijke missie en cultuur: gericht op de energietransitie, met een open, professionele omgeving en een hoge medewerkerstevredenheid 
+Sterke nadruk op werkplezier: wekelijkse borrels, sportevenementen, teamactiviteiten en internationale bedrijfsuitjes 
+Groei- en ontwikkelingsmogelijkheden: neem verantwoordelijkheid voor je carrièrepad met volledige ondersteuning voor training en interne mobiliteit 
+Aantrekkelijke voorwaarden: solide arbeidsvoorwaardenpakket, flexibele werktijden, hybride werkstructuur en € 250 thuiskantoorvergoeding 
+
+Onze sollicitatieprocedure
+
+Ontdek hoe onze sollicitatieprocedure werkt.
+
+Ons sollicitatieproces 
+Show more Show less",https://nl.linkedin.com/jobs/view/medior-test-engineer-at-scholt-energy-4505866844?trk=public_jobs_topcard-title,False,"Hi Scholt Energy Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on implementing MECOMS365 and ensuring the reliability of system integrations aligns closely with my background in testing enterprise workflows. In my recent roles, I've spent a lot of time analyzing datastromen, writing SQL queries for backend data validation, and running API tests with Postman to make sure applications work together smoothly. I also use Gemini Code Assist to help generate test scenarios and speed up daily tasks, which fits well with your interest in applying AI to the test process.
+
+Best regards,
+Shinoy",Shinoy_Scholt_Energy_Medior_Test_Engineer.docx,Shinoy_Scholt_Energy_Medior_Test_Engineer_Cover_Letter.docx
+75,Platform Engineer - Gegevens en Berichten,"Platform Engineer with strong experience in Linux environments, infrastructure automation, and CI/CD pipelines. I bring solid hands-on skills in Terraform, Ansible, and GitOps workflows to help development teams build and run reliable digital services. Currently holding a valid EU residence permit, I am ready to contribute to core government infrastructure at Logius.","• Managed and maintained Linux platform environments, handling system tooling updates and version configurations to support core services.
+• Automated infrastructure provisioning and configuration management workflows utilizing Terraform, Ansible, and Git.
+• Implemented CI/CD pipelines and automated testing processes to help DevOps teams deploy updates safely and independently.
+• Monitored system performance using metrics and observability tools to catch issues early and prevent platform disruptions.",Logius,"Op deze pagina:
+
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+
+Dit ga je doen
+
+Bouw jij als ervaren Platform Engineer mee aan het fundament onder de digitale overheid?
+
+Hoe zorg je ervoor dat DevOps-teams snel nieuwe digitale diensten kunnen ontwikkelen, terwijl miljoenen mensen en bedrijven veilig zaken blijven doen met de overheid? Contact met de overheid verloopt steeds vaker digitaal, via services als DigiD en MijnOverheid. Daarvoor is een platform nodig dat stabiel, veilig en prettig in gebruik is.
+
+Om die ambitie kracht bij te zetten kom jij als ervaren Platform Engineer in beeld.
+
+Je werkt in Den Haag in STEAM, het system team van de Agile Release Train (ART) Gegevens en Berichten. Met ons platform nemen we ontwikkelteams zorgen over hosting, middleware en informatiebeveiliging uit handen, zodat zij zich op hun kerntaken kunnen richten. STEAM bestaat uit interne en externe collega's en werkt volgens SAFe, in sprints van twee weken. Je begint met een dagstart: wie heeft hulp nodig, en waar loop je zelf tegenaan? Daarna werk je bijvoorbeeld een tool bij of bespreek je met een solution architect en een DevOps-engineer hoe hun nieuwe applicatie goed op het platform landt. Ook infra-architecten, businessconsultants en leveranciers spreek je regelmatig.
+
+Je komt niet in een volledig gespreid bedje terecht: STEAM groeit nog toe naar een professioneel system team. Juist daarom is er ruimte voor jouw kennis en initiatief. We willen met GitOps full stack continuous delivery realiseren en op basis van metrics toewerken naar systemen die zichzelf herstellen. Je lost dus niet alleen incidenten op, maar helpt ze vooral te voorkomen. Waar kan een handmatige stap verdwijnen? Welke metric waarschuwt ons voordat een gebruiker iets merkt?
+
+We geven elkaar open feedback en zien die als een manier om te leren. En niet geheel onbelangrijk: op donderdagmiddag is er een goedbezochte borrel, waar je ook collega's van andere afdelingen ontmoet. Zin om ons te ondersteunen bij deze uitdaging? Reageer dan snel!
+
+Wat ga je als Platform Engineer doen?
+
+Platform beheren en doorontwikkelen: je houdt ons Linux-platform operationeel, werkt tooling bij en voert upgrades uit naar nieuwere versies van Red Hat Enterprise Linux (RHEL);
+Automatiseren: je automatiseert infrastructuur en configuratie met Terraform, Ansible en Git;
+GitOps en continuous delivery: je bouwt met CI/CD en geautomatiseerde tests mee aan een werkwijze waarmee DevOps-teams zelfstandig en veilig kunnen uitrollen;
+Observability: je maakt met metrics zichtbaar hoe systemen presteren en gebruikt die inzichten om verstoringen te voorkomen;
+Applicaties laten landen: je bespreekt wensen met klanten en maakt duidelijk wat nodig is om hun applicatie op het platform te laten draaien;
+Kwaliteit en vernieuwing: je test en reviewt werk van collega's en onderzoekt welke nieuwe technieken ons verder helpen;
+Incidenten en stand-by: je lost samen met je team incidenten op en draait mee in de 24/7-stand-bydiensten.
+
+Dit krijg je
+
+Schaal 11, Schaal 12 €4.132 - €7.094 (bruto) 
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd 
+Vaste dienst voorafgegaan door een jaarcontract 
+36 uur 
+Het salaris is gebaseerd op een werkweek van 36 uur. 
+
+Dit bieden we nog meer
+
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+
+Dit vragen wij
+
+Je bent een Platform Engineer die graag automatiseert, verder kijkt dan het eigen ticket en techniek helder uitlegt aan klanten en collega's. Daarnaast beschik je over:
+
+Hbo werk- en denkniveau, bij voorkeur aangetoond middels een relevant diploma;
+Minimaal 5 jaar ervaring met platform engineering in cloudomgevingen, of een aantoonbaar vergelijkbaar kennis- en ervaringsniveau;
+Ervaring met Terraform, Ansible en Git en aantoonbare ervaring met het toepassen van GitOps in de praktijk;
+Ervaring met Linux en ervaring met upgrades naar hogere RHEL-versies;
+Ervaring met geautomatiseerd testen en CI/CD-tools;
+Verder is het mooi meegenomen als je beschikt over kennis van één of meerdere zaken zoals security, IAM, encryptie en PKI.
+
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst en arbeidsbeperking voor wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+
+Hier kom je te werken
+
+Meer over Directie Productiehuis
+
+De directie Productiehuis zorgt voor het beheer en de doorontwikkeling van alle voorzieningen en de infrastructuur van Logius volgens de Scaled Agile Framework (SAFe)-methodiek. In het Productiehuis zijn zes agile release trains: Authenticatie en machtigen, Gegevens en berichten, Berichtenverkeer, Gegevensgebruik, Platform en connectiviteit en Toegangsvoorzieningen en wallet. Samen met de andere directies realiseren we het afgestemde portfolio. Samenwerking binnen Logius is daarom essentieel. Denk bijvoorbeeld aan samenwerking tussen architecten, platform engineers, tussen productmanagers en tussen inkoop en portfolio- en relatiemanagement. Zo creëren we samen een dienstverlening met maximale toegevoegde waarde.
+
+Over Logius (Ministerie van BZK)
+
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+
+Logius (Ministerie van BZK)
+
+Bijzonderheden
+
+Inschaling (schaal 10: €4.132 - €6.275 / schaal 11: €4.818 - €7.094) vindt plaats op basis van je opleiding, kennis en werkervaring;
+Een positief VOG is een vereiste voor deze vacature;
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou;
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+
+Over de functiegroep Expert Iv
+
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+
+Meer informatie op Functiegebouw Rijksoverheid 
+Show more Show less",https://nl.linkedin.com/jobs/view/de-rijksoverheid-zoekt-platform-engineer-gegevens-en-berichten-at-logius-4506823901?trk=public_jobs_topcard-title,False,"Hi Logius Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work on digital government services like DigiD and MijnOverheid relies on a solid infrastructure foundation, which matches my background in Linux administration and infrastructure automation. I have built CI/CD pipelines and used tools like Terraform, Ansible, and Git to manage environments and help teams ship updates securely. I like working closely with developers and architects to make sure applications land smoothly on the platform without friction.
+
+Best regards,
+Shinoy",Shinoy_Logius_Platform_Engineer___Gegevens_en_Berichten.docx,Shinoy_Logius_Platform_Engineer___Gegevens_en_Berichten_Cover_Letter.docx
+45,Senior Software Test Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and validating complex backend systems. I have a strong background in writing clear test suites, automating workflows, and collaborating closely with developers to find and fix issues. Recently, I have also used AI tools like Gemini Code Assist to streamline test generation. I hold a valid EU residence permit and am based nearby in Amstelveen.","• Created test automation frameworks from scratch using Java Selenium and BDD Cucumber, ensuring high test coverage for payment processing and financial systems.
+• Migrated legacy test frameworks to Playwright TypeScript, boosting execution efficiency and supporting microservices architectures.
+• Performed exploratory testing alongside automated smoke and regression test runs on deployment builds to ensure rapid feedback cycles.
+• Streamlined test generation scripts and deployment workflows utilizing AI tools like Gemini Code Assist.",Sioux Technologies,"As a Senior Software Test Engineer, you verify state-of-the-art application and control software for challenging high-tech projects.
+
+In this role, you support our customers with user-friendly, high-quality, and cost-efficient application software in the semiconductor, analytical, and medical equipment industry, within the Brainport region and beyond. Your software test expertise plays a vital role in bringing high-tech solutions to life, like operating equipment, image and data analysis, process management and providing insight into information.
+
+What excites you as a Senior Software Test Engineer?
+
+From our office in Eindhoven and sometimes at our clients' premises you like to keep yourself busy with:
+
+Writing clear, thorough tests based on the plan and requirements.
+Finding ways to automate tests for speed and efficiency.
+Performing both manual and automated testing, then write down what you find.
+Documenting issues in detail and team up with developers to fix them.
+Working with developers to figure out and solve any issues found.
+Understanding the software's architecture and the technologies behind it.
+
+Sounds good so far? We'd love to tell you more…
+
+Your future workplace
+
+This is what you bring to the table
+
+A bachelor's or master’s in Computer Science, Electrical Engineering, or a related field.
+2+ years of hands-on software development experience across different products or projects with solid skills in Python, C++, or C#.
+Understanding of software architecture and various development technologies.
+3+ years of expertise in software testing, from writing tests to finding and reporting bugs in complex systems that mix software, mechanics, and electronics.
+Recent experience with test automation tools and frameworks, especially BDD and Gherkin.
+You're ISTQB Advanced certified, or ready to level up from Foundation.
+Excellent problem-solving and analytical skills as well as strong communication and teamwork abilities.
+A passion for learning and taking ownership.
+
+This is what you can expect in return
+
+Flexible 32-40-hour working week, with room to work from home.
+A healthy work-life balance is very important to us. We have 28 holidays with an option to buy an additional 12 holidays.
+You will work with passionate colleagues who share your drive for technology and business success.
+By combining our expertise in software, electronics, mechanics, mechatronics, mathematics and assembly, we make the impossible possible for our customers and get to work on challenging high-tech projects.
+You get a lot of freedom and responsibility; after all, you know exactly what you are doing.
+Personal coaching and a training budget of €6000 per year, so that you can continue to develop yourself.
+We also find it important to have fun together. We organize a lot for our employees, from family festivals and sparkling Christmas parties to inspiring knowledge sessions for the high-tech community.
+Our Sioux office is located in a prime location in the heart of the Brainport region. At our main office you can enjoy lunch, sports, making music, and sharing your knowledge with colleagues in one of our Tech Labs.
+
+High Tech & High Fun
+
+We can tell you all about the typical Sioux culture and the high-tech challenging projects. About how you can develop yourself, like nowhere else. But we’d rather have you hear it from our own employees.
+
+Go to testimonials >
+
+If you want to know more about our challenging projects, please click here.
+
+Important note:
+
+This position requires access to controlled technology, as defined in the US Export Administration Regulations (15 C.F.R.
+
+730, et seq.). Qualified candidates must be legally authorized to access such controlled technology prior to beginning work. Business demands may require Sioux to proceed with candidates who are immediately eligible to access controlled technology.
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-software-test-engineer-at-sioux-technologies-4499268683?trk=public_jobs_topcard-title,False,"Hi Sioux Technologies Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on testing state-of-the-art application software for high-tech projects matches my background in building reliable test frameworks. In my recent work, I have spent years writing thorough tests, automating regression suites, and teaming up with developers to resolve issues efficiently. I have also used AI tools like Gemini Code Assist to speed up test generation, which helps keep development cycles moving smoothly.
+
+Best regards,
+Shinoy",Shinoy_Sioux_Technologies_Senior_Software_Test_Engineer.docx,Shinoy_Sioux_Technologies_Senior_Software_Test_Engineer_Cover_Letter.docx
+45,Test Automation Engineer,"I am a QA Automation Engineer with over eight years of experience building scalable test frameworks and CI/CD pipelines. My background includes working with Java, Python, and automated testing tools in financial environments. While my core expertise is in software and backend systems rather than hardware validation, I bring strong analytical skills and practical experience in setting up structured test processes.","• Set up and maintained automated test frameworks using Java and Python to validate software workflows and ensure release quality.
+• Converted system requirements and user stories into clear test plans and strategies in collaboration with product and development teams.
+• Built and maintained CI/CD pipelines with Jenkins and AWS to run scheduled regression builds and provide quick feedback on deployment builds.
+• Analyzed test results, tracked issues in JIRA, and worked with engineering teams to debug problems and improve overall test coverage.",Looper Engineering,"Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests tot de validatie van embedded systemen, samen met ontwikkelaars, system engineers en testcollega's.
+
+De functie
+Locatie: regio Eindhoven.
+Dienstverband: fulltime.
+Opleidingsniveau: hbo of wo.
+Salaris: marktconform, afhankelijk van ervaring.
+
+Wat ga je doen
+Opzetten, onderhouden en verbeteren van geautomatiseerde testframeworks met Python, C++ en CI/CD-tooling.
+Systeem- en software-eisen omzetten naar testplannen en teststrategieën die echt iets opleveren.
+Testresultaten analyseren, software debuggen en structurele verbeteringen aandragen.
+Samenwerken in multidisciplinaire teams waar kennisdelen de norm is.
+Afhankelijk van je ervaring: collega's coachen en code en testaanpakken reviewen.
+
+Wat vragen wij
+Een afgeronde hbo- of wo-opleiding in (Technische) Informatica, Embedded Systems, Software Engineering of een vergelijkbare richting.
+Ervaring met testautomatisering in een software- of embedded omgeving.
+Programmeerervaring in Python, C++ of C#.
+Een analytische, gestructureerde werkwijze met oog voor detail en kwaliteit.
+
+Wat bieden wij
+Uitdagende hightech projecten waarin jouw werk direct zichtbaar is in de kwaliteit van het eindproduct.
+Ruimte om te groeien in testarchitectuur, embedded validatie of een coachende rol.
+Een marktconform salaris met goede secundaire arbeidsvoorwaarden.
+Een omgeving waar vooruitgang in technologie én in mensen centraal staat.
+
+Interesse? Solliciteer direct bij Looper Engineering!
+Show more Show less",https://nl.linkedin.com/jobs/view/test-automation-engineer-at-looper-engineering-4506879405?trk=public_jobs_topcard-title,True,,Shinoy_Looper_Engineering_Test_Automation_Engineer.docx,
+45,Senior Application Engineer,"I am an IT professional with over 8 years of experience supporting enterprise applications, backend data workflows, and system integrations. My background includes working closely with business stakeholders, managing environments, and collaborating with external partners to resolve technical issues. I bring a hands-on approach to troubleshooting and system optimization within financial and technical domains.","• Managed backend data workflows and executed complex Oracle SQL queries to ensure data integrity across integrated systems.
+• Partnered with cross-functional stakeholders and process owners to translate business needs into technical solutions.
+• Provisioned and maintained test environments utilizing AWS, Terraform, and Docker to ensure high system availability.
+• Troubleshot technical issues and analyzed incident reports to identify root causes and improve overall system performance.",SerenIT Recruitment,"Ben jij een hands-on IT-professional die graag bedrijfsapplicaties optimaliseert, ERP-systemen met elkaar verbindt en ervoor zorgt dat IT-processen soepel verlopen? En vind je het leuk om daarnaast een klein team en externe partners te coördineren? Dan is dit een mooie volgende stap.
+
+Over de organisatie
+Voor een internationaal opererende technische organisatie zoeken we een Senior Application Engineer. De organisatie is actief in meerdere landen en heeft in totaal 12 locaties, verspreid over onder andere Nederland, Engeland, Hongarije en Italië.
+
+Binnen deze internationale omgeving spelen IT-applicaties een belangrijke rol in het ondersteunen en optimaliseren van de bedrijfsprocessen. Je komt terecht in een organisatie waar IT en business nauw samenwerken en waar ruimte is om verbeteringen te signaleren en daadwerkelijk door te voeren.
+
+Jouw rol
+Je bent zelf actief betrokken bij het beheren, analyseren, verbeteren en optimaliseren van de bedrijfsapplicaties. Daarbij is ervaring met ERP-systemen en de integratie met andere applicaties essentieel. Je zorgt ervoor dat systemen goed met elkaar samenwerken, gegevensstromen betrouwbaar verlopen en gebruikers op hun applicaties kunnen vertrouwen.
+Naast je inhoudelijke werkzaamheden coördineer je een klein team van applicatiespecialisten en werk je samen met externe IT-partners. Je rapporteert aan de verantwoordelijke IT-manager voor de regio.
+
+Wat ga je doen?
+Applicatiebeheer en optimalisatie: je beheert en optimaliseert bedrijfsapplicaties en zorgt ervoor dat deze aansluiten op de dagelijkse behoeften van de organisatie.
+ERP en systeemintegraties: je werkt aan ERP-gerelateerde vraagstukken en zorgt ervoor dat verschillende applicaties en systemen goed met elkaar communiceren.
+Troubleshooting: je analyseert incidenten, achterhaalt de onderliggende oorzaken en lost complexe functionele en technische problemen op.
+Datastromen en koppelingen: je houdt je bezig met integraties, interfaces, ETL-processen, databases en de betrouwbaarheid van gegevensuitwisseling.
+Samenwerking met de business: je schakelt met key users, proceseigenaren en andere stakeholders om knelpunten te identificeren en praktische oplossingen te realiseren.
+Rapportages en data: je ondersteunt verbeteringen op het gebied van rapportages, analytics en datakwaliteit, bijvoorbeeld met Power BI.
+Projecten en verbeteringen: je werkt mee aan applicatieverbeteringen, implementaties en wijzigingen binnen het internationale IT-landschap.
+Coördinatie: je stemt werkzaamheden af met een klein team van applicatiespecialisten en externe leveranciers en bewaakt de voortgang van verbeteringen en projecten.
+
+Wat breng je mee?
+Circa 5 jaar of meer relevante ervaring met het beheren, ondersteunen en optimaliseren van bedrijfsapplicaties.
+Aantoonbare ervaring met ERP-systemen, waarbij kennis van integraties en koppelingen met andere systemen een belangrijk onderdeel is.
+Een combinatie van functionele kennis en voldoende technische vaardigheden om applicatieproblemen zelfstandig te analyseren en op te lossen.
+Ervaring met systeemintegraties, interfaces, datastromen en bij voorkeur ETL-processen en databases.
+Het vermogen om bedrijfsprocessen te begrijpen en deze te vertalen naar concrete applicatieverbeteringen.
+Ervaring met het samenwerken met key users, interne IT-collega's en externe leveranciers.
+Een hands-on mentaliteit: je duikt graag zelf de techniek en de inhoud in en wacht niet af tot iemand anders het probleem oplost.
+Goede communicatieve vaardigheden en een goede beheersing van de Engelse taal, zowel mondeling als schriftelijk.
+
+Wat kun je verwachten?
+Een inhoudelijke IT-functie waarin je voornamelijk zelf aan applicaties, integraties en verbeteringen werkt.
+Een internationale werkomgeving met 12 locaties in verschillende Europese landen.
+Veel ruimte om problemen zelfstandig op te lossen en processen structureel te verbeteren.
+Een afwisselende rol waarin techniek, bedrijfsprocessen en samenwerking samenkomen.
+Een beperkte coördinerende verantwoordelijkheid, zonder dat je functie voornamelijk uit management en overleg bestaat.
+Mogelijkheden om je technische kennis en expertise verder te ontwikkelen.
+
+Wat zijn de arbeidsvoorwaarden?
+Bruto jaarsalaris tussen 60k en 80k per jaar;
+Vakantiegeld;
+Jaarbonus;
+Goed pensioen;
+Hybdride werken (2 tot 3 dagen op kantoor aanwezig);
+Veel ruimte voor persoonlijke ontwikkeling via cursussen en opleidingen;
+Jaarcontract met intentie vaste aanstelling daarna.
+
+Interesse?
+Reageer dan snel via jmulder@serenit.nl of bel voor meer informatie op 06-46335559!
+Show more Show less",https://nl.linkedin.com/jobs/view/applicatiebeheerder-at-serenit-recruitment-4506805773?trk=public_jobs_topcard-title,True,,Shinoy_SerenIT_Recruitment_Senior_Application_Engineer.docx,
