@@ -1,0 +1,1395 @@
+Match Score,Target Role,Tailored Summary,Tailored Bullets,Company,Job Description,Apply Link,Easy Apply,Cover Letter,CV File,CL File
+85,Test Engineer Cypher,"I am an experienced QA automation engineer with a strong background in financial systems and API testing. My expertise includes building test frameworks with Java Selenium and Playwright, alongside validating backend data workflows. I hold a valid EU residence permit, am based nearby, and am ready to start immediately.","• Translated business requirements and process designs into structured, risk-based test scenarios and test cases for complex workflows.
+• Validated functionality and integration across distributed architectures, APIs, and surrounding service layers.
+• Set up automated regression and integration test builds while using tools like Postman to verify API endpoints.
+• Streamlined test generation and deployment scripts by leveraging AI tooling such as Gemini Code Assist.",Nationale-Nederlanden,"Voor Cypher, het programma waarin we het pensioenlandschap vereenvoudigen en moderniseren, zoeken wij een ervaren Test Engineer. Binnen Cypher wordt de BPM-laag (Business Process Management) verplaatst van SAP FS-PM (WFM) naar OutSystems en worden processen opnieuw ingericht. Jij borgt samen met developers, BPM’ers, product owners en eindgebruikers dat nieuwe en gewijzigde processen aantoonbaar goed functioneren, goed te integreren zijn en met de gewenste kwaliteit live kunnen gaan.
+
+Als Test Engineer binnen Cypher neem je eigenaarschap voor de testaanpak binnen het team. Je brengt structuur aan in functionele, integratie-, API- en regressietesten en helpt testen verder naar voren te halen in het ontwikkelproces. Je kijkt verder dan alleen de eigen applicatie: juist de samenhang tussen SAP, OutSystems, API’s en omliggende ketens vraagt om analytisch vermogen, technische nieuwsgierigheid en heldere afstemming met andere teams.
+
+Dit betreft een freelance opdracht voor 36-40 uur per week.
+
+Wat je gaat doen 
+
+Als Test Engineer binnen Cypher ga je onder andere:
+
+Requirements, procesontwerpen en acceptatiecriteria vertalen naar concrete, risicogebaseerde testscenario’s en testcases
+De testaanpak binnen het Cypher-team opzetten, onderhouden en uitvoeren voor functionele, integratie-, API- en regressietesten
+Testen automatiseren met de binnen Cypher gebruikte tooling, waaronder Bruno voor API-testing en Tosca voor keten- en regressietesten
+Werking en samenhang van SAP FS-PM, OutSystems, API’s en omliggende systemen valideren
+Keten- en integratietesten voorbereiden en coördineren zodra wijzigingen team- of systeemgrenzen raken
+Bevindingen en testresultaten analyseren, transparant vastleggen en samen met developers en andere betrokkenen tot een oplossing brengen
+Shift-left testing versterken door vanaf refinement mee te denken over testbaarheid, acceptatiecriteria, risico’s en benodigde testdekking
+Bijdragen aan loosely coupled testing, zodat onderdelen zoveel mogelijk zelfstandig en met minder afhankelijkheid van volledige ketens getest kunnen worden
+Meebouwen aan de verdere professionalisering en automatisering van testen binnen Cypher, met Playwright als mogelijke toekomstige aanvulling op de testtooling
+
+Wat wij jou bieden
+
+Onze mensen zijn de drijvende kracht van de organisatie. Dat geldt niet alleen voor onze interne medewerkers, maar ook voor onze interim professionals. De specialistische kennis en ervaring die jij in huis hebt, is voor ons van grote waarde. Wij bieden jou:
+
+Marktconform uurtarief afhankelijk van jouw kennis en ervaring 
+Een opdracht voor 36-40 uur per week
+Hybride werken, deels vanuit huis en deels op kantoor in Rotterdam
+Internationale werkomgeving met veel kennisdeling
+
+Wat je meebrengt
+
+We zoeken een ervaren Test Engineer die kwaliteit als gezamenlijke teamverantwoordelijkheid ziet. Je kunt zelfstandig richting geven aan testen, werkt gemakkelijk samen met developers, analisten, product owners en businessstakeholders en schakelt effectief met andere teams wanneer afhankelijkheden daarom vragen. Jij beschikt over:
+
+Minimaal drie jaar ervaring als Test Engineer, op hbo-denk- en werkniveau, met aantoonbare theoretische en praktische kennis van softwaretesten
+Ervaring met functioneel testen, integratie-, regressie, API-testing en testautomatisering
+Ervaring met Bruno, Postman en/of Tosca. Ervaring met Playwright is een pré
+Ervaring met testen in een DevOps- of Scrumteam en met vroegtijdige betrokkenheid bij refinement en acceptatiecriteria
+Ervaring met één of meer van de volgende domeinen of technologieën: Pensioenen en pensioenproducten, SAP FS-PM of SAP ERP, OutSystems, WSO2 en API-integraties
+
+Met wie je werkt
+
+Je werkt binnen Cypher in een multidisciplinair DevOps-scrumteam met onder andere developers, BPM’ers, analisten en een product owner. De teams moderniseren processen voor adviseurs, werkgevers en werknemers en werken daarbij over de grenzen van SAP, OutSystems en integratieplatformen heen. Tijdens refinements en de PI-planning help jij risico’s, testbaarheid, afhankelijkheden en benodigde testdekking vroegtijdig zichtbaar te maken. Voor ketenbrede wijzigingen stem je actief af met testers en specialisten uit andere teams.
+
+Heb jij vragen?
+
+Heb je nog vragen over de vacature of de procedure? Stel je vraag aan Rowena Taal, Talent Acquisition Specialist, via rowena.taal@nn-group.com. 
+Show more Show less",https://nl.linkedin.com/jobs/view/test-engineer-cypher-%E2%80%93-sap-outsystems-freelance-at-nationale-nederlanden-4506589242?trk=public_jobs_topcard-title,False,"Hi Rowena,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your work on the Cypher program to modernize and simplify the pension landscape through OutSystems and SAP integration fits well with my background in financial systems testing. I have spent years working with complex banking and financial architectures, validating backend Oracle data, and ensuring that integrated services work together reliably before reaching production.
+
+I bring hands-on experience designing test automation frameworks, performing API validation using tools like Postman, and collaborating closely with developers and product owners during refinement sessions. I also use tools like Gemini Code Assist to streamline test generation and make my daily workflow more efficient. I would welcome the chance to contribute my background in shift-left testing and quality assurance to the Cypher team at Nationale-Nederlanden.
+
+Best regards,
+Shinoy",Shinoy_Nationale_Nederlanden_Test_Engineer_Cypher.docx,Shinoy_Nationale_Nederlanden_Test_Engineer_Cypher_Cover_Letter.docx
+85,Senior Automation QC Java,"I have over 8 years of experience building test automation frameworks from the ground up for financial and enterprise platforms. My background includes developing UI automation with Playwright and Selenium, alongside setting up CI/CD pipelines in AWS environments. I also use tools like Gemini Code Assist to streamline test generation and deployment scripts.","• Built and maintained end-to-end UI and backend test automation frameworks utilizing Java, Selenium, and Playwright to support complex microservices architectures.
+• Integrated automated regression test suites and scheduling into CI/CD pipelines using Jenkins and AWS to provide fast feedback on code changes.
+• Conducted backend validation and data integrity checks across relational databases using complex Oracle SQL queries.
+• Streamlined test generation and deployment scripts by leveraging AI tools like Gemini Code Assist to improve team efficiency.",Jobgether,"This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Senior Automation QC (Java) based in Netherlands.
+
+We are looking for an experienced Senior Automation QC Engineer to lead the development of a comprehensive test automation strategy for a modern, enterprise-grade SaaS platform. In this role, you will build an automation framework from the ground up, establishing quality standards and best practices across UI, API, and backend testing. You will play a key role in consolidating multiple client portals into a unified, scalable platform hosted on AWS. Working closely with PHP and Java developers, DevOps specialists, and distributed engineering teams, you will integrate automated testing into the development lifecycle and CI/CD pipelines. You will also help strengthen the team's QA capabilities, mentor engineers, and promote a proactive, automation-driven quality culture. This is an excellent opportunity to shape the testing architecture of a mission-critical B2B platform while having significant technical ownership and strategic influence.
+
+Accountabilities
+
+Own the architecture and implementation of the test automation framework, including tooling selection, design patterns, reporting mechanisms, and CI/CD integration. 
+Define and drive the overall testing strategy across UI, API, and backend layers, using Playwright, PHPUnit, and Pest. 
+Design, develop, and maintain automated test suites covering regression, smoke testing, integration scenarios, and critical user journeys. 
+Establish scalable automation practices using appropriate frameworks, including Page Object Model, data-driven testing, test isolation, and flaky test prevention. 
+Collaborate with PHP and Java development teams to integrate testing into everyday development workflows, promoting shift-left practices, test-first approaches, and automated pull request quality gates. 
+Integrate automated test execution into CI/CD pipelines using GitHub Actions, GitLab CI, or AWS CodePipeline to provide fast and reliable feedback on code changes. 
+Define, monitor, and report quality metrics, including test coverage, pass rates, flaky test rates, and regression cycle times. 
+Mentor QA engineers and developers, establish testing best practices, and foster a strong test automation culture across distributed teams. 
+Help scale QA capabilities by identifying and prioritizing automation opportunities that deliver the greatest value. 
+Investigate failing tests, environment issues, and quality-related incidents, collaborating with engineering and DevOps teams to identify and resolve root causes. 
+Work closely with stakeholders to align testing strategies, assess release readiness, and continuously improve quality processes. 
+Participate in Agile ceremonies, including daily stand-ups, sprint planning, retrospectives, and demonstrations. 
+
+Requirements
+
+8+ years of commercial experience in QA automation for web-based products, including previous experience in a senior, lead, or ownership capacity. 
+Proven experience designing and building test automation frameworks from scratch and defining testing strategies for complex applications. 
+Strong hands-on experience with end-to-end UI automation using Playwright (preferred) or Selenium. 
+Practical experience with API test automation and backend testing. 
+Working knowledge of PHPUnit and/or Pest for feature and integration testing in Laravel-based applications. 
+Strong programming skills in Java, with additional experience in TypeScript or JavaScript considered valuable. 
+Solid understanding of test automation architecture and design principles, including Page Object Model, data-driven testing, test isolation, and flaky test prevention. 
+Experience integrating automated testing into CI/CD pipelines, particularly GitHub Actions, GitLab CI, or AWS CodePipeline. 
+Familiarity with MySQL and/or PostgreSQL for test data preparation, validation, and cleanup. 
+Strong debugging, analytical, and root-cause investigation skills across frontend, backend, and API layers. 
+Experience establishing quality standards, defining best practices, and mentoring both QA engineers and software developers. 
+Familiarity with AI-assisted development and testing tools such as GitHub Copilot, Claude, or Cursor for test generation and maintenance. 
+Ability to work collaboratively within client-facing engineering teams and influence technical strategy alongside developers and other stakeholders. 
+Excellent English communication skills and the ability to collaborate effectively with geographically distributed teams, with significant working-hour overlap with US Mountain Time, particularly during the initial ramp-up period. 
+Experience working in Agile environments using Scrum and/or Kanban methodologies. 
+
+Nice To Have
+
+Experience with performance and load testing tools such as k6, JMeter, or Gatling. 
+Exposure to contract testing frameworks such as Pact or BDD tools such as Cucumber and Behat. 
+Previous experience with SaaS products, multi-tenant architectures, or large-scale B2B enterprise platforms. 
+Knowledge of RabbitMQ or other message brokers for testing event-driven architectures. 
+Familiarity with AWS services such as S3, CloudWatch, and SQS. 
+
+Benefits
+
+Flexible working arrangements, with remote, office-based, or hybrid options depending on location. 
+Competitive salary and comprehensive compensation package. 
+Personalized career development and professional growth opportunities. 
+Access to professional development resources, including mentorship programs, technical talks, training sessions, and centers of excellence. 
+Active technology communities encouraging collaboration and knowledge sharing. 
+Education and professional development reimbursement. 
+Anniversary gifts and recognition of professional milestones. 
+Corporate events, team-building activities, and opportunities to connect with colleagues. 
+Additional location-specific benefits. 
+A collaborative international working environment with opportunities to contribute to technically challenging projects. 
+
+How Jobgether Works
+
+We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.
+
+We appreciate your interest and wish you the best!
+
+Why Apply Through Jobgether?
+
+Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-automation-qc-java-at-jobgether-4506525955?trk=public_jobs_topcard-title,True,,Shinoy_Jobgether_Senior_Automation_QC_Java.docx,
+85,Software Dev Engineer Intern,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks, managing CI/CD pipelines, and writing clean code in Java and TypeScript. I have practical experience using AI tools like Gemini Code Assist to streamline test generation and deployment scripts. Having recently relocated to the Netherlands, I hold a valid EU residence permit and am ready to contribute to your software development team.","• Wrote and maintained clean automation code using Java and TypeScript within scalable microservices and payment processing architectures.
+• Built and maintained CI/CD pipelines using Jenkins, Terraform, and AWS to support continuous testing and deployment workflows.
+• Participated in code reviews, resolved defects, and worked with cross-functional teams to ensure high reliability and operational excellence.
+• Streamlined test generation and deployment scripts using Gemini Code Assist to improve overall development productivity.",Amazon,"Description
+
+Do you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide?
+
+At Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands.
+
+Our Software Development Engineer (SDE) interns use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDE interns solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years.
+
+At Amazon, we believe in ownership at every level. As an SDE intern, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers.
+
+We're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth.
+
+Amazon internships across all seasons are full-time positions, and interns should expect to work in office, Monday-Friday, up to 40 hours per week typically between 8am-5pm. Specific team norms around working hours will be communicated by your manager. Interns should not have conflicts such as classes or other employment during the Amazon work-day. Applicants should have a minimum of one quarter/semester/trimester remaining in their studies after their internship concludes.
+
+Key job responsibilities
+
+Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward.
+
+Break down complex, ambiguous problems into well-defined, solvable components before implementation.
+
+Contribute to the design and development of scalable, reliable services, with distributed-systems scope varying by team.
+
+Participate in code reviews as a core engineering practice, providing constructive feedback and validating correctness.
+
+Contribute to clear and accurate technical documentation.
+
+Use GenAI and AI-powered tools to enhance development productivity, and critically validate, verify, and integrate AI-generated code, exercising sound judgement about when to trust AI output.
+
+Write clean, maintainable code following best practices and design patterns.
+
+Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties.
+
+Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues.
+
+A day in the life
+
+As an intern, you will be matched to a manager and a mentor and will have the opportunity to influence the evolution of Amazon technology and lead critical projects early in your career.
+
+In addition to working on an impactful project, you will have the opportunity to engage with Amazonians for both personal and professional development, expand your network, and participate in activities with other interns throughout your internship. No matter the location of your internship, we give you the tools to own your project and learn in a real-world setting.
+
+About The Team
+
+Intern Community:
+
+As an Amazon Intern, you'll be part of a vibrant, supportive community that empowers your growth and development. You'll collaborate with interns from around the world, networking and participating in social events to broaden your perspectives. You can also join specialized groups focused on areas like sustainability to explore your diverse interests.
+
+Support
+
+The internship program provides a robust support system, including weekly intern office hours, dedicated IT and HR support, and a program team committed to your success. This ensures you have the guidance and assistance needed to thrive.
+
+Learning Sessions
+
+Exclusive learning sessions will further enhance your skills, granting you access to Amazon's cutting-edge learning platforms and the expertise of industry leaders. These structured development opportunities will prepare you for the next step in your career.
+
+Opportunities
+
+Upon successful completion of the internship, you may be considered for a graduate role or a second internship, allowing you to continue your journey with Amazon. Additionally, you'll enjoy a competitive monthly salary, relocation support, and access to a range of employee benefits.
+
+Basic Qualifications
+
+Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields
+Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
+Knowledge of computer science fundamentals such as object-oriented design, operating systems, algorithms, data structures, and complexity analysis
+
+Preferred Qualifications
+
+Experience from previous technical internship(s) or demonstrated project experience
+Experience with Cloud platforms (preferably AWS), database systems (SQL and NoSQL), AI tools for development productivity, contributing to open-source projects, and/or version control systems
+Experience using AI-assisted development tools in academic or professional settings
+Demonstrated ownership and initiative in seeing work through from design to operation
+Excellent written and verbal communication skills
+Demonstrated ability to learn and adapt to new technologies quickly
+Strong problem decomposition, problem-solving, and analytical skills
+
+Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy_page) to know more about how we collect, use and transfer the personal data of our candidates.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+
+Company - Amazon EU SARL (Netherlands Branch) - I49
+
+Job ID: A10568017 
+Show more Show less",https://nl.linkedin.com/jobs/view/2027-software-dev-engineer-intern-netherlands-at-amazon-4476796429?trk=public_jobs_topcard-title,False,"Hi Amazon Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on building scalable services and owning the full software development lifecycle matches my background in automation and cloud infrastructure. In my recent work, I have focused on writing clean code, designing reliable test frameworks in Java and TypeScript, and setting up automated pipelines with AWS and Terraform. I also use tools like Gemini Code Assist to help streamline script generation and improve everyday development tasks.
+
+I am eager to bring this background to your internship program and help your team deliver reliable products for millions of customers.
+
+Best regards,
+Shinoy",Shinoy_Amazon_Software_Dev_Engineer_Intern.docx,Shinoy_Amazon_Software_Dev_Engineer_Intern_Cover_Letter.docx
+85,Software Engineer,"Software engineer with over 8 years of experience building and maintaining coding projects across various tech stacks. Comfortable working in the terminal and with Git, I focus on clean code and sound engineering trade-offs. I also bring hands-on experience using AI coding assistants like Gemini Code Assist to streamline script generation and development.","• Built and maintained scalable automation frameworks and software projects utilizing Java, Python, and TypeScript.
+• Utilized Git and terminal environments to manage source code, run builds, and deploy updates efficiently.
+• Streamlined code generation and deployment scripts by working with AI coding assistants like Gemini Code Assist.
+• Applied sound engineering trade-offs and quality standards while developing software projects and pipelines.",Alignerr,"Software Engineer: Build Your Own Project with AI
+
+Bring a real coding project you care about and keep developing it with an AI coding assistant. We cover the token costs, and the project and all code remain entirely yours.
+
+What You'll Do
+
+Share a GitHub repository for a project you own and are actively working on
+Continue building it in your own development environment using an AI coding assistant in your terminal
+While you code, you'll occasionally be asked to choose the best of the responses the AI gives you
+We keep those preference answers; you keep everything you build
+
+What We're Looking For
+
+Hands-on software engineering experience in any language or stack
+A substantial project of your own on GitHub — not a tutorial, template, or to-do app
+Comfort working in the terminal and with Git
+Clear judgment about code quality, correctness, and sound engineering trade-offs
+
+Why Join Us
+
+Work on a real project you genuinely care about — no throwaway synthetic tasks
+Contribute to cutting-edge AI development alongside leading research labs
+Fully remote and flexible — work when and where it suits you
+Freelance autonomy with the structure of meaningful, task-based work
+Potential for ongoing work and contract extension as new projects launch
+Show more Show less",https://nl.linkedin.com/jobs/view/software-engineer-project-creation-at-alignerr-4507337539?trk=public_jobs_topcard-title,False,"Hi Alignerr Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I am drawn to your project creation project because it allows me to bring a real coding project and keep developing it using an AI coding assistant in the terminal. With my background in software engineering, I am comfortable working with Git and managing codebases while evaluating AI responses for quality and correctness.
+
+I regularly use AI tools like Gemini Code Assist to help streamline my script generation and workflow tasks, which fits well with your work. I appreciate the focus on building real projects rather than throwaway tasks.
+
+Best regards,
+Shinoy",Shinoy_Alignerr_Software_Engineer.docx,Shinoy_Alignerr_Software_Engineer_Cover_Letter.docx
+78,Test Engineer,"QA Automation Engineer with over 8 years of experience building scalable test frameworks using Playwright and Java Selenium. I work closely with agile teams to improve test processes, validate backend data, and set up continuous integration pipelines. I also use tools like Gemini Code Assist to streamline test generation and help teams deliver reliable software to production.","• Migrated a Selenium-Java framework to Playwright TypeScript for credit limit and rating analysis end-to-end workflows, boosting execution efficiency by 20%.
+• Wrote, maintained, and executed test automation scripts within an agile environment to support rapid release cycles and ensure high software quality.
+• Collaborated closely with developers, product owners, and SRE teams to translate business requirements into practical testing strategies and reduce defect leakage.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist.",Good Company,"Over de functie
+
+Als Test Engineer werk je bij klanten in agile teams met een DevOps-mindset. Je schrijft, past aan en onderhoudt testscripts en je zet testautomatisering op of verbetert die. Zo help je teams om software sneller en met betere kwaliteit in productie te krijgen.
+
+Je denkt mee over de testaanpak en de strategie, adviseert over risico’s en verbeteringen, en brengt structuur in het testproces. Je werkt nauw samen met developers, product owners en andere testers. Bij kleinere projecten pak je veel zelf op, bij grotere trajecten werk je samen met collega’s in verschillende rollen.
+
+Je volgt de ontwikkelingen in het vakgebied op de voet. Nieuwe tools en technieken probeer je uit en pas je toe, en wat je leert deel je met je collega’s. Je werkt afwisselend bij de klant, thuis en op kantoor.
+
+Jouw kwaliteiten
+
+Je bent nieuwsgierig, leergierig en houdt van samenwerken. Je communiceert makkelijk met verschillende mensen in het team en vindt het leuk om structuur aan te brengen en kwaliteit zichtbaar te maken.
+
+Wat je meebrengt;
+
+Afgeronde HBO- of WO-opleiding
+3 tot 4 jaar ervaring met testautomatisering in een agile omgeving
+Ervaring met tools als Cypress, Playwright, Robot Framework en/of Postman
+Een nieuwsgierige houding en interesse in nieuwe ontwikkelingen
+Teamgericht, met goede communicatieve vaardigheden
+Pré; kennis van Java, C# of Python
+
+De voordelen
+
+Goed werk verdient een goed pakket. Wat je krijgt;
+
+Een vast contract met een salaris tot €3.500 bruto per maand plus 70% van je omzet
+Onbeperkt vakantiedagen; je neemt vrij wanneer jij dat wilt
+Keuze uit een leaseauto of een persoonlijk mobiliteitsbudget
+Thuiswerkbudget
+Flexibiliteit in hoe en waar je werkt
+Geen offertes, acquisitie of administratie; dat wordt allemaal voor je geregeld
+Toegang tot een eigen academy met trainingen, workshops en certificeringen
+Doorgroeimogelijkheden in rol, project of specialisme
+Mogelijkheid om 32 tot 40 uur per week te werken
+
+Je maakt deel uit van een community van testers waarin je van elkaar leert. Met kennissessies, uitjes en borrels voel je je snel thuis in het team.
+
+Leer de organisatie kennen
+
+Software moet steeds sneller naar productie, zonder dat de kwaliteit eronder lijdt. Deze organisatie is gespecialiseerd in het testen, beheren en analyseren van software. Ze helpt klanten om met slimme testautomatisering sneller en met meer vertrouwen op te leveren.
+
+Je werkt in een vast, klein team in je eigen regio, met veel persoonlijke aandacht. Daarachter staat een netwerk van honderden testprofessionals met wie je kennis deelt en spart. Werkplezier is belangrijk; er zijn kennissessies, borrels, teamuitjes en informele lunchwandelingen.
+
+De organisatie werkt met een bijzonder model; je hebt de vrijheid en verdiensten van een zelfstandige, maar wel met een vast contract. Offertes, acquisitie en administratie worden voor je geregeld, zodat je je helemaal op je vak kunt richten.
+
+Show more Show less",https://nl.linkedin.com/jobs/view/test-engineer-at-good-company-4507384288?trk=public_jobs_topcard-title,False,"Hi Good Company Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I have spent over eight years working as a QA engineer in agile teams, helping them ship better software through structured test automation and collaboration. Your focus on building reliable testing processes while giving people the freedom to choose how they work really caught my attention. In my recent work at TCS, I built automation frameworks with Playwright and Java, worked closely with product owners and developers on release strategies, and used Gemini Code Assist to speed up test generation.
+
+I am comfortable working across different setups, whether that means writing test scripts independently or coordinating with a larger team of testers. I want to bring this background in test automation and my experience with tools like Playwright to help your clients release software smoothly.
+
+Best regards,
+Shinoy",Shinoy_Good_Company_Test_Engineer.docx,Shinoy_Good_Company_Test_Engineer_Cover_Letter.docx
+78,R&D Engineer,"I am a QA Automation Engineer with over eight years of experience building scalable test frameworks and CI/CD pipelines in AWS and Linux environments. At NXP Semiconductors, I want to apply my software engineering background, Python scripting, and database validation skills to support your R&D IT design infrastructure. I also use tools like Gemini Code Assist to streamline test generation and deployment scripts.","• Developed and maintained CI/CD pipelines using Jenkins, running automated regression test builds while provisioning underlying test environments with Terraform and AWS.
+• Built scalable automation frameworks from scratch using Java Selenium and migrated legacy frameworks to Playwright TypeScript to boost execution efficiency.
+• Executed complex Oracle SQL queries to validate massive datasets and ensure strict data integrity across backend credit risk workflows.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist within enterprise environments.",NXP Semiconductors,"Ready to join the future of innovation in R&D IT at NXP?
+
+NXP R&D IT manages a large-scale design infrastructure that enables R&D activities in NXP. The design infrastructure consists of 10,000 plus servers located in 7 multi-cloud data centers across the globe. Most of the servers run Linux. The servers are part of high-performance distributed computing clusters (HPC) used for Electronic Design Automation (EDA) Simulations.
+
+We are looking for a highly skilled R&D Engineer/Developer to join our Hardware Design Environment (HDE) – TR team. This role requires expertise in software design, development, automation, deployment, and support within Unix/Linux (Red Hat) and AWS environments. The ideal candidate will bring strong software engineering, programming, problem-solving, user engagement, and requirements-gathering skills, with a proven ability to deliver secure, scalable, and reliable solutions.
+
+In this role, you will work closely with business stakeholders, end users, and cross-functional teams to understand requirements and translate them into effective software solutions. You will contribute across the software development lifecycle, including solution design, application development, automation, integration, testing, deployment, and continuous improvement.
+
+Working in an Agile and DevOps environment, you will collaborate with globally distributed teams to solve complex technical challenges and deliver innovative solutions that support both business and technical objectives.
+
+Key Responsibilities
+
+Collaborate with stakeholders, end users, architects, and cross-functional teams to gather, analyze, and document business and technical requirements.
+Design, develop, test, and maintain secure, scalable, and high-performance software applications and system solutions.
+Develop automation solutions to improve operational efficiency, deployment processes, and system reliability.
+Build, deploy, and support applications in Unix/Linux (Red Hat) and AWS cloud environments.
+Participate in solution architecture, technical reviews, and technology evaluations to ensure alignment with organizational goals.
+Exposure to CI/CD pipelines, DevOps workflows, and infrastructure automation.
+Integrate applications with enterprise systems, databases, APIs, and third-party platforms.
+Troubleshoot and resolve application, system, and deployment issues through effective root-cause analysis.
+Ensure solutions meet standards for security, performance, scalability, availability, and maintainability.
+Work with QA Engineer on test strategies, code reviews, and quality assurance activities.
+Engage with users and stakeholders to provide technical guidance and continuously improve delivered solutions.
+Maintain technical documentation, including requirements, design specifications, deployment procedures, and support guides.
+Participate in Agile activities such as PI Planning, sprint planning, backlog refinement, stand-ups, retrospectives, and releases.
+Collaborate with global teams to deliver solutions supporting critical business operations and strategic initiatives.
+Drive continuous improvement through innovation, automation, and software engineering best practices.
+
+Required Skills
+
+A minimum of 10+ years of Software Development experience.
+Bachelor’s Degree in Computer Science/Computer Engineering or equivalent experience
+Experience with programming languages such as Perl, PHP, Python, C, and C++.
+Strong understanding and practical application of Software Design Patterns and object-oriented design principles.
+Strong software development and programming expertise with the ability to design, build, test, and support enterprise applications and automation solutions.
+Hands-on experience with Unix/Linux (Red Hat) environments, including application deployment and operational support.
+Proficiency in AWS cloud services, cloud-native development, deployment, and infrastructure management.
+Strong knowledge of Unix/Linux command-line tools, shell scripting, and automation practices.
+Experience with HTML, CSS, JavaScript, and AJAX for developing responsive web applications.
+Good understanding of MySQL database design, development, optimization, and administration.
+Knowledge of Artificial Intelligence (AI), machine learning fundamentals, and AI Agent frameworks for intelligent automation solutions.
+Strong analytical, problem-solving, and troubleshooting skills.
+Experience in stakeholder engagement, requirements gathering, solution design, and cross-functional collaboration.
+
+Preferred Skills
+
+Familiarity with semiconductor design and verification tools, including Calibre and PVS.
+Understanding of semiconductor design, manufacturing, and production processes.
+Knowledge of networking concepts, including bridging, synchronization, queuing, and communication protocols.
+Experience with Apache Web Server, application hosting, and server operating system administration.
+Exposure to DevOps practices, CI/CD pipelines, automation frameworks, and production support environments.
+Familiarity with AI-assisted development and code review tools is an advantage
+
+Additionally, You Should Possess
+
+Experience in mentoring junior engineers.
+Ability to manage multiple priorities and adapt quickly to new technologies.
+Proficiency in written and verbal communication.
+A results-oriented mindset.
+Ability to influence non-technical audiences with data insights.
+Self-driven professional with a strong sense of ownership and the ability to work independently in a fast-paced environment.
+
+More information about NXP in the Netherlands...
+
+Show more Show less",https://nl.linkedin.com/jobs/view/r-d-engineer-developer-at-nxp-semiconductors-4491193060?trk=public_jobs_topcard-title,False,"Hi NXP Semiconductors Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on managing a large-scale R&D IT design infrastructure running on Red Hat Linux and AWS closely matches my background in DevOps and infrastructure automation. Throughout my career supporting global financial systems, I have spent a lot of time building deployment pipelines, writing automation scripts, and working closely with developers to troubleshoot system issues. I also use tools like Gemini Code Assist to streamline script generation and daily testing tasks.
+
+Best regards,
+Shinoy",Shinoy_NXP_Semiconductors_R_D_Engineer.docx,Shinoy_NXP_Semiconductors_R_D_Engineer_Cover_Letter.docx
+78,Software Engineer - Talent Tooling,"Software engineer with over eight years of experience building and maintaining scalable applications and test platforms. I bring a strong background in software development workflows, backend validation, and test automation frameworks. Currently based in the Netherlands with a valid EU residence permit, I am eager to apply my technical foundation to support recruitment tooling platforms.","• Designed and maintained backend workflows and test automation frameworks using Java, Python, and SQL for major financial clients.
+• Collaborated with cross-functional teams and product stakeholders to translate requirements into reliable platform features.
+• Provisioned infrastructure and managed automated CI/CD deployments using AWS, Docker, and Terraform.
+• Streamlined code development and test deployment scripts utilizing AI tooling like Gemini Code Assist.",Optiver,"At Optiver, we’re looking for a Software Engineer to join our Global Talent Assessment Tooling Team (GTAT), the cornerstone of our global recruitment, engaging 100,000+ users annually. You'll be instrumental in ensuring scalability and reliability of our in house built platforms. With expertise in server-side platforms and a genuine interest in UI/UX, you'll contribute to the full software development lifecycle of our global platforms, serving as the central hub for all talent assessments, training and education activities, and test authorization. Join us in shaping the future of global talent acquisition at Optiver.
+
+Who We Are
+
+Optiver’s story began over 30 years ago, when we started business as a single trader on the floor of Amsterdam’s options exchange. Today, we are at the forefront of trading and technology as a leading global electronic market maker, focused on pricing, execution and risk management.
+
+What You’ll Do
+
+As a Software Engineer, you’ll be responsible for designing, developing, and maintaining our talent assessment tooling platform and our assessments. This critical infrastructure is key to our ability to hire at scale and speed, representing one of the first interactions individuals have with Optiver during their recruitment journey. You’ll work within a dynamic team to ensure the platform's scalability and reliability, contributing to the success of our global talent assessment initiatives. You’ll work closely with our recruitment teams globally on a day to day basis to ensure that the platform is scalable, reliable, and user-friendly.
+
+Some of what you’ll do day to day:
+
+
+Design, develop and maintain our assessment tooling platform and features supporting recruitment
+Collaborate with recruitment teams on a global scale to ensure that the platform is scalable, reliable, and user-friendly
+Write clean, maintainable code that is easy to understand and modify and participate in code reviews to ensure that code meets quality standards
+Utilize frontend technologies (React/Angular) to enhance user interfaces and experiences.
+
+
+Who You Are
+
+
+Strong technical background consisting of 3+ years of experience in full stack development
+Proficiency in server-side development utilizing C# .NET or Python 
+Experience with relational databases (e.g. PostgreSQL or SQL Server)
+Experience with frontend technologies including HTML, CSS, JavaScript, and modern frontend frameworks
+A proactive approach to problem solving and an entrepreneurial attitude 
+Ability to clearly explain your thoughts through written and verbal communication, ask the right questions, and work collaboratively with a range of technical and non technical stakeholders
+
+
+Nice to Haves
+
+
+Experience in UI/UX design
+Experience with server hosting on cloud providers (e.g. AWS)
+
+
+What You'll Get
+
+You’ll join a culture of collaboration and excellence, where you’ll be surrounded by curious thinkers and creative problem solvers. Motivated by a passion for continuous improvement, you’ll thrive in a supportive, high-performing environment alongside talented colleagues, working collectively to tackle the toughest problems in the financial markets.
+
+In addition, you’ll receive:
+
+
+A performance-based bonus structure unmatched anywhere in the industry. We combine our profits across desks, teams and offices into a global profit pool.
+The opportunity to work alongside best-in-class professionals from over 50 different countries.
+25 paid vacation days in your first year, increasing to 30 from your second year onwards.
+Training opportunities, discounts on health insurance, and fully paid first-class commuting expenses.
+Extensive office perks, including breakfast, lunch and dinner, world-class barista coffee, in-house physio and chair massages, organised sports and leisure activities, and Friday afternoon drinks.
+Training and continuous learning opportunities, including access to conferences and tech events.
+Competitive relocation packages and visa sponsorship where necessary for expats.
+
+
+WHO WE ARE:
+
+At Optiver, our mission is to constantly improve the market by injecting liquidity, providing accurate pricing, increasing transparency and acting as a stabilizing force no matter the market conditions. With a focus on continuous improvement, we participate in the safeguarding of healthy and efficient markets for everyone who participates. As one of the largest market making institutions, we are a trusted partner of 70+ exchanges across the globe.
+
+HOW TO APPLY:
+
+Apply directly via the form below for the position of Software Engineer - Talent Tooling. If you are selected from your application to proceed to the next round, you will be required to take an online assessment. If you have any questions feel free to contact our Recruitment team via our 
+
+recruitment inquiry form
+
+.
+
+Please note:
+
+
+We cannot accept applications via email for data protection reasons.
+We do not require any assistance from third-parties including agencies in the recruitment of this role.
+
+
+DIVERSITY STATEMENT:
+
+Optiver is committed to 
+
+diversity and inclusion
+
+.
+
+Diversity statement
+
+Optiver is committed to building a diverse and inclusive workplace where everyone can do their best work. We welcome applications from candidates of all backgrounds. 
+Show more Show less",https://nl.linkedin.com/jobs/view/software-engineer-talent-tooling-at-optiver-4464790928?trk=public_jobs_topcard-title,False,"Hi Optiver Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on building robust, in-house tools for global talent assessment at Optiver matches my background in software development and testing platforms. In my past work, I have built reliable systems using Python and Java, managed database queries, and collaborated with teams to keep platforms scalable and user-friendly. I have also used AI assistants like Gemini Code Assist to streamline development tasks.
+
+Best regards,
+Shinoy",Shinoy_Optiver_Software_Engineer___Talent_Tooling.docx,Shinoy_Optiver_Software_Engineer___Talent_Tooling_Cover_Letter.docx
+78,Solution Engineer,"I am a QA Automation Engineer with over 8 years of experience building scalable test frameworks and automated CI/CD pipelines. My background includes translating complex system requirements into structured technical testing workflows and using tools like Gemini Code Assist to streamline script generation. I hold a valid EU residence permit, live in the Netherlands, and am ready to start immediately.","• Translated technical system context and business workflows into structured requirements for automated testing and continuous integration.
+• Built and maintained scalable test automation frameworks using Java Selenium and TypeScript Playwright within microservices environments.
+• Integrated infrastructure and deployment pipelines using Terraform, AWS, and Jenkins to maintain high availability and reliability.
+• Streamlined test script generation and deployment tasks by utilizing AI tools like Gemini Code Assist to speed up delivery.",Aspect,"Over de functie
+
+AI schrijft de code, jij bepaalt hóe er gebouwd wordt!
+
+Laat jij AI-agents code schrijven en controleer je elke regel die ertoe doet? Software development verandert, jij kent de mogelijkheden. Jij bepaalt hóe we bouwen en geeft zo mee richting aan een nieuwe manier van software maken.
+
+Met het Aspect Intelligence Platform bouwen en herbouwen we applicaties voor onze klanten, op basis van zorgvuldig voorbereide context. In je klantteam bepaalt de Solution Owner wát er komt en jij hóe het wordt gebouwd. Dat doe je met onder andere Claude Code, Lovable, Supabase en GitHub, en waar nodig met OutSystems.
+
+En de klanten? Die zijn uiteenlopend! De ene keer werk je aan software voor een koploper in de energietransitie, de andere keer aan een slimme werkbonnen-app voor een bandenspecialist. Wat ze delen: ze zijn ambitieus, zien de meerwaarde van IT en pakken het samen met ons op. Jouw thuisbasis blijft hetzelfde: een vast team en ons kantoor in Hardinxveld-Giessendam.
+
+Hier zet jij je tanden in:
+
+Je vertaalt de context van de Solution Owner naar een technisch ontwerp: architectuur, datamodel, rollen en rechten en koppelingen.
+Je bouwt zelfstandig functionaliteit met meerdere AI-agents tegelijk.
+Je beoordeelt en test kritisch wat AI oplevert en reviewt het werk van collega's.
+Je bouwt koppelingen met systemen van klanten en voert datamigraties uit.
+Je brengt applicaties in productie en zorgt ook daarna voor beheer, zoals monitoring, incidenten en patches.
+Je onderhoudt agent-instructies, skills, MCP-koppelingen en contextbibliotheken, zodat het team sneller en voorspelbaarder levert.
+
+Hier herken jij jezelf in
+
+Je hebt hbo-werk- en denkniveau.
+Je hebt ervaring als softwareontwikkelaar, bij voorkeur met (web)applicaties of low-code.
+Je hebt aantoonbaar met AI gebouwd, in eigen projecten of in opdracht.
+Je formuleert opdrachten voor AI helder en volledig en houdt overzicht over architectuur, data, security en beheer.
+Je bent proactief, veerkrachtig en leert graag nieuwe tools kennen.
+Kennis van GitHub Actions of veilig ontwikkelen (bijvoorbeeld OWASP) is een pré.
+
+Wat wij bieden
+
+Werk op hoog niveau
+
+Werk op hoog niveau aan een professionele dienstverlening. Bij Aspect draait het niet om “gewoon goed”, maar om duurzaam beter. We leveren kwaliteit waar je op kunt bouwen, niet alleen voor klanten, maar ook voor jou. Dat zie je terug in hoe we werken, samenwerken en belonen.
+
+Een bruto maandsalaris van € 3.700,- tot € 5.500,- op basis van een 38-urige werkweek, plus 8% vakantietoeslag.
+Een eerste contract voor bepaalde tijd om elkaar goed te leren kennen. Daarna zetten we dit graag om in een langdurige samenwerking.
+Geniet van 5 weken vakantie per jaar.
+Extra vrije tijd: bij een 38-urig contract kies je voor eens per twee weken een vrije dag óf elke week een vrij dagdeel.
+Een aantrekkelijke pensioenregeling waarbij wij 75% van jouw premie betalen.
+
+Voel je thuis
+
+Voel je thuis in een persoonlijke bedrijfscultuur. Bij Aspect ervaar je een nuchtere, betrokken en ambitieuze werksfeer. We kennen elkaar en werken met korte lijnen. We hebben oog voor wie je bent en wat je brengt.
+
+Beleef je pauze op jouw manier: een potje tafeltennis, darten of biljarten. Liever naar buiten of lunchen op het dakterras? Voel je welkom.
+Regelmatig sportactiviteiten, zoals een padel-, voetbal- of tafeltennistoernooi, of wielrennen of mountainbiken met collega’s.
+Profiteer van kortingen via Benefits at Work, Bedrijfsfitness Nederland en via onze eigen leveranciers.
+Een aantrekkelijke (lease)fietsregeling.
+Door het jaar heen leuke uitjes en evenementen met collega's (en partners!).
+Elke dag vers fruit en een verzorgde lunch op kantoor.
+Elke maand een borrel waarin we successen vieren, jubilarissen in het zonnetje zetten en ontwikkelingen delen gecombineerd met een leuk thema.
+
+Blijf je ontwikkelen
+
+Blijf je ontwikkelen voor een kansrijke carrière. In een wereld die continu verandert, is stilstaan geen optie. Daarom investeren we bewust in jouw ontwikkeling, zodat jij richting kunt geven aan je eigen groei.
+
+Er zijn diverse doorgroeimogelijkheden binnen onze brede organisatie en verschillende expertises.
+Persoonlijke aandacht staat centraal en daarom worden er regelmatig koffiemomenten gepland om informeel bij te praten.
+Faciliteren van jouw ontwikkeling en groei door middel van een persoonlijk ontwikkelplan.
+Volop mogelijkheden om jezelf te blijven ontwikkelen via de Aspect Academy.
+Periodiek ruimte voor tech-/innovatiesessies met je team.
+Je krijgt toegang tot de juiste AI-tools, zodat je jouw werk slimmer, efficiënter en veiliger kunt organiseren, met AI als jouw persoonlijke assistent.
+Show more Show less",https://nl.linkedin.com/jobs/view/solution-engineer-at-aspect-4507368339?trk=public_jobs_topcard-title,False,"Hi Aspect Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on combining software development with AI tools like Claude Code and GitHub aligns well with my background in test automation and technical workflows. In my recent work, I have used Gemini Code Assist to streamline script generation and deployment tasks, which helps speed up delivery while keeping code quality high. I am comfortable working with technical designs, system integrations, and ensuring that automated processes run smoothly.
+
+Best regards,
+Shinoy",Shinoy_Aspect_Solution_Engineer.docx,Shinoy_Aspect_Solution_Engineer_Cover_Letter.docx
+78,Internship - Azure DevOps CICD,"I am a QA automation engineer with experience in CI/CD pipeline configuration, Python scripting, and web development. I have built automated workflows and maintained test environments using tools like Jenkins, AWS, and Terraform. I am comfortable collaborating with engineering teams to test applications, fix issues, and improve internal tooling.","• Developed and maintained CI/CD pipelines and automated test regression builds using Jenkins, AWS, and Terraform.
+• Wrote scripts and utilized Python and related technologies to support testing and daily operational tasks.
+• Collaborated with cross-functional teams to identify technical issues and implement practical solutions.
+• Streamlined test generation and deployment scripts using AI tools like Gemini Code Assist.",ING Nederland,"MBO Internship – Web Development & IT Automation
+
+ING Bank Nederland is looking for an enthusiastic MBO intern with an interest in IT, web development and automation.
+
+The Continuous Integration & Delivery (CI/CD) Area within Tribe DevEx & System Engineering is responsible for the platforms used by thousands of ING engineers to build, test and deliver software every day.
+
+Our core platform, OnePipeline, is built on Azure DevOps and supports 15.000 developers across ING. To keep our platform reliable and efficient, our Operations team develops and maintains internal portals, tools and automation solutions that support engineers in their daily work.
+
+During this internship, you will help improve our internal portals by developing new features, improving existing functionality and creating small automation solutions. You will work with technologies such as HTML, CSS, JavaScript and Python, contributing to practical improvements that make everyday tasks easier and more efficient.
+
+Your Internship Assignment
+
+As an MBO intern, you will work together with engineers and operations specialists to improve our internal portals, tools and automation capabilities.
+
+Your key activities
+
+Develop and improve features in our internal web portals using HTML, CSS and JavaScript.
+Help maintain and improve existing web applications, focusing on usability and functionality.
+Build small automation scripts using Python or similar technologies.
+Identify opportunities to simplify repetitive operational tasks through automation.
+Investigate technical issues and help implement practical solutions.
+Work with engineers to understand requirements and translate them into small development tasks.
+Test and validate changes to ensure they work as expected.
+Document your work and demonstrate improvements to the team.
+
+What will you learn?
+
+During This Internship You Will Gain Hands-on Experience With
+
+Web development using HTML, CSS and JavaScript
+Python scripting and automation
+Working with APIs and integrating different systems
+Maintaining and improving existing applications
+Software development and testing
+Platform engineering and IT operations
+Agile ways of working within a large international organisation
+
+You will be working on real improvements that are actively used by engineering and operations teams across ING.
+
+Who are you?
+
+Education
+
+You are currently following an MBO Level 4 education in: Software Development Expert IT Systems & Devices IT & Infrastructure Business IT & Management Data & ICT or a related study
+
+Technical Affinity
+
+Comfortable working with computers and technology.
+Interest in web development, programming and automation.
+Basic knowledge of HTML, CSS or JavaScript.
+Familiarity with Python, APIs, Git or similar technologies is a plus.
+Willingness to learn new programming languages and technologies.
+
+Personal Skills
+
+Curious and eager to learn.
+Analytical and detail-oriented.
+Proactive and able to work independently.
+Good communication skills.
+Comfortable asking questions and exploring new technologies.
+
+What do we offer?
+
+A challenging internship with real impact.
+Guidance from experienced engineers and operations specialists.
+Exposure to enterprise-scale engineering platforms.
+Opportunity to work with modern web development and automation technologies.
+Flexible hybrid working.
+An open and informal working environment.
+Learning opportunities and room for your own ideas.
+Internship compensation in line with ING internship policies.
+
+Interested?
+
+Do you want to help develop and improve internal tools and portals used by engineers at ING while gaining hands-on experience with web development, Python and IT automation?
+
+Then we'd love to hear from you.
+
+Location: Amsterdam (Hybrid)
+
+Internship duration: 6 months
+
+Education level: MBO Level 4
+
+Area: Continuous Integration & Delivery (OnePipeline), Operations Team 
+Show more Show less",https://nl.linkedin.com/jobs/view/internship-azure-devops-cicd-at-ing-nederland-4506721425?trk=public_jobs_topcard-title,False,"Hi ING Nederland Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your OnePipeline platform and operations work caught my eye because it directly matches my background in setting up CI/CD pipelines, writing Python and automation scripts, and maintaining tools for engineers. I have experience working with cloud environments, writing scripts, and collaborating with development teams to test applications and resolve technical issues. I also use tools like Gemini Code Assist to streamline my workflow and build scripts more efficiently.
+
+Best regards,
+Shinoy",Shinoy_ING_Nederland_Internship___Azure_DevOps_CICD.docx,Shinoy_ING_Nederland_Internship___Azure_DevOps_CICD_Cover_Letter.docx
+78,Customer Care AI & Automation Intern,"I am a QA Automation Engineer with over 8 years of experience testing software solutions and supporting digital workflows. I have practical background in test execution, quality assurance, and utilizing tools like Gemini Code Assist to streamline test generation. I hold a valid EU residence permit and am ready to contribute to Boston Scientific.","• Developed and executed test scenarios to validate workflows, user experiences, and overall system performance across customer-facing environments.
+• Streamlined test generation and deployment scripts by utilizing AI tools like Gemini Code Assist to support efficient delivery.
+• Collaborated with cross-functional and global teams to gather requirements, analyze data, and support solution enhancements.
+• Managed defect tracking and documentation using JIRA to ensure alignment with business requirements and smooth deployment cycles.",Boston Scientific,"Additional Locations: N/A
+
+Diversity - Innovation - Caring - Global Collaboration - Winning Spirit - High Performance
+
+At Boston Scientific, we’ll give you the opportunity to harness all that’s within you by working in teams of diverse and high-performing employees, tackling some of the most important health industry challenges. With access to the latest tools, information and training, we’ll help you in advancing your skills and career. Here, you’ll be supported in progressing – whatever your ambitions.
+
+About The Role
+
+At Boston Scientific, we are committed to advancing science for life by developing innovative medical solutions that improve patient outcomes. As part of this mission, we are continuously exploring new technologies to enhance the experiences of our customers and employees around the world.
+
+We are seeking a motivated and curious Customer Care AI & Automation Intern to join a global team focused on transforming the Customer Care experience through artificial intelligence, automation, and digital innovation.
+
+In this role, you will work alongside the Product Owner and support global initiatives leveraging Salesforce Agentforce and AI-powered customer service agents to streamline customer interactions, improve operational efficiency, and deliver more seamless and consistent customer experiences across regions.
+
+Our AI solutions support capabilities such as order status inquiries, order placement, and other customer service activities. You will have the opportunity to collaborate with business and technology teams across different geographies to help enhance these capabilities, identify new automation opportunities, and support the continued evolution and scalability of our AI-powered Customer Care solutions.
+
+This internship offers hands-on exposure to emerging AI technologies, enterprise platforms, global business processes, and real-world challenges within a leading medical technology company.
+
+Key Responsibilities
+
+Support AI Agent Development and Enhancement: Assist with the testing, evaluation, and continuous improvement of AI-powered agents built using Salesforce Agentforce, including customer-facing and internal Customer Care use cases across global markets.
+AI Testing and Quality Assurance: Help develop and execute test scenarios to evaluate AI agent responses, workflow accuracy, user experience, and overall performance, considering regional business requirements and customer needs.
+Analyze AI Agent Performance: Support the collection and analysis of data related to AI agent usage, customer interactions, automation effectiveness, and opportunities for improvement across regions.
+Explore New AI Use Cases: Research emerging AI capabilities and help evaluate potential applications for order management, customer inquiries, and Customer Care operations that can deliver value across the global organization.
+Support Salesforce Initiatives: Gain hands-on experience with Salesforce and Agentforce by assisting with documentation, solution configuration, testing, and implementation activities under the guidance of experienced team members.
+Collaborate Across Global Teams: Partner with Customer Care, IT, Digital, and business stakeholders across different regions to gather feedback, document requirements, and support solution enhancements.
+Document and Communicate Findings: Create process documentation, test results, presentations, and recommendations to communicate progress, best practices, and opportunities to global stakeholders.
+
+Required Qualifications
+
+Currently pursuing a degree in Information Systems, Computer Science, Business Analytics, Data Science, Business Administration, Engineering, or a related field.
+Strong interest in artificial intelligence, automation, digital transformation, and customer experience.
+Strong analytical, problem-solving, and critical-thinking skills.
+Excellent written and verbal communication skills.
+Ability to work collaboratively with cross-functional and geographically distributed teams.
+Self-motivated, curious, and eager to learn new technologies.
+Proficiency with Microsoft Office applications, particularly Excel and PowerPoint.
+
+Preferred Qualifications
+
+Familiarity with Salesforce, Salesforce Agentforce, or other CRM platforms.
+Basic understanding of generative AI, large language models (LLMs), conversational AI, or AI agents.
+Experience with business process mapping, workflow automation, or data analysis.
+Exposure to tools such as Power BI, Tableau, SQL, Python, or similar technologies.
+Interest in customer service operations, order management, or enterprise technology solutions.
+Experience with testing software applications, documenting requirements, or supporting technology projects.
+Interest in working in a global business environment and collaborating with colleagues across different cultures, regions, and time zones.
+
+Prior experience with Salesforce Agentforce is not required. We value curiosity, initiative, and a willingness to learn.
+
+Requisition ID: 639954
+
+Boston Scientific transforms lives through innovative medical technologies that improve the health of patients around the world. As a global medical technology leader for more than 45 years, we advance science for life by providing a broad range of high-performance solutions that address unmet patient needs and reduce the cost of healthcare. Our portfolio of devices and therapies helps physicians diagnose and treat complex cardiovascular, respiratory, digestive, oncological, neurological and urological diseases and conditions. Learn more at www.bostonscientific.com and follow us on LinkedIn. 
+Show more Show less",https://nl.linkedin.com/jobs/view/customer-care-ai-automation-intern-students-only-at-boston-scientific-4507590573?trk=public_jobs_topcard-title,False,"Hi Boston Scientific Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on transforming the customer care experience through artificial intelligence and automation aligns well with my background in testing and quality assurance. In my recent work, I have supported test generation and deployment using Gemini Code Assist, which relates to your initiatives around AI-powered customer service agents.
+
+Best regards,
+Shinoy",Shinoy_Boston_Scientific_Customer_Care_AI___Automation_Intern.docx,Shinoy_Boston_Scientific_Customer_Care_AI___Automation_Intern_Cover_Letter.docx
+78,Forward Deployed Engineer (AI),"I am a QA Automation Engineer with over eight years of experience building scalable test frameworks and integrating CI/CD pipelines. My background includes writing automation code in Java and TypeScript, validating backend data, and working directly with clients to understand their workflows. I also use tools like Gemini Code Assist to streamline script generation and deployment tasks. Currently based in Amstelveen with a valid EU residence permit, I am ready to start immediately.","• Tested software solutions and validated end-to-end workflows by migrating frameworks to Playwright TypeScript and Java Selenium within microservices environments.
+• Connected systems and verified backend integrity through complex Oracle SQL queries to ensure data accuracy before client deployment.
+• Streamlined test generation and deployment scripts utilizing AI tools like Gemini Code Assist to speed up delivery cycles.
+• Partnered with cross-functional teams and clients to translate business requirements into technical testing strategies and ensure smooth go-lives.",WAIMAKERS,"You get AI running in a client's own systems, from setup to go-live. Our AI Associates find out what's worth building, you build it, and you stay on it until people use it.
+
+WHAT YOU'LL DO
+• Deploy our AI playbooks at clients end-to-end: configure first, build only what's missing.
+• Build new things with coding agents, next to our senior engineers, where no playbook exists yet.
+• Connect it to the client's systems: APIs, authentication, data access.
+• Test it on real client cases before it goes live, and fix what breaks.
+• Sit with the people who use it, train them, and bring every fix back into our playbooks.
+
+WHAT WE LOOK FOR
+• 1+ years of building software, data or AI solutions, internships count.
+• You build with coding agents such as Claude Code or Codex. You understand how the result is structured and secured, and you can explain it and fix it.
+• You know the security basics: where data goes, who can access it, how keys are kept safe.
+• You own it until it runs and people use it. Show us something you built.
+• You run a client session yourself and hear what users really need.
+• Professional English, and Dutch is a strong plus.
+
+WHAT YOU GET
+• €50,000 – €60,000 (gross per year, incl. 8% holiday allowance)
+• Variable, uncapped profit share on top, based on WAIMAKERS group profit (indicative range: €5k–€8k a year at this level, not guaranteed).
+• Your work live at real clients, with senior engineers next to you.
+• Your own agents on WAIMAKERS OS and the best coding agents, from your first week.
+• A buddy from day one and weekly knowledge sharing.
+• A clear path towards Senior Forward Deployed Engineer and Deployment Lead, as you take ownership of client builds.
+
+WHAT MAKES A WAIMAKER
+• Find a way: we own it until it stands.
+• Entrepreneurial: you build, you leap, you dare to fail forward, and then you go again.
+• AI in your veins: you live it, and you build with the newest of the new.
+• Bring people along: a giver and a teacher, you make everyone around you better.
+• Human, not a suit: authentic, caring, real.
+• One team: like a top sports team, pushing each other for the maximum result.
+
+ABOUT WAIMAKERS
+Learn. Lead. Make. WAIMAKERS is an AI consultancy with 40+ AI experts across Amsterdam and London. We train teams, help leaders choose where AI pays off, and build it inside the client's own systems. Demos before decks. So far that's 10,000+ people trained, 400+ projects delivered and 8.9/10 client satisfaction.
+
+We run our own company on the agents and apps we build, including WAIMAKERS OS. Our agents take meeting notes, keep the CRM up to date and write first drafts.
+
+Make work exciting, make businesses unstoppable.
+
+Amsterdam · Full-time · Hybrid, with client days on site.
+
+No CV needed. Apply on our careers site with your LinkedIn and a short motivation.
+
+Can't wait to see what you make.
+Show more Show less",https://nl.linkedin.com/jobs/view/forward-deployed-engineer-ai-at-waimakers-4507352855?trk=public_jobs_topcard-title,False,"Hi WAIMAKERS Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on getting AI running directly in client systems and staying involved until people actually use it appeals to me. In my recent work, I have spent years building software solutions, writing automation code, and partnering with clients to solve technical bottlenecks. I also use AI tools like Gemini Code Assist to speed up script generation and deployment tasks, which fits well with how you build new things using coding agents alongside senior engineers.
+
+I am comfortable handling security basics, connecting systems, and testing real cases before things go live. Bringing my background in automation and my experience working closely with users to WAIMAKERS would allow me to support your client deployments effectively.
+
+Best regards,
+Shinoy",Shinoy_WAIMAKERS_Forward_Deployed_Engineer__AI_.docx,Shinoy_WAIMAKERS_Forward_Deployed_Engineer__AI__Cover_Letter.docx
+78,Data Quality Specialist,"I am a QA Automation Engineer with over 8 years of experience building scalable testing frameworks and optimizing quality processes for financial clients. My background includes defining quality metrics, analyzing backend data using Oracle SQL, and maintaining detailed process documentation and SOPs. I also utilize AI tools like Gemini Code Assist to streamline test generation workflows and improve operational efficiency. I hold a valid EU residence permit and am ready to contribute right away.","• Defined and tracked quality metrics across testing frameworks, partnering with operations and SRE teams to reduce defect leakage and monitor release stability.
+• Created and maintained over 15 Standard Operating Procedures (SOP) and audit documentation, increasing overall team efficiency by 30%.
+• Executed complex Oracle SQL queries to validate massive datasets and ensure strict data integrity across credit risk and financial workflows.
+• Streamlined test generation scripts and operational processes using Gemini Code Assist to accelerate deployment cycles.",Amazon,"Description
+
+Quality Specialists play a vital role in establishing and maintaining comprehensive quality frameworks across our operations. Their primary responsibility begins with developing robust quality strategies in collaboration with customers and CPMs, encompassing metrics, audit approaches, and specific targets for each workflow. When quality issues arise, these specialists create prescriptive actions, examining data patterns to formulate effective solutions. They maintain a continuous improvement cycle by managing a critical feedback loop between operations and customers, drawing insights from multiple sources including quality auditors, side-by-side observations, and metric analysis. Through regular side-by-side sessions, they identify opportunities for workflow enhancement and quality improvements. The specialists serve as key escalation points for customer concerns, providing strategic recommendations based on their deep understanding of processes. They consistently evaluate quality tools, suggesting refinements to enhance effectiveness, while simultaneously maintaining and updating process documentation to ensure standardization and clarity across all workflows. This comprehensive approach ensures quality remains at the forefront of our operational excellence.
+
+Key job responsibilities
+
+Define and implement quality metrics for established workflows
+Create prescriptive actions for quality issues
+Partner with customers, operations and internal support teams to optimize workflow quality
+Conduct side-by-sides to identify opportunities for workflow enhancement and quality improvements
+Analyze data trends and develop solutions
+Monitor quality performance and coach operations teams
+Create and maintain quality metrics reports
+Handle customer escalations and recommendations
+Evaluate and suggest improvements for quality tools
+Support process documentation and implementation
+
+A day in the life
+
+Your day starts by checking quality dashboards for your assigned workflows — reviewing audit scores, appeal rates, SLA status, and any overnight escalations. You will spend approximately 30% of your time on analysis: reviewing data trends, investigating root causes of quality dips, and creating prescriptive actions for operations teams.
+
+Another 30% goes to stakeholder communication: leading weekly customer meetings, preparing quality reports, and handling escalations. The remaining time is split between process work (updating SOPs, refining audit rubrics, conducting side-by-sides) and calibration activities (aligning audit standards with Senior Quality Auditors and operations teams).
+
+You are measured on: SLA metrics (appeals and batch completion), customer satisfaction, quality improvement trends for your workflows, and documentation quality.
+
+About The Team
+
+The Quality Operations team within FAI Data Services ensures that labeled training data meets accuracy and consistency standards before it is used to train Amazon's AI models. Quality Specialists own the quality strategy for assigned workflows, bridging the gap between operations execution and customer expectations.
+
+Basic Qualifications
+
+Speak, write, and read fluently in Turkish
+Intermediate-level proficiency in English (B2+ or equivalent fluency by CEFR standards)
+1+ years of experience in a quality assurance, quality control, or data quality role
+Experience defining, tracking, and reporting quality metrics or KPIs
+Strong analytical and problem-solving skills with the ability to identify root causes and develop prescriptive actions
+Experience working with data to identify trends, patterns, and quality issues
+Ability to create and maintain process documentation, SOPs, or quality guidelines
+
+Preferred Qualifications
+
+Experience leveraging technology and implementing lean principles / Six Sigma methodologies to drive process improvements or equivalent
+Experience communicating with a wide range of stakeholders, including colleagues and leadership, or experience with external customer interaction
+Knowledge of at least one data-focused technology tool, such as Python, SQL, Alteryx, Amazon QuickSight, or similar
+Bachelor's degree in a relevant field (e.g., Linguistics, Data Science, Business, or related discipline)
+Demonstrated ability to build or improve quality frameworks, audit processes, or feedback loops
+Experience coaching or providing quality feedback to operations or associate-level teams
+Ability to adapt to fast-paced environments with evolving workflows, priorities, and quality targets
+Experience in machine learning data operations, annotation quality, or content review workflows
+
+Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy_page) to know more about how we collect, use and transfer the personal data of our candidates.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+
+Company - Amazon Development Center (Netherlands) B.V. - C80
+
+Job ID: A10588531 
+Show more Show less",https://nl.linkedin.com/jobs/view/data-quality-specialist-turkish-agi-data-services-g-t-quality-at-amazon-4484227167?trk=public_jobs_topcard-title,False,"Hi Amazon Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on establishing comprehensive quality frameworks and analyzing data trends aligns well with my background in testing and operations. In my recent roles, I have spent a lot of time defining quality metrics, building test documentation, and collaborating with cross-functional teams to resolve issues. I also use tools like Gemini Code Assist to streamline daily workflows and improve process efficiency.
+
+Best regards,
+Shinoy",Shinoy_Amazon_Data_Quality_Specialist.docx,Shinoy_Amazon_Data_Quality_Specialist_Cover_Letter.docx
+78,Software Engineer - Screening Team,"Software engineer with over 8 years of experience building scalable applications and automated workflows for financial platforms. I bring deep expertise in Java, backend validation, and test automation frameworks within microservices environments. Recently, I have also worked on deploying AI tools like Gemini Code Assist to streamline code generation and deployment scripts.","• Developed and maintained scalable automation frameworks and backend validation processes using Java to ensure high data integrity for financial workflows.
+• Built and managed automated CI/CD pipelines and provisioned infrastructure using AWS and Terraform to support high availability and deployment reliability.
+• Integrated AI tools such as Gemini Code Assist to streamline complex test generation and deployment scripts for financial risk and screening systems.
+• Collaborated closely with cross-functional teams and product owners to translate complex requirements into reliable backend and testing solutions.",Adyen,"This is Adyen
+
+Adyen provides payments, data, and financial products in a single solution for customers like Facebook, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.
+
+For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. The people of Adyen are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.
+
+Software Engineer (Java) - Screening Team
+
+The Screening team is at the heart of this platform, providing a framework for our customers and Adyen to process transactions safely. As Adyen and our merchants scale globally, the complexity of our domain is continuously growing.
+
+Our team operates at the critical juncture between regulatory mandate and operational scale within Adyen. We are responsible for mastering the complexities of diverse, global regulatory frameworks, translating complex legal requirements into robust, reliable software and processes. By owning this challenging domain, we assure millions of customers that their transactions are handled through a dependable and compliant framework, allowing them to rely confidently on our platform for their financial needs worldwide.
+
+In This Role, You Will
+
+Build – Help the Screening build solutions that enable Adyen’s global growth in a compliant way. Our roadmap is diverse with solutions across backend, ML/AI and big data. You will be responsible for the entire lifecycle of your projects, from ideation to productionizing. 
+Innovate – Our team is a pioneer in the Adyen engineering organization, as we are one of the first teams deploying GenAI-powered applications to support other functions of Adyen. This is a new development paradigm that comes with a whole set of new challenges. 
+Collaborate – We rely on good collaboration in order to deliver solutions impacting several parts of Adyen.
+Set the Team Direction – In our team, engineers actively shape the product roadmap and closely collaborate with the team leadership to ensure our solutions are compliant, complete and scalable. 
+
+Who You Are
+
+You have 6+ years of professional experience and are currently working as a software engineer.
+Experience working in cross-functional product teams, part of a larger organization, is a big plus. 
+Our tech stack revolves around java, so being proficient in Java is a plus.
+The team works across backend and big data. You should be able to comfortably design and productionize cross-stack solutions.
+You are able to coach other engineers and bring a mindset of learning and curiosity to the team.
+Very good understanding of industry-standard engineering practices is a must. 
+You have excellent communication skills and the ability to articulate complex technical concepts in front of different stakeholders.
+You have the ability to drive a team’s roadmap in close collaboration with the product and engineering leadership of the team. 
+
+Required Technical Qualifications
+
+Demonstrated knowledge of building Java based web services (RESTful, SOAP)
+Experienced in designing performant database models in PostgreSQL or other relational database)
+Knowledgeable of various software architecture paradigms such as event-driven or message queueing systems
+
+Our Diversity, Equity and Inclusion commitments 
+
+Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.
+
+Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application.
+
+What’s next?
+
+Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here. Don’t be afraid to let us know if you need more flexibility. 
+Show more Show less",https://nl.linkedin.com/jobs/view/software-engineer-java-screening-team-at-adyen-4491178633?trk=public_jobs_topcard-title,False,"Hi Adyen Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your screening team handles critical regulatory and operational challenges at scale, which fits well with my background in financial technology. Having spent over 8 years building backend validation processes and scalable applications in Java for global banking clients, I am comfortable designing solutions that meet strict compliance and performance standards. I also bring hands-on experience using tools like Gemini Code Assist to streamline code generation and deployment tasks.
+
+Best regards,
+Shinoy",Shinoy_Adyen_Software_Engineer___Screening_Team.docx,Shinoy_Adyen_Software_Engineer___Screening_Team_Cover_Letter.docx
+75,"Sr. Intern, R&D","I am a QA automation engineer with over eight years of experience building scalable frameworks and working with software development life cycles. Recently, I have utilized AI tools like Gemini Code Assist to streamline test generation and deployment scripts. I hold a valid EU residence permit and am ready to contribute to your R&D projects.","• Evaluated and applied AI tools, including Gemini Code Assist, to streamline test generation and deployment scripts in a financial microservices environment.
+• Applied software engineering fundamentals such as version control with Git, debugging, and code review across various automation and migration projects.
+• Contributed to code migration tasks, including updating Selenium-Java frameworks to Playwright TypeScript for improved execution efficiency.
+• Worked with development and SRE teams to understand system requirements, analyze code correctness, and support reliable software deployments.",Thermo Fisher Scientific,"Work Schedule
+
+Standard (Mon-Fri)
+
+Environmental Conditions
+
+Office
+
+When you are part of the team at Thermo Fisher Scientific, you’ll do important work. You’ll have the opportunity to grow and learn in a culture that empowers your development. We have built an inclusive, global environment that values the power of diverse talent, backgrounds, and experiences to drive speed, efficiency, innovation, and growth.
+
+About The Internship
+
+The intern will evaluate and compare AI agents for software code generation, covering internal proposals and representative industry solutions. The assessment may include agents built on foundation models such as those provided by OpenAI, as well as other suitable models and approaches. The intern will establish a common evaluation framework covering generated-code quality, correctness, maintainability, security, integration with development workflows, developer effort and cost. The study will also consider company policies for handling source code and intellectual property and will include a conventional developer-led approach as a baseline.
+
+As a practical use case, the intern will apply the selected solutions to a simple Web UI application that should be refactor from an older technology to Vue.JS / C#. The outcome will be a comparison of the agents and their underlying models, evidence from the migration exercise, and a recommendation on where agent-assisted development could add value, its limitations and the next steps for adoption.
+
+Skills:
+
+Understanding of software engineering fundamentals, including object-oriented design, debugging, version control with Git, and code review.
+AI-assisted software development, including the use of coding agents and foundation models such as OpenAI models.
+Preferred skills or willingness to learn
+Vue.js and C#/.NET services.
+Windows development environments.
+gRPC.
+Apply today!
+
+Show more Show less",https://nl.linkedin.com/jobs/view/sr-intern-r-d-at-thermo-fisher-scientific-4505734795?trk=public_jobs_topcard-title,False,"Hi Thermo Fisher Scientific Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your internship focus on evaluating AI agents for software code generation and comparing solutions aligns well with my background. In my recent work, I have used AI tools like Gemini Code Assist to streamline script generation and testing workflows. I also bring strong fundamentals in version control, debugging, and code review from my experience building automation frameworks.
+
+I am eager to apply these skills to help evaluate code quality and assist with your Vue.js and C# migration use case.
+
+Best regards,
+Shinoy",Shinoy_Thermo_Fisher_Scientific_Sr__Intern__R_D.docx,Shinoy_Thermo_Fisher_Scientific_Sr__Intern__R_D_Cover_Letter.docx
+75,Software Developer,"I am a software engineer with over 8 years of experience building automation frameworks, working with git workflows, and writing code in Java and TypeScript. I am comfortable working in the terminal and using development environments on Linux and Windows. I also have hands-on experience using AI coding assistants like Gemini Code Assist to streamline script generation.","• Built and maintained scalable test automation frameworks using Java, Selenium, and TypeScript WDIO for financial clients.
+• Migrated legacy test frameworks to Playwright TypeScript, boosting execution efficiency within microservices architectures.
+• Used Git for version control and worked extensively with terminal-based workflows, CI/CD pipelines, and Linux environments.
+• Streamlined complex code generation and deployment scripts utilizing AI coding assistants like Gemini Code Assist.",Alignerr,"Software Developer — Build Your Own Project with an AI Coding Assistant
+
+About The Role
+
+What if you could get paid to work on the project you've been meaning to build — with a state-of-the-art AI coding assistant at your side, completely free of charge?
+
+We're looking for software developers in the Rotterdam area to bring their own projects and build them using an AI-powered coding assistant. You write real code on real projects you care about. We learn from your expert judgment on how the assistant performed. You keep full ownership of everything you build.
+
+This is a fully remote, flexible contract role designed for developers who want to ship their own work — and get compensated for it.
+
+Organization: Alignerr
+Type: Hourly Contract
+Location: Fully Remote
+Commitment: Flexible
+
+What You'll Do
+
+Bring a software project you personally own — a side project, a tool, an open-source library, or something you've been meaning to finish
+Build features, fix bugs, refactor code, write docs, or do whatever your project needs — using an AI coding assistant
+At each step, compare two versions of the assistant's response, choose the better one, and write a brief explanation of your reasoning
+Work in your own environment, on your own schedule, with your own tools
+
+Who You Are
+
+A developer with a software project you personally own, stored in a git repository
+Comfortable working in the terminal and with git-based workflows
+Running macOS, Linux, or Windows with WSL2
+Able to write clear, honest evaluations — you'll explain your choices in a few sentences
+Self-motivated and reliable when working independently
+Open-source maintainers are especially welcome
+
+What's Eligible
+
+Software projects that you personally and solely own
+Open-source projects with an approved license
+If your project has other maintainers, mention it in your application — we'll confirm eligibility
+
+What's Not Eligible
+
+Work owned by an employer, client, university, company, or startup
+Projects under NDA
+AI model training or evaluation projects; ML infrastructure
+Security exploit tooling
+Projects that process other people's personal data
+
+Good to Know
+
+Before starting, you'll sign short contributor terms and we'll approve your project
+Transcripts of your coding sessions are used to improve AI models and cannot be withdrawn after submission — this covers sessions only, not the rest of your codebase
+Your ratings and written feedback become part of the project's deliverables
+During sessions: no passwords, API keys, or other people's personal data — and you write your ratings yourself, without AI help
+
+Why You'll Love This
+
+Your project, your code — you keep full ownership of everything, including code the assistant writes for you
+Free AI tokens — your AI usage during sessions is fully covered, no subscription or API bill needed
+Paid to build what you'd build anyway — real compensation for real development work on your own project
+Fully remote and flexible — work from your own computer, on your own schedule
+Shape the future of AI-assisted coding — your expert judgment directly improves the next generation of developer tools
+Spots are limited — the first cohort is small and starting soon
+
+Show more Show less",https://nl.linkedin.com/jobs/view/software-developer-%E2%80%94-get-paid-to-build-your-own-project-with-an-ai-coding-assistant-at-alignerr-4506672605?trk=public_jobs_topcard-title,False,"Hi Alignerr Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I saw your opening for developers to build their own projects using an AI coding assistant, and it caught my attention. I work daily with git repositories, terminal workflows, and code writing in languages like Java and TypeScript. I have also used AI tools like Gemini Code Assist to help generate and refine scripts, so I am comfortable evaluating how these assistants perform.
+
+Best regards,
+Shinoy",Shinoy_Alignerr_Software_Developer.docx,Shinoy_Alignerr_Software_Developer_Cover_Letter.docx
+72,Senior Testconsultant,"QA Automation Engineer with over 8 years of experience building scalable test frameworks using Java and TypeScript. I have extensive background working in Agile DevOps environments to automate test processes and validate complex API endpoints and databases. Currently holding a valid EU residence permit, I am ready to contribute directly to the testing community at Justitiële ICT Organisatie.","• Designed and maintained test automation frameworks using Java Selenium and TypeScript to support banking and financial workflows within an Agile methodology.
+• Validated complex backend databases and service integrations using Oracle SQL queries to ensure high data integrity across releases.
+• Executed API testing and managed test execution cycles to verify microservices performance and reliability within continuous deployment pipelines.
+• Collaborated closely with cross-functional Agile teams, product owners, and developers to translate requirements into structured test cases and reduce defect leakage.",Justitiële ICT Organisatie,"Functieomschrijving
+
+Wordt jij onze nieuwe Senior Testconsultant? Wij zijn op zoek naar een ervaren, detailgerichte collega die met ons samen wilt werken om complexe vraagstukken op te lossen.
+
+Als Senior Testconsultant maak je deel uit van onze afdeling Klantenteam DJI. Je werkt binnen een multidisciplinair ontwikkelteam waarin samenwerking centraal staat. In jouw rol zet je effectief en efficiënt de juiste testtools en –technieken in voor verschillende uitdagende opdrachten om er zo voor te zorgen dat onze producten van de hoogste kwaliteit zijn. Jouw affiniteit en ervaring met techniek en testautomatisering komt daarbij goed van pas. Daarin ben je ook de sparringpartner voor o.a. ontwikkelaars en eindgebruikers. Daarnaast sluit je je aan bij de Testcommunity van onze organisatie waarbij je actief bijdraagt aan het verbeteren van de testautomatisering en het testvak binnen de JIO.
+
+Wat ga je doen?
+
+Je begint je dag met een stand-up in jouw multidisciplinaire team. Samen bespreken jullie de voortgang, uitdagingen en prioriteiten. Die input verwerk je vervolgens in jouw werkzaamheden.
+
+Je maakt verder het verschil door verder te kijken dan je opdracht alleen. Je komt met ideeën en je bent in staat om je omgeving daarin mee te nemen. Je hebt kennis van en ervaring met het gestructureerd en geautomatiseerd testen van informatiesystemen. Je voelt je daarbij thuis in alle testsoorten, zoals de systeemtest en de gebruikers acceptatietest. Een senior testconsultant bij De Justitiële ICT Organisatie staat voor de kwaliteit van zijn/haar werk, is communicatief sterk en beschikt over goede analytische vaardigheden. Uiteraard ben je vertrouwd met bestaande testmethoden als Tmap of ISTQB.
+
+Productiviteit en kwaliteit gelden als succesfactoren voor de DevOps teams. In de teams zijn alle benodigde expertises aanwezig om het applicatie beheer en applicatie onderhoud succesvol vorm te geven. Je collega’s zijn dan bv ontwerpers, analisten, applicatiebeheerders, architecten, etc. Het team waar jij in terecht komt werkt op agile wijze.
+
+Ons hoofdkantoor is momenteel gevestigd in Gouda, maar medio 2027 verhuizen we naar Utrecht, direct achter Utrecht Centraal. Deze verhuizing biedt nieuwe kansen om onze samenwerking te versterken en innovatie te stimuleren. Bovendien komen we daarmee centraal in Nederland te liggen, wat onze bereikbaarheid voor zowel opdrachtgevers als collega’s verder vergroot.
+
+Functie-eisen
+
+Je hebt HBO werk- en denkniveau.
+Je hebt een TMap-certificaat (of ISTQB). 
+Minimaal 5 jaar ervaring met het maken en onderhouden van geautomatiseerde testen binnen een Agile omgeving.
+Ruime ervaring met testautomatisering binnen Java applicaties.
+Ervaring met het testen van API’s.
+Ruime aantoonbare ervaring met Cypress.
+Kennis en ervaring met Jira, Confluence, SoapUI, webservices, Oracle SQL.
+Je hebt ervaring met Scrum- en Agile-methodes.
+
+Overige arbeidsvoorwaarden
+
+Naast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaalvriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je ov-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof. Daarnaast is er binnen de Justitiële ICT Organisatie een activiteitencommissie en zijn er werkgroepen op het gebied van “Vitaliteit” en “Werkgeluk” actief. Deze organiseren diverse activiteiten voor haar medewerkers om actief en energiek te blijven en verbinding te houden.
+
+Bijzonderheden
+
+Binnen de Rijksoverheid wordt er gebruik gemaakt KWIV-profielen.
+
+Meer informatie kun je vinden op Kwaliteitsraamwerk Informatievoorziening (KWIV) - Functiegebouw Rijk (functiegebouwrijksoverheid.nl)
+
+Een assessment kan onderdeel uitmaken van de selectieprocedure. Ben je in dienst van het Rijk en heb je een aanwijzing als VWNW- of (medisch) herplaatsingskandidaat? Voeg dan een voordracht van jouw leidinggevende of mobiliteitsadviseur én een kopie van de aanwijzingsbrief bij je sollicitatie.
+
+Bij het ministerie van Justitie en Veiligheid is er plek voor iedereen. Val je onder de doelgroep van de Wet banenafspraak en sta je in het doelgroepregister? Ook dan maken we graag kennis met je!
+
+Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld 
+Show more Show less",https://nl.linkedin.com/jobs/view/senior-testconsultant-at-justiti%C3%ABle-ict-organisatie-4487772630?trk=public_jobs_topcard-title,False,"Hi Justitiële ICT Organisatie Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+I was glad to see your opening for a Senior Testconsultant, as it matches my background in test automation and Agile software development. Over the past 8 years, I have worked with Java, Selenium, and API testing to build reliable automation frameworks and support continuous deployment cycles. I am comfortable working alongside developers, product owners, and end users to ensure that software meets high quality standards before it reaches production.
+
+Your focus on teamwork and active participation in the Testcommunity appeals to me, and I am used to sharing knowledge and improving test processes within multidisciplinary teams. I am confident that my experience with test design, Oracle SQL, and Jira will allow me to fit right into your Klantenteam DJI.
+
+Best regards,
+Shinoy",Shinoy_Justiti_le_ICT_Organisatie_Senior_Testconsultant.docx,Shinoy_Justiti_le_ICT_Organisatie_Senior_Testconsultant_Cover_Letter.docx
+72,Domain Expert Security Testing,"I am a QA automation engineer with over eight years of experience building scalable test frameworks and driving continuous validation in financial services. My background includes leading automation efforts, setting up CI/CD pipelines, and utilizing AI tools like Gemini Code Assist to streamline test generation. I am comfortable working with cross-functional teams to align technical testing strategies with business priorities.","• Implemented automated CI/CD pipelines and scheduled regression test builds via Jenkins while provisioning environments with Terraform and AWS.
+• Migrated testing frameworks to Playwright TypeScript for credit workflows, boosting execution efficiency by 20%.
+• Streamlined complex test generation and deployment scripts utilizing AI tools like Gemini Code Assist.
+• Collaborated with SRE teams to analyze release objectives and user stories, identifying bottlenecks to reduce defect leakage.",ABN AMRO Bank N.V.,"At a glance
+
+Cyber threats are evolving rapidly. Attackers increasingly use automation and AI, regulation raises the bar for security testing, and traditional periodic testing alone is no longer enough.
+
+As Domain Expert Security Testing, you lead the development of our security testing capability within our Security Assurance team. You provide functional and technical leadership across penetration testing, red teaming, coordinated vulnerability disclosure and regulatory security testing, including DORA/TLPT.
+
+Your goal is simple: make sure we continuously challenge our security and know whether our defences actually work.
+
+Your job
+
+As Domain Expert Security Testing, you are the functional and technical lead for the Security Testing domain. You set the direction for how we test and validate the security of the bank and ensure our capabilities evolve with changes in technology, threats and regulation.
+
+You work with experienced offensive security specialists and provide direction on methodologies, capabilities and complex testing activities. You help determine where expert-led testing provides the most value and where automation, continuous validation and AI can make us faster and more effective.
+
+Security Testing is also an important part of our journey towards Continuous Threat Exposure Management (CTEM). Rather than looking at vulnerabilities in isolation, we increasingly want to understand whether exposures can actually be exploited, how they can be combined into attack paths and what they mean for the bank.
+
+You therefore connect offensive security expertise with the broader exposure management strategy.
+
+You will:
+
+Lead the further development of penetration testing, red teaming and coordinated vulnerability disclosure capabilities.
+Drive security testing focused on the exposures that matter most.
+Provide expert direction for complex and high-impact security testing engagements.
+Drive the integration of Security Testing and exposure validation into CTEM.
+Explore and implement opportunities for continuous, automated and AI-assisted security testing.
+Raise the technical bar by challenging, coaching and connecting security specialists.
+Ensure regulatory requirements such as DORA/TLPT are translated into effective testing capabilities.
+Improve methodologies, standards, tooling and ways of working.
+Challenge and guide external security testing partners.
+Translate technical outcomes into actionable insights for our stakeholders.
+Identify capability gaps and turn them into concrete improvements.
+
+
+Working environment
+
+You will be part of the Security Assurance team within the Corporate Information Security Office (CISO) of ABN AMRO in the Netherlands. As Security Assurance team we identify, understand and validate cyber exposure across the bank. Security Testing brings together specialists with deep expertise in offensive security. The environment is highly technical, but the impact goes beyond individual tests. Our ambition is to move from predominantly periodic security testing towards a more continuous model of exposure validation.
+
+You work closely with the Product Owner and Expert Lead, each with a distinct responsibility. The Product Owner determines priorities and ensures the team focuses on the work that delivers the most value. The Expert Lead creates the environment in which people and teams can perform and develop. As Domain Expert, you own the functional and technical direction: what good Security Testing looks like, how our capabilities should evolve and what expertise we need to stay ahead. Together, you turn strategy into execution.
+
+Your profile
+
+Must have:
+
+Have extensive experience in penetration testing, red teaming, coordinated vulnerability disclosure or another offensive security discipline.
+Understand modern attack techniques across applications, infrastructure, cloud and identity environments.
+Can think beyond individual vulnerabilities and reason about attack paths and real-world exploitability.
+Have experience developing security testing methodologies or capabilities.
+Can provide technical leadership without needing to be the person performing every test yourself.
+Are comfortable challenging experienced specialists and senior stakeholders.
+Understand how automation and AI are changing both offensive security and security testing.
+Can translate complex technical subjects into clear decisions and priorities.
+
+
+Nice to have:
+
+Understand regulatory security testing; experience with DORA/TLPT.
+Experience with product ownership in an agile working environment.
+Understanding of and experience with working in complex IT environments.
+
+
+We are offering
+
+We believe it is important to be a good employer. Joining us means stepping into a role with impact, supported by excellent employment conditions that foster your job satisfaction, development, and wellbeing.
+
+In addition, we offer:
+
+An attractive gross monthly salary based on a 36-hour work week, including holiday allowanceand a flexible benefit budget.
+An excellent pension scheme, ensuring that you are well prepared for the future.
+Flexibility in working: working from home is possible in consultation with your team and depending on your role. We will provide an ergonomic home office setup for you.
+Plenty of room for relaxation with five weeks of vacation per year, supplemented by two mandatory days off. You can also purchase up to four additional weeks of vacation annually.
+Five “Banking for better days”: extra days off that you can use for personal development or volunteer work.
+Personal development is key: you receive a development budget of €1,000 per year, which can accumulate up to €3,000.
+An annual public transport pass with free public transportation throughout the Netherlands for both business and private use.
+
+
+You can find more information about our employment conditions and salary scales in our Collective Labour Agreement (CLA), which applies to this vacancy.
+
+Interested?
+
+Does this sound like something you’d be interested in? Send us your application as soon as possible. To find out more please contact Rob Muris (Expert lead, Security Assurance) at 06-10999133. We look forward to meeting you!
+
+Your Future: Inclusive, Innovative, Sustainable
+
+At ABN AMRO, we believe in ""Banking for better, for generations to come."" Equal opportunities for everyone are a crucial foundation, as we strive for an inclusive culture where all employees feel seen, heard, and valued. Our vision of being a personal bank in the digital age aligns perfectly with the demand for surprising insights and innovative solutions, born from a diverse interplay of cultures and experiences. We focus on customer experience, sustainability, and building a future-proof bank, conducting annual reviews to ensure equal pay for equal work. Join a bank that embraces ingenuity and ambition, and make an impact with us for a better future.
+
+If you want to apply for the B-Able or Reboot program, make sure to mention it both in the title and the content of your resume.
+
+Disclaimer external recruitment agencies
+
+External recruitment agencies need to have a signed agreement with ABN AMRO BANK N.V., executed by a Talent Acquisition Specialist, when submitting a resume to a vacancy. No unsolicited services or offers, please.
+
+Use of AI in our application process
+
+You’re welcome to use AI to help write your CV or cover letter, as long as it reflects your own story. We review every application personally and without AI. During interviews, real time AI tools may not be used. With your permission, interviews can be recorded and supported by AI. This helps us keep the process fair, careful, and transparent. 
+Show more Show less",https://nl.linkedin.com/jobs/view/domain-expert-security-testing-at-abn-amro-bank-n-v-4491597247?trk=public_jobs_topcard-title,False,"Hi Rob Muris,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+Your focus on moving toward continuous exposure validation and integrating automation into security testing caught my attention. In my previous work with financial clients, I have built testing frameworks using Playwright and Java Selenium, while also using Gemini Code Assist to streamline test generation and deployment scripts. I am comfortable working with technical teams to improve testing methodologies and translate complex requirements into reliable processes.
+
+Best regards,
+Shinoy",Shinoy_ABN_AMRO_Bank_N_V__Domain_Expert_Security_Testing.docx,Shinoy_ABN_AMRO_Bank_N_V__Domain_Expert_Security_Testing_Cover_Letter.docx
+45,Trainee Mendix Consultant,"I am an experienced QA automation engineer with a background in software testing, process optimization, and working with modern development teams. I hold a bachelor's degree in computer science and have built a strong foundation in translating business needs into technical workflows. I am eager to apply my analytical skills and interest in low-code platforms and AI development tools to help clients digitize their processes as a Mendix consultant.","• Analyzed business requirements and collaborated with product owners to translate needs into structured technical solutions and testing strategies.
+• Partnered with cross-functional teams to investigate workflows and improve internal processes and application efficiency.
+• Streamlined script generation and deployment tasks by utilizing AI tooling such as Gemini Code Assist within development workflows.
+• Applied a structured HBO computer science background and analytical skills to problem-solving and software development tasks.",ErasmusTalent,"𝗧𝗿𝗮𝗶𝗻𝗲𝗲 𝗠𝗲𝗻𝗱𝗶𝘅 𝗖𝗼𝗻𝘀𝘂𝗹𝘁𝗮𝗻𝘁 | 𝗠𝘅𝗕𝗹𝘂𝗲 – 𝗦𝗨𝗣𝗘𝗥𝗣 | 𝗥𝗮𝗻𝗱𝘀𝘁𝗮𝗱
+𝗦𝘁𝗮𝗿𝘁𝘀𝗮𝗹𝗮𝗿𝗶𝘀 € 𝟮.𝟵𝟬𝟬 | 𝗗𝗶𝗿𝗲𝗰𝘁 𝗲𝗲𝗻 𝘃𝗮𝘀𝘁 𝗰𝗼𝗻𝘁𝗿𝗮𝗰𝘁 | 𝗟𝗲𝗮𝘀𝗲𝗮𝘂𝘁𝗼 | 𝗔𝗜 & 𝗟𝗼𝘄-𝗰𝗼𝗱𝗲
+Wil jij jouw carrière starten op het snijvlak van business, IT en Artificial Intelligence? Krijg je energie van technologische innovatie en het bedenken van slimme oplossingen?
+Bij MxBlue | SUPERP ontwikkel je jezelf tot Mendix Consultant. Je leert hoe je met low-code-technologie innovatieve applicaties bouwt en organisaties helpt digitaliseren.
+
+𝗪𝗮𝘁 𝗸𝘂𝗻 𝗷𝗲 𝘃𝗲𝗿𝘄𝗮𝗰𝗵𝘁𝗲𝗻?
+• Regio: Randstad
+• Dienstverband: 36–40 uur per week
+• Startsalaris: € 2.900 bruto per maand
+• Direct een contract voor onbepaalde tijd
+• Hybride werken
+
+𝗪𝗮𝘁 𝗴𝗮 𝗷𝗲 𝗱𝗼𝗲𝗻?
+• Met Mendix digitale applicaties bouwen.
+• Klantbehoeften onderzoeken en bedrijfsprocessen verbeteren.
+• Experimenteren met AI binnen softwareontwikkeling.
+• In teamverband digitale oplossingen realiseren voor opdrachtgevers.
+• Je ontwikkelen op zowel technisch als adviserend vlak.
+
+𝗪𝗮𝘁 𝗯𝗿𝗲𝗻𝗴 𝗷𝗲 𝗺𝗲𝗲?
+• Een afgeronde HBO- of WO-opleiding, bijvoorbeeld Informatica, ICT, Business IT & Management, Data Science, AI, Informatiekunde of Technische Bedrijfskunde met een IT-specialisatie.
+• Interesse in softwareontwikkeling en digitale innovatie.
+• Analytisch vermogen en goede communicatieve vaardigheden.
+• Nieuwsgierigheid, flexibiliteit en teamgevoel.
+• De ambitie om jezelf voortdurend te blijven ontwikkelen.
+
+𝗪𝗮𝘁 𝗯𝗶𝗲𝗱𝘁 𝗠𝘅𝗕𝗹𝘂𝗲 | 𝗦𝗨𝗣𝗘𝗥𝗣?
+• Een leaseauto of € 500 mobiliteitsvergoeding per maand.
+• Een netto telefoonvergoeding van € 45 per maand.
+• Persoonlijke begeleiding door ervaren consultants.
+• Opleidingen, certificeringen en specialisatiemogelijkheden.
+• Doorgroeiperspectief richting Mendix Developer, Solution Architect of AI Consultant.
+
+𝗪𝗶𝗲 𝗶𝘀 𝗠𝘅𝗕𝗹𝘂𝗲 | 𝗦𝗨𝗣𝗘𝗥𝗣?
+MxBlue maakt deel uit van SUPERP, een IT-consultancyorganisatie die sinds 1999 bedrijven helpt met digitalisering. Met ruim 500 consultants werkt SUPERP aan innovatieve IT-oplossingen voor uiteenlopende organisaties.
+
+𝗦𝗼𝗹𝗹𝗶𝗰𝗶𝘁𝗲𝗿𝗲𝗻 𝘃𝗶𝗮 𝗘𝗿𝗮𝘀𝗺𝘂𝘀𝗧𝗮𝗹𝗲𝗻𝘁
+ErasmusTalent verbindt HBO- en WO-talenten met werkgevers die bij hen passen. Met onze PITA™-methode kijken we verder dan je cv: naar jouw Passie, Interesses, Talenten en Ambitie. Want de beste match draait om meer dan alleen opleiding en werkervaring.
+
+𝗪𝗶𝗹 𝗷𝗶𝗷 𝗷𝗼𝘂𝘄 𝘁𝗮𝗹𝗲𝗻𝘁 𝘃𝗼𝗼𝗿 𝗜𝗧 𝗲𝗻 𝗶𝗻𝗻𝗼𝘃𝗮𝘁𝗶𝗲 𝗼𝗻𝘁𝘄𝗶𝗸𝗸𝗲𝗹𝗲𝗻?
+Bekijk de volledige vacature en solliciteer via:
+https://www.erasmustalent.nl/vacatures/trainee-mendix-consultant/
+#ErasmusTalent #SUPERP #MxBlue #Mendix #LowCode #ArtificialIntelligence #ITConsultancy #SoftwareDevelopment #Traineeship #Startersvacature
+Show more Show less",https://nl.linkedin.com/jobs/view/trainee-mendix-consultant-at-erasmustalent-4507568823?trk=public_jobs_topcard-title,True,,Shinoy_ErasmusTalent_Trainee_Mendix_Consultant.docx,
+45,Test Automation Engineer,"I am a QA automation engineer with experience building test frameworks using Python, Java, and CI/CD tools. My background includes writing test scripts, setting up environments, and working with development teams to check software quality. I bring a practical approach to test automation and backend validation.","• Built and maintained test automation frameworks using Python and Java to support software quality.
+• Set up CI/CD pipelines and test environments with Jenkins and AWS to run automated checks.
+• Analyzed test results and worked with development teams to troubleshoot software issues.
+• Streamlined test generation scripts using Gemini Code Assist to improve team efficiency.",Looper Engineering,"Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests tot de validatie van embedded systemen, samen met ontwikkelaars, system engineers en testcollega's.
+
+De functie
+Locatie: regio Eindhoven.
+Dienstverband: fulltime.
+Opleidingsniveau: hbo of wo.
+Salaris: marktconform, afhankelijk van ervaring.
+
+Wat ga je doen
+Opzetten, onderhouden en verbeteren van geautomatiseerde testframeworks met Python, C++ en CI/CD-tooling.
+Systeem- en software-eisen omzetten naar testplannen en teststrategieën die echt iets opleveren.
+Testresultaten analyseren, software debuggen en structurele verbeteringen aandragen.
+Samenwerken in multidisciplinaire teams waar kennisdelen de norm is.
+Afhankelijk van je ervaring: collega's coachen en code en testaanpakken reviewen.
+
+Wat vragen wij
+Een afgeronde hbo- of wo-opleiding in (Technische) Informatica, Embedded Systems, Software Engineering of een vergelijkbare richting.
+Ervaring met testautomatisering in een software- of embedded omgeving.
+Programmeerervaring in Python, C++ of C#.
+Een analytische, gestructureerde werkwijze met oog voor detail en kwaliteit.
+
+Wat bieden wij
+Uitdagende hightech projecten waarin jouw werk direct zichtbaar is in de kwaliteit van het eindproduct.
+Ruimte om te groeien in testarchitectuur, embedded validatie of een coachende rol.
+Een marktconform salaris met goede secundaire arbeidsvoorwaarden.
+Een omgeving waar vooruitgang in technologie én in mensen centraal staat.
+
+Interesse? Solliciteer direct bij Looper Engineering!
+Show more Show less",https://nl.linkedin.com/jobs/view/test-automation-engineer-at-looper-engineering-4507805114?trk=public_jobs_topcard-title,True,,Shinoy_Looper_Engineering_Test_Automation_Engineer.docx,
+45,Medior Software Developer,"I am a QA Automation Engineer with over 8 years of experience building reliable test frameworks and CI/CD pipelines using Java, Selenium, Playwright, and AWS. I currently hold a valid EU residence permit and live in Amstelveen. While my background is in quality engineering rather than full-stack software development, I am comfortable working with cloud infrastructure and adopting AI tooling like Gemini Code Assist to speed up development workflows.","• Implemented CI/CD pipelines and ran scheduled test automation builds using Jenkins alongside provisioning infrastructure via Terraform and AWS.
+• Migrated legacy testing frameworks to Playwright and TypeScript to improve execution efficiency and support microservices workflows.
+• Streamlined test generation and deployment scripts by actively using AI tools like Gemini Code Assist.
+• Managed database validation tasks by executing complex Oracle SQL queries to ensure data integrity across various backend systems.",Garansys,"✔️ Werken aan full-stack oplossingen binnen Azure en moderne webtechnologie
+
+✔️ Combinatie van front-end, back-end én DevOps
+
+✔️ You ❤️ the Microsoft Stack, net als wij
+
+Bij grotere consultancies ben je een nummer. Bij Garansys niet. Met een groeiend, hecht team developers bouwen we aan omgevingen van klanten als a.s.r. en Vertom. Van greenfield-projecten tot complexe enterprise-integraties. Je werkt in kleine teams van twee tot zes developers, hebt korte lijnen naar collega's en klanten, en levert oplossingen die direct impact hebben. Geen eindeloze overlegcycli. Geen ivoren torens. Wel: eigenaarschap, ontwikkeling, brede technische uitdagingen en collega's die net zo gedreven zijn als jij.
+
+Samen scherp voor resultaat
+
+Bij Garansys werk je in een hechte, informele organisatie waar vertrouwen de basis is en verantwoordelijkheid vanzelfsprekend. We combineren een familiegevoel met een topsportmentaliteit: warm als het kan, scherp als het moet. Je krijgt veel vrijheid in hoe je werkt, maar we rekenen op eigenaarschap en resultaat.
+
+Werk met ons aan uitdagende en gave projecten!
+
+Als Medior Software Developer bij Garansys werk je aan applicaties van begin tot eind. Je draait gemiddeld één tot drie projecten tegelijk, met looptijden van enkele maanden tot meerdere jaren. Samen met collega's als Maarten en Joep werk je aan diverse, uitdagende en de meest uiteenlopende projecten voor klanten zoals a.s.r. en Vertom.
+
+Full-stack development: Front-end bouwen met Angular, React of Vue, gekoppeld aan .NET back-ends in Azure.
+Cloud & DevOps: CI/CD-pipelines inrichten, Infrastructure-as-Code toepassen, applicaties uitrollen en beheren.
+AI-native werken: Je pakt AI-tooling in het development-proces proactief op en helpt jezelf en het team hierin verder.
+Meedenken over architectuur: Je vertaalt klantbehoeften naar technische keuzes en denkt mee over structuur en schaalbaarheid.
+Kennisdeling: Je helpt junioren op weg en deelt je kennis actief binnen het team.
+
+
+“De informele sfeer zorgt ervoor dat ik met iedereen een praatje kan maken, waardoor het fijn is om hier te werken. De vele activiteiten die worden georganiseerd dragen bij aan de socialiteit van het bedrijf.” Joep van ‘t Land, .NET developer
+
+Ben je benieuwd hoe jouw toekomstige werkdag eruit gaat zien? Joep neemt je mee in zijn werkdag.
+
+Hier worden wij blij van:
+
+Minimaal 3 jaar ervaring met .NET development.
+Ervaring met Azure (App Services, Function Apps, Storage, SQL, networking).
+Hands-on ervaring met minimaal één modern front-end framework: Angular, React of Vue.
+Bekwaam met Infrastructure-as-Code (Bicep, Terraform, ARM templates).
+Ervaring met CI/CD-pipelines en geautomatiseerd deployen.
+Basiskennis van HTML/CSS.
+Je begrijpt de meerwaarde van AI in softwareontwikkeling en wilt hier effectief mee werken.
+
+
+Omdat je aan een divers aantal projecten gaat werken en we hierbij ook wel eens met een andere stack werken, is het een pré als je kennis hebt van deze technieken:
+
+Blazor
+Umbraco
+
+
+Jij wordt hier blij van:
+
+Je krijgt veel vrijheid en we zijn flexibel. In overleg werk je op kantoor, thuis of bij de klant. Jouw (persoonlijke) ontwikkeling staat bij ons centraal en we helpen je graag doorgroeien naar een positie als senior of architect. Op basis van jouw ontwikkelplan haal je (Microsoft) certificeringen, volg je trainingen met collega's en bezoek je verschillende tech events. Daarnaast kun je meedoen aan externe én interne leer- en coaching trajecten van de Caesar Groep en geniet je van de volgende arbeidsvoorwaarden:
+
+🤑 Een salaris tussen de €4.046 en €6.069
+
+🚗 Mobiliteitsbudget om te besteden aan een (lease)auto of NS-businesscard
+
+☀️ 10% vakantiegeld en 26 vakantiedagen
+
+📅 Een werkweek van minimaal 32 tot 40 uur
+
+💻 Een onkostenvergoeding (internet/telefonie) voor het thuiswerken
+
+🖥️ Thuiswerkmiddelen zoals een bureau, bureaustoel of beeldscherm
+
+📚 Opleidingsbudget (en -dagen), om nóg beter te worden in wat je doet, bijvoorbeeld door een workshop uit de Caesar Academy te doen
+
+🎡 Gezellige activiteiten zoals Hack Nights, boulderen of een dagje Efteling
+
+🥊 Ondersteuning van onze eigen vitaliteitscoach en wekelijkse boks- en bootcamplessen
+
+⛷️Leuke uitjes, waaronder een jaarlijkse wintersport met onze eigen personeelsvereniging Julius.
+
+Interesse?
+
+Heb je een vraag of wil je kennismaken? Stuur onze recruiter Glen dan gerust een WhatsApp berichtje op telefoonnummer 06 45 27 65 89 of contact hem per g.bruinier@caesar.nl.
+
+Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld.
+
+Aan het ongevraagd toesturen van CV’s, profielen of anderszins kunnen dan ook geen enkele rechten worden ontleend 
+Show more Show less",https://nl.linkedin.com/jobs/view/medior-software-developer-bij-garansys-at-garansys-4507384324?trk=public_jobs_topcard-title,False,"Hi Garansys Hiring Team,
+
+Having recently relocated to the Netherlands, I am actively seeking a new opportunity. I hold a valid EU residence permit with full work authorization and am available to start immediately. As someone who values ownership of quality, I am very excited about the chance to make a visible impact within your team.
+
+While my career has focused heavily on test automation, cloud infrastructure, and CI/CD pipelines using tools like Terraform and AWS, I have always worked closely with development teams on modern tech stacks. Your focus on Azure, .NET, and cloud environments aligns well with my background in provisioning cloud resources and setting up automated deployment processes. I also appreciate your approach to AI-native working, as I regularly use AI tooling like Gemini Code Assist to generate scripts and speed up my technical workflow.
+
+Garansys stands out to me because of the smaller team sizes and the chance to work directly on varied projects for clients like a.s.r. and Vertom without dealing with massive corporate layers.
+
+Best regards,
+Shinoy",Shinoy_Garansys_Medior_Software_Developer.docx,Shinoy_Garansys_Medior_Software_Developer_Cover_Letter.docx
+45,Systems Engineer,"I am a QA Automation Engineer with over 8 years of experience organizing complex requirements, validating technical workflows, and structuring test processes for regulated financial clients. I have a background in Computer Science and strong experience translating technical specifications into clear testing strategies. While my primary focus is software automation and quality assurance, I am used to managing detailed requirements and working closely with engineering teams.","• Translated complex business requirements and technical specifications into structured testing strategies and verifiable workflows.
+• Managed requirement tracking and defect documentation using JIRA to ensure alignment with project goals and technical standards.
+• Collaborated with cross-functional engineering teams to review system updates and maintain clear documentation for deployment builds.
+• Utilized structured data validation processes, including complex SQL queries, to verify backend datasets against technical specifications.",Iv,"Werken met duizenden eisen zonder het overzicht te verliezen
+
+Duizelt het jou niet bij de opdracht om 10.000 tot 20.000 klanteisen voor een offshore platform te structureren? In de meest complexe offshore projecten ter wereld zorg jij ervoor dat projectteams met één en dezelfde waarheid werken.
+
+Je werkt mee aan grote offshoreprojecten zoals 2GW-platformen of drijvende transformatorstations. Samen met collega’s richt je het systems engineering-proces in en pas je dit toe tijdens het hele project. Je helpt bij het verzamelen, structureren en beheren van eisen en ondersteunt bij het inrichten van reviewsessies en validatieprocessen. Je draagt bij aan de uitvoering van verificatie- en validatiestappen en werkt met tools zoals Relatics om informatie inzichtelijk te houden.
+
+Met jouw werk zorg je dat complexe technische trajecten beheersbaar blijven. Je helpt klantverwachtingen te vertalen naar duidelijke eisen, zorgt dat deze gestructureerd worden vastgelegd en bewaakt dat wijzigingen goed worden verwerkt. Door logisch ingerichte processen, overzichtelijke documentatie en actieve samenwerking voorkom je ruis en help je het team om doordachte keuzes te maken.
+
+Je maakt deel uit van het team Systems Engineering binnen de bredere afdeling Information Engineering van Iv. Je werkt nauw samen met ontwerpers, modelleurs en engineers in offshoreprojecten. In het team staat samenwerking centraal: we helpen elkaar, delen kennis en verbeteren continu onze aanpak. Je rapporteert aan de lead systems engineer en krijgt veel ruimte om te leren en jezelf verder te ontwikkelen in het vakgebied.
+
+Wat verwachten we van jou?
+
+Hbo- of wo-opleiding in engineering, computer science of informatiewetenschappen
+Minimaal 5 jaar ervaring in systems engineering of een vergelijkbare rol
+Basiskennis van eisenbeheer, SE-methodiek en tooling zoals Relatics
+Goede communicatieve vaardigheden in Engels
+Je bent gestructureerd, leergierig en werkt graag samen aan slimme oplossingen
+
+
+Wat hebben we jou te bieden?
+
+Een uitdagende en gevarieerde baan bij het meest diverse ingenieursbureau van Nederland! Zo kun je rekenen op:
+
+De gaafste projecten in alle sectoren: je werkt aan hoogwaardige oplossingen waar de maatschappij écht iets aan heeft. Van ’s werelds grootste offshore windplatformen, bruggen en sluizen tot fabrieken, waterzuiveringsinstallaties en onderzeeboten.
+Een professionele én gezellige werkomgeving: bij Iv vind je een laagdrempelige werksfeer waarin hard werken hand in hand gaat met plezier. Zo bezoeken we tweejaarlijks het EK- of WK-voetbal, vieren we nieuwjaar groots in de Efteling, organiseren we gezellige zomerbarbecues en nog veel meer!
+Flexibele arbeidsvoorwaarden: kies voor meer salaris, extra vakantiedagen of beide!
+Uitstekende secundaire arbeidsvoorwaarden: 31 vakantiedagen, jaarlijkse gratificatie (7%), winstuitkering, flexibele pensioenregeling en reiskosten- en thuiswerkvergoeding.
+Ruime ontwikkelmogelijkheden: we bieden talloze mogelijkheden tot het volgen van opleidingen, cursussen en trainingen om nóg beter te worden in je vak.
+
+
+Kortom: bij Iv werk je samen met 1400 andere specialisten aan de grootste uitdagingen van deze tijd én beleef je veel plezier. Dat noemen wij: engineering that excites.
+
+Minimaal opleidingsniveau: HBO
+
+Minimum aantal uren per week: 40
+
+Ervaringsniveau: Young Professional
+
+Werkgebied: Design & Engineering
+
+Discipline: Systems engineering
+
+Divisie: Offshore & Energy, Infra 
+Show more Show less",https://nl.linkedin.com/jobs/view/systems-engineer-at-iv-4498704074?trk=public_jobs_topcard-title,True,,Shinoy_Iv_Systems_Engineer.docx,
